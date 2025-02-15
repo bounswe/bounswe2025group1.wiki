@@ -1,7 +1,7 @@
 # **About Me**  
 
 I am **Ceylanberk Tola**, a passionate software developer with experience in **high frequency trading**, **algorithmic trading**
-, and **blockchain programming**. I enjoy working on **Bakcend architecture**, **trading algorithms**, and **Parallel Programming**.  
+, and **blockchain programming**. I enjoy working on **Backend architecture**, **trading algorithms**, and **Parallel Programming**.  
 
 ## **Technical Skills**  
 - **Programming Languages:**   
