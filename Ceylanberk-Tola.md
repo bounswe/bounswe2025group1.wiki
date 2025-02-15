@@ -1,0 +1,44 @@
+# **About Me**  
+
+I am **Ceylanberk Tola**, a passionate software developer with experience in **full-stack development** and **algorithmic trading**. I enjoy working on **Bakcend architecture**, **trading algorithms**, and **Parallel Programming**.  
+
+## **Technical Skills**  
+- **Programming Languages:**   
+  - Python (Advanced)  
+  - C++ (Advanced)  
+  - C (Advanced)  
+  - Solidity (Mid)  
+  - Rust (Mid)  
+  - JavaScript, TypeScript(Mid)  
+
+
+
+- **Libraries & Frameworks:**  
+  - Pandas, NumPy, pThread,React
+  
+
+## **Work Experience**  
+- 🏢 **Full Stack Developer** – *Otorento* *(Oct 2023 – Feb 2024)*  
+- 📈 **Algorithmic Trading Developer** – *Meeapss* *(June 2024 – Present)*  
+- 🚀 **Co-Founder** – *Gatewise* *(Feb 2024 – Present)*  
+
+## **Personal Projects & Interests**  
+Beyond my professional experience, I actively work on **trading algorithms**, **full-stack applications**, and **entrepreneurial projects**. I am particularly interested in:  
+- **Trading Strategy Development Using ML** (Python, C++)  
+- **Machine Learning & Data Science** (Scikit-learn, TensorFlow)  
+
+## **Contact**  
+📧 **Email:** cberktola@gmail.com  
+
+---
+
+## **Weekly Effort Report**  
+
+<details>
+  <summary>📅 <i>Week 1</i></summary>
+
+| Task Name  | Duration | Result     | Issue of the Task |
+|------------|----------|------------|-------------------|
+| Example Task | 3h      | Completed  | No Issues        |
+
+</details>
