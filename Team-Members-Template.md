@@ -1,35 +1,29 @@
 # **About Me**  
 
-I am **Ceylanberk Tola**, a passionate software developer with experience in **high frequency trading**, **algorithmic trading**
-, and **blockchain programming**. I enjoy working on **Bakcend architecture**, **trading algorithms**, and **Parallel Programming**.  
+I am **XXX**, a passionate software developer with experience in **high frequency trading**, **algorithmic trading**
+, and **blockchain programming**. I enjoy working on **XXX**, **XXX**, and **XXX**.  
 
 ## **Technical Skills**  
 - **Programming Languages:**   
-  - Python (Advanced)  
-  - C++ (Advanced)  
-  - C (Advanced)  
-  - Solidity (Mid)  
-  - Rust (Mid)  
-  - JavaScript, TypeScript(Mid)  
+  - XXX
+  - XXX 
+  - XXX
 
 
 
 - **Libraries & Frameworks:**  
-  - Pandas, NumPy, pThread,React
+  - XXX
   
 
 ## **Work Experience**  
-- 🏢 **Full Stack Developer** – *Otorento* *(Oct 2023 – Feb 2024)*  
-- 📈 **Algorithmic Trading Developer** – *Meeapss* *(June 2024 – Present)*  
-- 🚀 **Co-Founder** – *Gatewise* *(Feb 2024 – Present)*  
+- 🏢 **Title** – *Company* *(Date)*  
 
 ## **Personal Projects & Interests**  
-Beyond my professional experience, I actively work on **trading algorithms**, **full-stack applications**, and **entrepreneurial projects**. I am particularly interested in:  
-- **Trading Strategy Development Using ML** (Python, C++)  
-- **Machine Learning & Data Science** (Scikit-learn, TensorFlow)  
+Beyond my professional experience, I actively work on **XXX**. I am particularly interested in:  
+- **XXX**
 
 ## **Contact**  
-📧 **Email:** cberktola@gmail.com  
+📧 **Email:** XXX@gmail.com  
 
 ---
 
