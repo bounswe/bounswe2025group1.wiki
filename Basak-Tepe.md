@@ -16,7 +16,7 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 - **Backend Developer Intern** – Defia (Spring)  
 - **Frontend Developer Intern** – PrimeTek Informatics (Vue.js)  
 
-## **Contact**  
+### **Contact**  
 📧 **Email:** basak.tepe@std.bogazici.edu.tr
 📷 [Instagram](https://www.instagram.com/basak__tepe/?hl=en)
 💼 [LinkedIn](https://www.linkedin.com/in/basak-tepe/)
