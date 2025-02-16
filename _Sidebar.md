@@ -10,4 +10,4 @@
 ## 📅Weekly Meeting Reports
 
 ## 📚Resources
-- [Git](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)
+- [Git/Github](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)
