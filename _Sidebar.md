@@ -3,6 +3,7 @@
 ## 👥Team Members
 - [Ceylanberk Tola](https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola)
 - [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)
+- [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)
 
 ## 📄Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
