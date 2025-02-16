@@ -1,0 +1,35 @@
+# **About Me**  
+
+Hello ✨
+I'm **Basak**, a senior year **Computer Engineering** student, deeply interested in **arts and technology**.
+
+### 👩‍💻 **Technical Skills & Interests**
+- 💻 **Building Software**: Currently interning as a Data Engineer, I often work with **Python, SQL, and Airflow**. 
+- 🖼️ **Image Processing**: Experienced with **OpenCV and OCR technologies**.
+- 🌐 **Web Scraping**: Worked with **Selenium, Cloudsraper, and BeautifulSoup** libraries.
+- 🎨 **Arts**: Passionate about classical music, sculpture, mosaics, photography, culinary arts, and oil painting. 
+- ✈️ **Traveling**: Love exploring new places and cultures whenever possible.
+
+### **Experience**
+- **Data Engineering Intern** – Eczacıbaşı Bilişim (Python)  
+- **Full Stack Developer Intern** – SunExpress Airlines (C#, React)  
+- **Backend Developer Intern** – Defia (Spring)  
+- **Frontend Developer Intern** – PrimeTek Informatics (Vue.js)  
+
+## **Contact**  
+📧 **Email:** basak.tepe@std.bogazici.edu.tr
+📷 [Instagram](https://www.instagram.com/basak__tepe/?hl=en)
+💼 [LinkedIn](https://www.linkedin.com/in/basak-tepe/)
+
+---
+
+## **Weekly Effort Report**  
+
+<details>
+  <summary>📅 <i>Week 1</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Personal Wiki Page | 15 minutes | ✅ Completed | No Issues |  
+
+</details>
