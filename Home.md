@@ -1,13 +1,28 @@
-Welcome to the bounswe2025group1 wiki!
+# Welcome to the **Boun SWE 2025 - Group 1** Wiki!
 
+This wiki serves as the central hub for our project's documentation and collaboration.
 
-## 👥Team Members
-- [Ceylanberk Tola](https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola)
-- [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)
-- [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)
+## 📌 Table of Contents  
+- [👥 Team Members](#-team-members)  
+- [📅 Weekly Meeting Reports](#-weekly-meeting-reports)  
+- [📢 Communication Plan](#-communication-plan)  
+- [📖 Contribution Guidelines](#-contribution-guidelines)  
+- [📚 Research & Resources](#-research--resources)  
 
-## 📅Weekly Meeting Reports
+## 👥 Team Members  
+Meet our team members and explore their contributions:  
+- [Ceylanberk Tola](https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola)  
+- [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)  
+- [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)  
 
+## 📅 Weekly Meeting Reports  
+Latest discussions and project progress.
 
-## 📚Resources
-- [Git/Github](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)
+## 📢 Communication Plan  
+ 
+## 📖 Contribution Guidelines  
+Interested in contributing? Check out our practices.
+
+## 📚 Research & Resources  
+- [Git & GitHub Resources](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)  
+
