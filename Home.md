@@ -13,7 +13,8 @@ This wiki serves as the central hub for our project's documentation and collabor
 Meet our team members and explore their contributions:  
 - [Ceylanberk Tola](https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola)  
 - [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)  
-- [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)  
+- [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)
+- [Bahadır Kuşcan](https://github.com/bounswe/bounswe2025group1/wiki/Bahad%C4%B1r-Ku%C5%9Fcan)
 
 ## 📅 Weekly Meeting Reports  
 Latest discussions and project progress.
