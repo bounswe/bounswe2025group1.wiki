@@ -16,6 +16,7 @@ Meet our team members and explore their contributions:
 - [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)
 - [Bahadır Kuşcan](https://github.com/bounswe/bounswe2025group1/wiki/Bahad%C4%B1r-Ku%C5%9Fcan)
 - [Berat Sayın](https://github.com/bounswe/bounswe2025group1/wiki/Berat-Say%C4%B1n)
+- [İnan Kazancı] (https://github.com/bounswe/bounswe2025group1/wiki/%C4%B0nan-Kazanc%C4%B1)
 
 ## 📅 Weekly Meeting Reports  
 Latest discussions and project progress.
