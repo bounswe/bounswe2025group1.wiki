@@ -23,6 +23,7 @@ Meet our team members and explore their contributions:
 
 ## 📅 Weekly Meeting Reports  
 Latest discussions and project progress.
+[Meeting Notes 1 (18.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-1-(18.02.2025))
 
 ## 📢 Communication Plan  
  
