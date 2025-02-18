@@ -31,6 +31,6 @@ I am Muhittin, a 3rd year CMPE student with experience in frontend, backend, and
 
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
-| Personal Wiki | 20m      | Ongoing  | No Issues        |
+| Personal Wiki | 20m      | Completed  | No Issues        |
 
 </details>
