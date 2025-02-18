@@ -24,12 +24,12 @@
 - 
 - 
 - 
-## Discussion
+## Discussion Topics
 - 
 - 
 - 
 - 
-## Action Items
+## Actions
 
 | # | Details | Assignee(s) | 
 | -- | -- | -- |
