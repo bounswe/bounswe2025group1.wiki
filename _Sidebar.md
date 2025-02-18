@@ -8,6 +8,7 @@
 - [Berat Sayın](https://github.com/bounswe/bounswe2025group1/wiki/Berat-Say%C4%B1n)
 - [İnan Kazancı](https://github.com/bounswe/bounswe2025group1/wiki/%C4%B0nan-Kazanc%C4%B1)
 - [Simal Guven](https://github.com/bounswe/bounswe2025group1/wiki/Simal-Guven)
+- [Ahmet Ayberk Durak] (https://github.com/bounswe/bounswe2025group1/wiki/Ahmet-Ayberk-Durak)
 
 ## 📄Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
