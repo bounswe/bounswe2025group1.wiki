@@ -5,6 +5,7 @@
 - [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)
 - [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)
 - [Bahadır Kuşcan](https://github.com/bounswe/bounswe2025group1/wiki/Bahad%C4%B1r-Ku%C5%9Fcan)
+- [Berat Sayın](https://github.com/bounswe/bounswe2025group1/wiki/Berat-Say%C4%B1n)
 
 ## 📄Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
