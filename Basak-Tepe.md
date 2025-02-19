@@ -30,7 +30,8 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Personal Wiki Page | 15 minutes | ✅ Completed | No Issues |
-| Home Wiki Page     | 10 minutes | ✅ Completed | No Issues |  
+| Create Personal Wiki Page | 15 minutes | ✅ Completed | No Issues |
+| Edit Home Wiki Page     | 10 minutes | ✅ Completed | No Issues |  
+| Take Weekly Meeting  #1 Notes   | 35 minutes | ✅ Completed | No Issues |  
 
 </details>
