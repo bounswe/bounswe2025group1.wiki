@@ -10,7 +10,7 @@
 - [Simal Guven](https://github.com/bounswe/bounswe2025group1/wiki/Simal-Guven)
 - [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2025group1/wiki/Ahmet-Ayberk-Durak)
 - [Muhittin Koybasi](https://github.com/bounswe/bounswe2025group1/wiki/Muhittin-Koybasi)
-- [Burak Altunay](https://github.com/bounswe/bounswe2025group1/wiki/Burak%E2%80%90Altunay)
+- [Burak Altunay](https://github.com/bounswe/bounswe2025group1/wiki/Burak-Altunay)
 
 ## 📄Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
