@@ -21,6 +21,7 @@ Meet our team members and explore their contributions:
 - [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2025group1/wiki/Ahmet-Ayberk-Durak)
 - [Muhittin Koybasi](https://github.com/bounswe/bounswe2025group1/wiki/Muhittin-Koybasi)
 - [Burak Altunay](https://github.com/bounswe/bounswe2025group1/wiki/Burak-Altunay)
+- [Eymen Celikturk](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk)
 
 ## 📅 Weekly Meeting Reports  
 Latest discussions and project progress.
