@@ -19,6 +19,7 @@
 
 ## 📅Weekly Meeting Reports
 [Meeting Notes 1 (18.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-1-(18.02.2025))
+[Meeting Notes 2 (25.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-2-(25.02.2025))
 
 ## 📚Resources
 - [Git/Github](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)
