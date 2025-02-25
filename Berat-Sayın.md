@@ -36,7 +36,7 @@ I am **Berat**, a computer engineering student in Bogazici University. I have ex
 
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
-| Example Task | 20m      | Completed  | No Issues        |
+| Create Personal Wiki Page | 20m      | Completed  | No Issues        |
 
 </details>
 
