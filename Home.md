@@ -28,6 +28,10 @@ Latest discussions and project progress.
 - [Meeting Notes 1 (18.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-1-(18.02.2025))
 - [Meeting Notes 2 (25.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-2-(25.02.2025))
 
+## 📁 Project
+### Scenarios
+- [Scenario 1](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-1) 
+
 ## 📢 Communication Plan  
  
 ## 📖 Contribution Guidelines  
