@@ -17,6 +17,7 @@
 - [ ] Mert Emre Işın
 - [ ] İnan Kazancı
 - [ ] Muhittin Köybaşı
+- [ ] Berat Sayın
 - [ ] Bahadır Kuşcan
 - [ ] Başak Tepe
 - [ ] Ceylanberk Tola
