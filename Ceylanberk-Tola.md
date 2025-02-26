@@ -41,7 +41,7 @@ Beyond my professional experience, I actively work on **trading algorithms**, **
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
 | Creating personal page| 0.5h      | https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola |(https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template) | https://github.com/bounswe/bounswe2025group1/issues/9      |
-| Creating personal page Template| 0.5h      | https://github.com/bounswe/bounswe2025group1/wiki/Personal-Page-Template |  https://github.com/bounswe/bounswe2025group1/issues/3   |
+| Creating personal page Template| 0.5h      | https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template |  https://github.com/bounswe/bounswe2025group1/issues/3   |
 | Creating meeting notes page Template| 1h      | https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template  |  https://github.com/bounswe/bounswe2025group1/issues/8   |
 
 
