@@ -11,6 +11,7 @@ This document outlines a set of elicitation questions designed to gather essenti
 - Would a user prefer a mobile app, a web platform or both?
 - Does the user want reminders to be sent via email, SMS or in-app notifications?
 - Who are the primary users of the system? (Casual gardeners, experienced volunteers, municipal workers, etc.)
+- How frequently do users engage in gardening activities, and how might this affect their use of the system?
 
 ## Task & Feature-Oriented Questions
 - What kind of gardening tasks should the system support (e.g. watering, pruning)?
@@ -21,6 +22,9 @@ This document outlines a set of elicitation questions designed to gather essenti
 - Can users freely access any garden, or do they need an invitation or approval?
 - Should there be a garden history log to track past activities and contributions?
 - Should the users be granted ranks/classes according to their experience/profession?
+- Should there be a feature to schedule group gardening sessions or events?
+- Should the system support reminders for specific tasks based on plant growth cycles?
+
 
 ## Technical & Security Questions
 - Should the system require user authentication and role-based permissions?
@@ -29,8 +33,14 @@ This document outlines a set of elicitation questions designed to gather essenti
 - How much and what kind of data is required from the user?
 - What kind of information of a user should be visible to another?
 - Should the system support data backups and recovery in case of accidental deletion?
+- Should user activity logs be maintained for tracking potential misuse or security breaches?
+- How should system performance be optimized for different device types?
 
 ---
 **Reviewed by:**  İnan
+
+**Review date:**  26.02.2025
+
+**Reviewed by:**  Burak Altunay
 
 **Review date:**  26.02.2025
