@@ -36,6 +36,7 @@ Latest discussions and project progress.
 - [Scenario 2](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-2)
 
 ## 📢 Communication Plan  
+The team meets every **Tuesday @9PM**
  
 ## 📖 Contribution Guidelines  
 Interested in contributing? Check out our practices.
