@@ -39,6 +39,9 @@ I am **Bahadır Kuşcan**, a junior year computer engineering student at Bogazic
 
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
-| Creating Personal Wiki Page | 30m      | Completed  | No Issues        |
+| Creating Personal Wiki Page | 30m      | Completed  | [Issue #13](https://github.com/bounswe/bounswe2025group1/issues/13)    |
+| Weekly Team Meeting #1 | 1h      | Completed  | No Issues    |
+| Weekly Team Meeting #2 | 1h      | Completed  | [Issue #19](https://github.com/bounswe/bounswe2025group1/issues/19)    |
+| Creating Elicitation Questions Wiki Page | 50m      | Completed  | [Issue #21](https://github.com/bounswe/bounswe2025group1/issues/21)    |
 
 </details>
