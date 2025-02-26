@@ -40,6 +40,9 @@ Beyond my professional experience, I actively work on **trading algorithms**, **
 
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
-| Example Task | 3h      | Completed  | No Issues        |
+| Creating personal page| 0.5h      | Completed  |     |
+| Creating personal page Template| 0.5h      | Completed  |     |
+| Creating meeting notes page Template| 1h      | Completed  |     |
+
 
 </details>
