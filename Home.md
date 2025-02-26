@@ -31,6 +31,8 @@ Latest discussions and project progress.
 ## 📁 Project
 ### Requirements 
 - [Project Requirements](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements)
+### Elicitation Questions
+- [Related Page](https://github.com/bounswe/bounswe2025group1/wiki/Elicitation-Questions)
 ### Scenarios
 - [Scenario 1](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-1)
 - [Scenario 2](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-2)
