@@ -30,7 +30,8 @@ Latest discussions and project progress.
 
 ## 📁 Project
 ### Scenarios
-- [Scenario 1](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-1) 
+- [Scenario 1](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-1)
+- [Scenario 2](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-2)
 
 ## 📢 Communication Plan  
  
