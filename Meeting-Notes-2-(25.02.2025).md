@@ -37,7 +37,7 @@
 | -- | -- | -- | -- |
 | 1| Create a page for discussed requirements, clean up the draft, request two reviews on your work | Başak Tepe| 26.02.2025
 | 2| Create a page for discussed elicitation questions, clean up the draft, request two reviews on your work | Bahadır Kuşcan| 26.02.2025
-| 3| Create a page for discussed scenarios, clean up the draft, request two reviews on your work | Berat Sayın | 26.02.2025
+| 3| Create a page for discussed scenarios, clean up the draft, request two reviews on your work | Berat Sayın , Ahmet Ayberk Durak| 26.02.2025
 
 
 
