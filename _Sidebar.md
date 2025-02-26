@@ -22,6 +22,10 @@
 - [Meeting Notes 2 (25.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-2-(25.02.2025))
 
 ## 📁 Project
+
+### Requirements 
+- [Project Requirements](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements)
+
 ### Scenarios
 - [Scenario 1](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-1)
 - [Scenario 2](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-2) 
