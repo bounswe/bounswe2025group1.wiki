@@ -38,26 +38,26 @@ The **Community Garden Planner** is an online platform where residents collabora
 ### 2.7 Role-Based Access Control
 - **FR17**: The system shall have different roles (Admin, Member, Guest).
 - **FR18**: Admins shall be able to manage user permissions.
-> - **FR19**: **Admin** role capabilities:  
->   - Full access to create, modify, and delete tasks.  
->   - Full access to create, edit, or remove forum posts (including other users’ posts).  
->   - Ability to update all user profiles and manage system-wide settings.  
->   - Ability to view, edit, and delete any harvest or maintenance schedules.  
->   - Overall responsibility for moderating community interactions (as per FR14).  
->   
-> - **FR20**: **Member** role capabilities:  
->   - Can create, assign, and track tasks (FR4, FR5).  
->   - Can create and comment on forum posts (FR12, FR13).  
->   - Can edit only their own profile information (FR3).  
->   - Can log, view, and update harvest/maintenance schedules (FR7, FR8).  
->   - Receives relevant notifications (FR15, FR16).  
->   
-> - **FR21**: **Guest** role capabilities:  
->   - Has read-only access to public forum posts and basic garden information.  
->   - Cannot create or edit tasks; can only view task summaries.  
->   - Does not have permission to post or comment on the forum.  
->   - Limited or no access to harvest or maintenance scheduling.  
->   - Can upgrade to Member via the registration process (FR1).
+- **FR19**: **Admin** role capabilities:
+  - Full access to create, modify, and delete tasks.
+  - Full access to create, edit, or remove forum posts (including other users’ posts).
+  - Ability to update all user profiles and manage system-wide settings.
+  - Ability to view, edit, and delete any harvest or maintenance schedules.
+  - Overall responsibility for moderating community interactions (as per FR14).
+- **FR20**: **Member** role capabilities:
+  - Can create, assign, and track tasks (FR4, FR5).
+  - Can create and comment on forum posts (FR12, FR13).
+  - Can edit only their own profile information (FR3).
+  - Can log, view, and update harvest/maintenance schedules (FR7, FR8).
+  - Receives relevant notifications (FR15, FR16).
+
+- **FR21**: **Guest** role capabilities:
+  - Has read-only access to public forum posts and basic garden information.
+  - Cannot create or edit tasks; can only view task summaries.
+  - Does not have permission to post or comment on the forum.
+  - Limited or no access to harvest or maintenance scheduling.
+  - Can upgrade to Member via the registration process (FR1).
+
 
 ## 3. Non-Functional Requirements (NFR)
 ### 3.1 Performance
