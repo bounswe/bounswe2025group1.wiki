@@ -1,12 +1,18 @@
 # 🌱 Community Garden Planner - Requirements
 
-Created by: Başak    
-Date: 26.02.2025
+*Created by: Başak*  
+*Date: 26.02.2025*
 
-## 1. Introduction
+<details>
+  <summary> 1. Introduction</summary>
+
 The **Community Garden Planner** is an online platform where residents collaborate to manage shared gardens by planning tasks, tracking harvests, and sharing gardening experiences.
 
-## 2. Functional Requirements (FR)
+</details>
+
+<details>
+  <summary> 2. Functional Requirements (FR)</summary>
+
 ### 2.1 User Management
 - **FR1**: The system shall allow users to register and create an account.
 - **FR2**: The system shall allow users to log in and log out securely.
@@ -50,7 +56,6 @@ The **Community Garden Planner** is an online platform where residents collabora
   - Can edit only their own profile information (FR3).
   - Can log, view, and update harvest/maintenance schedules (FR7, FR8).
   - Receives relevant notifications (FR15, FR16).
-
 - **FR21**: **Guest** role capabilities:
   - Has read-only access to public forum posts and basic garden information.
   - Cannot create or edit tasks; can only view task summaries.
@@ -58,8 +63,11 @@ The **Community Garden Planner** is an online platform where residents collabora
   - Limited or no access to harvest or maintenance scheduling.
   - Can upgrade to Member via the registration process (FR1).
 
+</details>
 
-## 3. Non-Functional Requirements (NFR)
+<details>
+  <summary> 3. Non-Functional Requirements (NFR)</summary>
+
 ### 3.1 Performance
 - **NFR1**: The system shall handle up to 300 concurrent users.
 - **NFR2**: The response time for critical actions (task creation, forum posting) shall not exceed 2 seconds.
@@ -81,9 +89,15 @@ The **Community Garden Planner** is an online platform where residents collabora
 - **NFR10**: The system shall follow a modular architecture to facilitate future updates.
 - **NFR11**: Code documentation shall be maintained for all major modules.
 
----
-Reviewed by:   
-Review date: 
+</details>
 
-Reviewed by:    
-Review date: 
+---
+
+**Reviewed by:**  Ceylanberk Tola
+
+**Review date:**  26.02.2025
+
+
+**Reviewed by:**  Eymen Celikturk
+
+**Review date:**  26.02.2025
