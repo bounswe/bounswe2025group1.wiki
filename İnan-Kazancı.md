@@ -27,3 +27,12 @@ I love traveling and photography. I'm a big fan of the manga One Piece and excit
 | Example Task | 30m    | Completed  | No Issues         |
 
 </details>
+
+<details>
+  <summary>📅 <i>Week 2</i></summary>
+
+| Task Name  | Duration | Result     | Issue of the Task |
+|------------|----------|------------|-------------------|
+| Reviewed questions| 15m    | Completed  | No Issues         |
+
+</details>
