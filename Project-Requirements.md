@@ -91,6 +91,41 @@ The **Community Garden Planner** is an online platform where residents collabora
 
 </details>
 
+
+<details>
+  <summary> Appendix A: Glossary </summary>
+
+**Admin**  
+A user role with full privileges to manage tasks, user permissions, forum posts, and system settings.
+
+**Member**  
+A registered user who can create tasks, comment on forum posts, update harvest or maintenance schedules, and edit their own profile.
+
+**Guest**  
+A user (unauthenticated or minimally authenticated) who has read-only access to certain public forum posts and basic garden info, but limited or no ability to create tasks or post on the forum.
+
+**Task**  
+A gardening-related assignment (e.g., watering, weeding, harvesting) that can be assigned to one or more users, featuring statuses like “Pending,” “In Progress,” or “Completed.”
+
+**Harvest Data**  
+Information about garden yields (plant type, quantity, harvest date, quality notes).
+
+**Maintenance Schedule**  
+A planned set of recurring tasks (e.g., fertilizing, trimming) with scheduled dates or triggers for ongoing garden upkeep.
+
+**Weather API**  
+An external service providing real-time weather data (e.g., temperature, rainfall predictions), used to generate garden reminders or schedule tasks.
+
+**Notifications**  
+Alerts sent via email or in-app messages for task updates, weather alerts, new forum posts, or other garden-related events.
+
+**Moderation**  
+Administrative actions in the Community Forum to remove inappropriate content, manage user posts, or handle user disputes.
+
+**Forum**  
+A discussion board where users can create, edit, and comment on discussion threads about gardening topics.
+
+</details>
 ---
 
 **Reviewed by:**  Ceylanberk Tola
