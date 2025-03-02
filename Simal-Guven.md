@@ -33,10 +33,18 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 |------------|----------|------------|-------------------|
 | Creating Personal Wiki Page | 20m     | Completed  | No Issues        |
 
+</details>
+
+
+<details>
 
   <summary>📅 <i>Week 2</i></summary>
+
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
-| Taking meeting notes (meeting 2), assigning tasks, adding a glossary to requirements | 200m     | Completed  | No Issues        |
+| Attended weekly meeting, took notes and requested one review, assigned week's tasks | 120m     | Completed  | No Issues        |
+| Added a glossary to requirements | 50m     | Completed  | No Issues        |
+
 
 </details>
+
