@@ -1,6 +1,6 @@
 ## User Persona
 
-**John (40)**, is a beginner gardener from New York City. He wants to start growing plants in a community garden near his neighborhood, but he is a bit confused about what kinds of plants would be suitable for the garden. He wants to ask for the advices of the users in the community forum.
+**John (40)** is a beginner gardener from New York City. He wants to start growing plants in a community garden near his neighborhood, but he is a bit confused about what kinds of plants would be suitable for the garden. He wants to ask for the advices of the users in the community forum.
 
 ## Scenario: Ask for Advice on Communitty Forum
 
