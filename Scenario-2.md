@@ -10,3 +10,7 @@
 4. When the question gets a comment, John gets notified.
 5. He replies, and the discussion grows.
 6. When he gets a satisfying answer, he marks the question as "Solved".
+
+**Reviewed by**: Süleyman Tolga Acar
+
+**Review date**: 03.03.2025
