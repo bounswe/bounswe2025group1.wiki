@@ -1,6 +1,6 @@
 ## User Persona
 
-**Jolyne (21)**, is an urban gardener from Orlando, Florida. She grows tomatoes in a shared urban garden. She is quite a forgetful person and often forgets to check the weather forecast, which is very crucial for the growth of her crops, since a drastic drop in temperature may cause the crops to die. She wants to receive a notification in case of such a situation.
+**Jolyne (21)** is an urban gardener from Orlando, Florida. She grows tomatoes in a shared urban garden. She is quite a forgetful person and often forgets to check the weather forecast, which is very crucial for the growth of her crops, since a drastic drop in temperature may cause the crops to die. She wants to receive a notification in case of such a situation.
 
 ## Scenario: Receive a Weather Based Reminder for Crops
 
