@@ -11,3 +11,7 @@
 5. Jolyne receives a notification.
 6. She covers the tomatoes.
 7. She logs into the platform again and confirms that she has covered the tomatoes.
+
+**Reviewed by**: Süleyman Tolga Acar
+
+**Review date**: 03.03.2025
