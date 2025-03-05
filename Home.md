@@ -2,6 +2,9 @@
 
 This wiki serves as the central hub for our project's documentation and collaboration.
 
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/702d5d23-179d-4a10-b8a3-7e6fc8b0631f" />
+
+
 ## 📌 Table of Contents  
 - [👥 Team Members](#-team-members)  
 - [📅 Weekly Meeting Reports](#-weekly-meeting-reports)  
