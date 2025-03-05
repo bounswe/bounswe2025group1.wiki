@@ -86,7 +86,14 @@ The **Community Garden Planner** is an online platform where residents collabora
 ### 3.4 Availability
 - **3.4.1**: The system shall have an uptime of 99.9%.
 - **3.4.2**: Data backups shall be performed daily.
-- **3.4.3**: The system shall provide partial access to users without internet connection.
+- **3.4.3**: The system shall provide a mobile application that supports offline functionality.
+- **3.4.4**: The system shall allow data synchronization for offline access.
+- **3.4.5**: The system shall provide access to previously synchronized data in offline access.
+- **3.4.6**: The system shall allow users to input and store data offline via local data storage.
+- **3.4.7**: The system shall queue offline data entries as pending sync for future synchronization.
+- **3.4.8**: The system shall automatically synchronize offline data entries when internet access is restored.
+- **3.4.9**: The system shall process synchronized data and provide updated information to the user.
+- **3.4.10**: The system shall refresh offline data during synchronization for future access.
 
 ### 3.5 Maintainability
 - **3.5.1**: The system shall follow a modular architecture to facilitate future updates.
@@ -131,6 +138,29 @@ A discussion board where users can create, edit, and comment on discussion threa
 **PoLP (Principle of Least Privilage)**  
 A security concept ensuring that users, applications and systems are granted only the minimum permissions necessary to perform their tasks.
 
+**Mobile Application**  
+A software application designed to run on mobile devices, allowing users to access the platform's features on smartphones or tablets.
+
+**Offline Functionality**  
+The capability of the application to operate without an active internet connection, enabling users to access certain features and data while offline.
+
+**Data Synchronization**  
+The process of ensuring that data remains consistent across the user's device and the central server by updating changes made offline once an internet connection is re-established.
+
+**Local Data Storage**  
+The method of storing data directly on the user's device, allowing access to information without relying on network connectivity.
+
+**Automatic Synchronization**  
+A feature that enables the application to automatically sync data between the local device and the server once an internet connection is detected, without manual intervention.
+
+**Data Refresh**  
+The process of updating stored data to ensure that the most current information is available for offline access during future sessions.
+
+**Pending Sync**  
+A status indicating that locally stored data or user inputs are awaiting synchronization with the central server when an internet connection becomes available.
+
+
+
 </details>
 ---
 
@@ -142,3 +172,8 @@ A security concept ensuring that users, applications and systems are granted onl
 **Reviewed by:**  Eymen Celikturk
 
 **Review date:**  26.02.2025
+
+
+**Reviewed by:**  Bahadır Kuşcan
+
+**Review date:**  04.03.2025
