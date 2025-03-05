@@ -62,6 +62,7 @@ I am **Bahadır Kuşcan**, a junior year computer engineering student at Bogazic
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
 | Reviewing Project Requirements Wiki Page | 30m      | Completed  | [Issue #31](https://github.com/bounswe/bounswe2025group1/issues/31)    |
+| Creating [Scenario 6](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-6) and updating Project Requirements | 1h 30m      | Completed  | [Issue #35](https://github.com/bounswe/bounswe2025group1/issues/35)    |
 
 
 </details>
