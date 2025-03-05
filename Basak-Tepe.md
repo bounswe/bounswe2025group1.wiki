@@ -46,3 +46,15 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 
 
 </details>
+
+<details>
+  <summary>📅 <i>Week 3</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Review merge request for issue templates | 5 minutes | ✅ Completed | No Issues |
+| Create a scenario | 15 minutes | ✅ Completed | No Issues |  
+| Attend Weekly Meeting #3 | 1 hour | 🔄 Pending |  |  
+| Attend customer meeting | 1 hour | 🔄 Pending |   |  
+
+</details>
