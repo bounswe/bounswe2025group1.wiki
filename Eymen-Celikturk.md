@@ -5,11 +5,11 @@ I am **Eymen Celikturk**, a passionate software developer with experience in **h
 
 ## **Technical Skills**  
 - **Programming Languages:**   
-  - Python (Advanced)  
-  - C++ (Advanced)  
-  - C (Advanced)  
-  - Java, Csharp (Mid) 
-  - JavaScript, Next.JS(Mid)  
+  - Python   
+  - C++   
+  - C  
+  - Java, Csharp  
+  - JavaScript, Next.JS 
   
 ## **Work Experience**  
 - 📈 **Quant Developer** – *AizonaTech* *(February 2024 – Present)* 
