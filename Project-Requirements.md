@@ -86,6 +86,7 @@ The **Community Garden Planner** is an online platform where residents collabora
 ### 3.4 Availability
 - **3.4.1**: The system shall have an uptime of 99.9%.
 - **3.4.2**: Data backups shall be performed daily.
+- **3.4.3**: The system shall provide partial access to users without internet connection.
 
 ### 3.5 Maintainability
 - **3.5.1**: The system shall follow a modular architecture to facilitate future updates.
