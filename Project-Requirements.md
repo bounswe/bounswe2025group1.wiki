@@ -41,7 +41,7 @@ The **Community Garden Planner** is an online platform where residents collabora
 
 ### 2.6 Notifications
 - **2.6.1**: The system shall send email or in-app notifications for task updates, weather alerts, and forum activity.
-- **2.6.2**: Users shall have the option to enable/disable notifications.
+- **2.6.2**: Users shall have the option to enable/disable specific notifications individually.
 
 ### 2.7 Role-Based Access Control
 - **2.7.1**: The system shall have different roles (Admin, Member, Guest).
