@@ -48,3 +48,15 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 
 </details>
 
+</details>
+
+<details>
+  <summary>📅 <i>Week 3</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Create a scenario | 45 minutes | ✅ Completed | No Issues |  
+| Attend Weekly Meeting #3 | 1 hour | 🔄 Pending |  |  
+| Attend customer meeting | 1 hour | 🔄 Pending |   |  
+
+</details>
