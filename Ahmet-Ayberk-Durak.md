@@ -49,3 +49,13 @@ Beyond my professional experience, I actively work on **Investbuddy**. Which is 
 | Create Scenarios | 15 min| Completed  | [issue #22](https://github.com/bounswe/bounswe2025group1/issues/22) |
 
 </details>
+
+<details>
+  <summary>📅 <i>Week 3</i></summary>
+
+| Task Name  | Duration | Result     | Issue of the Task |
+|------------|----------|------------|-------------------|
+| Weekly Meeting #3 note taking | 1 hour | Completed  | [issue #42](https://github.com/bounswe/bounswe2025group1/issues/42) |
+
+</details>
+
