@@ -47,5 +47,5 @@
 
 ---
 
-**Reviewed by**: [Ceylanberk Tola]  
-**Review date**: [6 March 2025]  
+**Reviewed by**: []
+**Review date**: []
