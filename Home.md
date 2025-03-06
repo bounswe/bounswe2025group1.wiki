@@ -30,6 +30,7 @@ Meet our team members and explore their contributions:
 Latest discussions and project progress.
 - [Meeting Notes 1 (18.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-1-(18.02.2025))
 - [Meeting Notes 2 (25.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-2-(25.02.2025))
+- [Meeting Notes 3 (06.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-3-(06.03.2025))
 
 ## 📁 Project
 ### Requirements 
