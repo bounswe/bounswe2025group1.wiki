@@ -48,6 +48,7 @@ Latest discussions and project progress.
 
 ## 📢 Communication Plan  
 The team meets every **Thursday @9PM**
+
  
 ## 📖 Contribution Guidelines  
 Interested in contributing? Check out our practices.
