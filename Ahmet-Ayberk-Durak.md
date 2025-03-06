@@ -36,6 +36,16 @@ Beyond my professional experience, I actively work on **Investbuddy**. Which is 
 
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
-| Create a Personal Wiki Page | 30 min| Completed  | [issue #12](https://github.com/bounswe/bounswe2025group1/issues/12#event-16352675183) |
+| Create a Personal Wiki Page | 30 min| Completed  | [issue #12](https://github.com/bounswe/bounswe2025group1/issues/12) |
+| Review Meeting Notes #1 | 5 min| Completed  | [issue #16](https://github.com/bounswe/bounswe2025group1/issues/16) |
+
+</details>
+
+<details>
+  <summary>📅 <i>Week 2</i></summary>
+
+| Task Name  | Duration | Result     | Issue of the Task |
+|------------|----------|------------|-------------------|
+| Create Scenarios | 15 min| Completed  | [issue #22](https://github.com/bounswe/bounswe2025group1/issues/22) |
 
 </details>
