@@ -37,6 +37,7 @@
 - [Scenario 4](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-4)
 - [Scenario 5](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-5)
 - [Scenario 6](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-6)
+- [Scenario 7](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-7)
 
 ## 📚Resources
 - [Git/Github](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)
