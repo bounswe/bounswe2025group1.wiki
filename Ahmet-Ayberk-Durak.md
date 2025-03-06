@@ -36,6 +36,6 @@ Beyond my professional experience, I actively work on **Investbuddy**. Which is 
 
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
-| Example Task | 3h      | Completed  | No Issues        |
+| Create a Personal Wiki Page | 30 min| Completed  | [issue #12](https://github.com/bounswe/bounswe2025group1/issues/12#event-16352675183) |
 
 </details>
