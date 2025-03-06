@@ -25,6 +25,7 @@
 
 ### Requirements 
 - [Project Requirements](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements)
+- [Glossary](https://github.com/bounswe/bounswe2025group1/wiki/Glossary)
 
 ### Elicitation Questions
 - [Related Page](https://github.com/bounswe/bounswe2025group1/wiki/Elicitation-Questions)
