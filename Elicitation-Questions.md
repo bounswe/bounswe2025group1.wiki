@@ -12,6 +12,7 @@ This document outlines a set of elicitation questions designed to gather essenti
 - Does the user want reminders to be sent via email, SMS or in-app notifications?
 - Who are the primary users of the system? (Casual gardeners, experienced volunteers, municipal workers, etc.)
 - How frequently do users engage in gardening activities, and how might this affect their use of the system?
+- What information should be included in a user profile, and which details should members be able to edit?
 
 ## Task & Feature-Oriented Questions
 - What kind of gardening tasks should the system support (e.g. watering, pruning)?
@@ -24,6 +25,9 @@ This document outlines a set of elicitation questions designed to gather essenti
 - Should the users be granted ranks/classes according to their experience/profession?
 - Should there be a feature to schedule group gardening sessions or events?
 - Should the system support reminders for specific tasks based on plant growth cycles?
+- How should the relationship between users and gardens be structured? Can members participate in multiple gardens, or are they assigned to a single garden?
+- Should maintenance tasks be pre-assigned by administrators, or should users have the flexibility to create their own tasks?
+- How should task deadlines be managed? Will there be fixed deadlines or flexible scheduling options?
 
 
 ## Technical & Security Questions
@@ -35,6 +39,10 @@ This document outlines a set of elicitation questions designed to gather essenti
 - Should the system support data backups and recovery in case of accidental deletion?
 - Should user activity logs be maintained for tracking potential misuse or security breaches?
 - How should system performance be optimized for different device types?
+- How should the transition from a regular member to an admin be handled? What permissions should an admin have?
+- Will the platform allow users to create their own communities, similar to Hay Day, where they become admins? 
+- How many admins should each garden have? 
+- Should there be a system-wide admin role?
 
 ---
 **Reviewed by:**  İnan
