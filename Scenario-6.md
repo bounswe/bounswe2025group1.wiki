@@ -12,3 +12,6 @@ Logan (50) is a farmer living in a remote village with limited internet access. 
 6. (3.4.8) Next time Logan gets internet access (e.g., when he visits the market), the app automatically syncs his updates.
 7. (3.4.9) The platform processes the data and updates recommendations, weather alerts, and market price trends.
 8. (3.4.10) Logan receives fresh data for the next offline session, ensuring continuous access to valuable insights.
+
+**Reviewed by**: [Ceylanberk Tola]  
+**Review date**: [6 March 2025]
