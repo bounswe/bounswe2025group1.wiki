@@ -1,6 +1,6 @@
-## 🏠[Home](https://github.com/bounswe/bounswe2025group1/wiki)
+## 🏠 [Home](https://github.com/bounswe/bounswe2025group1/wiki)
 
-## 👥Team Members
+## 👥 Team Members
 - [Ceylanberk Tola](https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola)
 - [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)
 - [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)
@@ -13,13 +13,15 @@
 - [Burak Altunay](https://github.com/bounswe/bounswe2025group1/wiki/Burak-Altunay)
 - [Eymen Celikturk](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk)
 
-## 📄Templates
+## 📄 Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-Template)
 
-## 📅Weekly Meeting Reports
-- [Meeting Notes 1 (18.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-1-(18.02.2025))
-- [Meeting Notes 2 (25.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-2-(25.02.2025))
+## 📅 Meeting Reports
+- [Weekly Meeting 1 Notes (18.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-1-(18.02.2025))
+- [Weekly Meeting 2 Notes (25.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-2-(25.02.2025))
+- [Weekly Meeting 3 Notes (06.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-3-(06.03.2025))
+- [Customer Meeting Notes (06.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Meeting-(06.03.2025))
 
 ## 📁 Project
 
@@ -39,5 +41,5 @@
 - [Scenario 6](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-6)
 - [Scenario 7](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-7)
 
-## 📚Resources
+## 📚 Resources
 - [Git/Github](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)
