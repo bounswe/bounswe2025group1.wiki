@@ -64,6 +64,10 @@ I am **Bahadır Kuşcan**, a junior year computer engineering student at Bogazic
 | Reviewing Project Requirements Wiki Page | 30m      | Completed  | [Issue #31](https://github.com/bounswe/bounswe2025group1/issues/31)    |
 | Creating [Scenario 6](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-6) and updating Project Requirements | 1h 30m      | Completed  | [Issue #35](https://github.com/bounswe/bounswe2025group1/issues/35)    |
 | Creating [Glossary Wiki Page](https://github.com/bounswe/bounswe2025group1/wiki/Glossary) and updating Project Requirements | 20m      | Completed  | [Issue #38](https://github.com/bounswe/bounswe2025group1/issues/38)    |
+| Customer Meeting | 1h      | Completed  | [Issue #41](https://github.com/bounswe/bounswe2025group1/issues/41)    |
+| Weekly Team Meeting #3 | 1h      | Completed  | [Issue #42](https://github.com/bounswe/bounswe2025group1/issues/42)    |
+| Customer Meeting Note Taking/Documentation | 1h 30m | Completed  | [Issue #43](https://github.com/bounswe/bounswe2025group1/issues/43)    |
+
 
 
 </details>
