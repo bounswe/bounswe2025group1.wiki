@@ -40,7 +40,7 @@
 |---------|--------|------|----------|-------------|
 | 1.0     | Başak | 26/02/2025 | Ceylanberk, Eymen | Initial Draft |
 | 1.1     | Bahadır | 06/03/2025 | Eymen | Elaborated on some requirements and added more|
-| 1.2     | İnan | 08/03/2025 | - | Changed the structure of the page |
+| 1.2     | İnan | 08/03/2025 | Eymen | Changed the structure of the page |
 
 ---
 ## Introduction
@@ -215,14 +215,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 ### 4 Availability
 - **4.1**: The system shall have an uptime of 99.9%.
 - **4.2**: Data backups shall be performed daily.
-- **4.3**: The system shall provide a _mobile application_ that supports _offline functionality_.
-- **4.4**: The system shall allow _data synchronization_ for offline access.
-- **4.5**: The system shall provide access to previously synchronized data in offline access.
-- **4.6**: The system shall allow users to input and store data offline via _local data storage_.
-- **4.7**: The system shall queue offline data entries as _pending sync_ for future synchronization.
-- **4.8**: The system shall _automatically synchronize_ offline data entries when internet access is restored.
-- **4.9**: The system shall process synchronized data and provide updated information to the user.
-- **4.10**: The system shall _refresh offline data_ during synchronization for future access.
+- **4.3**: The system shall process synchronized data and provide updated information to the user.
 
 ### 5 Maintainability
 - **5.1**: The system shall follow a modular architecture to facilitate future updates.
