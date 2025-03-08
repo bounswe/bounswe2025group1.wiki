@@ -232,17 +232,3 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **5.1** [Glossary](https://github.com/bounswe/bounswe2025group1/wiki/Glossary) 
 
 ---
-
-**Reviewed by:**  Ceylanberk Tola
-
-**Review date:**  26.02.2025
-
-
-**Reviewed by:**  Eymen Celikturk
-
-**Review date:**  26.02.2025
-
-
-**Reviewed by:**  Bahadır Kuşcan
-
-**Review date:**  04.03.2025
