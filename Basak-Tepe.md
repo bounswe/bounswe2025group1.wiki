@@ -66,5 +66,6 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 |--------------------|------------|------------|----------------|  
 | Create review issue template | 10 minutes | ✅ Completed | No Issues |
 | Create merge request for review issue template | 5 minutes | ✅ Completed | No Issues |
+| Attend Weekly Meeting #4 | 1 hour | Pending |  |  
 
 </details>
