@@ -38,7 +38,7 @@
 
 | # | Details | Assignee(s) | Deadline
 | -- | -- | -- | -- |
-| 1| Create a review issue template | ? | 13.03.2025
+| 1| Create a review issue template | Başak Tepe | 13.03.2025
 | 2| Create review label | ? | 13.03.2025
 | 3| Create a contribution guideline page | ? | 13.03.2025
 
