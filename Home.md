@@ -47,6 +47,9 @@ Latest discussions and project progress.
 - [Scenario 5](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-5)
 - [Scenario 6](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-6)
 - [Scenario 7](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-7)
+- [Scenario 8](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-8)
+- [Scenario 9](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-9)
+- [Scenario 10](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-10)
 
 ## 📢 Communication Plan  
 The team meets every **Thursday @9PM**
