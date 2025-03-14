@@ -25,7 +25,7 @@
 - Deciding on UML diagram plan (Class and Use-Case)  
 
 ## 💬 Discussion Topics  
-- Determining how many people will work on the class diagram  
+- Determining the team size for the Class and Use-Case Diagrams 
 - Time planning and deadlines for UML diagram creation  
 
 ## ✅ Actions  
@@ -34,12 +34,12 @@
 |----|---------------------------------|-----------------|------------|
 | 1  | Updating Scenario 6                         | Bahadır Kuşcan    | 20.03.2025 |
 | 2  | Research about UML Diagrams          | Everyone           | 14.03.2025 |
-| 3  | Poll about Class Diagram Team (3 Members), Use-Case Diagram (8 Members) | Everyone  | 14.03.2025 |
-| 4  | Creating Use-Case Diagram (8 Members) | TBD               | 16.03.2025 |
+| 3  | Poll about Class Diagram Team (8 Members), Use-Case Diagram (3 Members) | Everyone  | 14.03.2025 |
+| 4  | Creating Use-Case Diagram (3 Members) | TBD               | 16.03.2025 |
 | 5  | Creating Class Diagram (8 Members)  | TBD               | 16.03.2025 |
 | 6  | Creating Sequence Diagram             | TBD               | 18.03.2025 |
 
 ## 📌 Reviewer  
 
-- **Reviewer:** [Name]  
-- **Review Date:** [DD/MM/YYYY]  
+- **Reviewer:** Burak Altunay  
+- **Review Date:** 14/03/2025  
