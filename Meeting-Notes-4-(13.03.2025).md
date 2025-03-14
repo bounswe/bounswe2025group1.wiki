@@ -7,18 +7,18 @@
 - **Note Taker:** Ceylanberk Tola  
 
 ## 👥 Attendees  
-- ✅ Süleyman Tolga Acar  
-- ✅ Burak Altunay  
-- ✅ Eymen Esad Çeliktürk  
-- ❌ Ahmet Ayberk Durak  
-- ✅ Şimal Güven  
-- ❌ Mert Emre Işın  
-- ❌ İnan Kazancı  
-- ✅ Muhittin Köybaşı  
-- ❌ Berat Sayın  
-- ✅ Bahadır Kuşcan  
-- ✅ Başak Tepe  
-- ✅ Ceylanberk Tola  
+- [x] Süleyman Tolga Acar
+- [x] Burak Altunay
+- [x] Eymen Esad Çeliktürk
+- [ ] Ahmet Ayberk Durak 
+- [x] Şimal Güven
+- [ ] Mert Emre Işın
+- [ ] İnan Kazancı
+- [x] Muhittin Köybaşı
+- [ ] Berat Sayın
+- [x] Bahadır Kuşcan
+- [x] Başak Tepe
+- [x] Ceylanberk Tola 
 
 ## 📌 Agenda  
 - Talking about UML Diagrams  
