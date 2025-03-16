@@ -67,8 +67,9 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 | Create review issue template | 10 minutes | ✅ Completed | No Issues |
 | Create merge request for review issue template | 5 minutes | ✅ Completed | No Issues |
 | Attend Weekly Meeting #4 | 1 hour | ✅ Completed | No Issues |
-| Attend Class Diagrams Meeting | 1 hour | ✅ Completed | No Issues |
-| Contribute to Class Diagrams (Garden, Plant, Task objects)| 0.5 hour | ✅ Completed | No Issues |
+| Attend Class Diagram Meeting | 1 hour | ✅ Completed | No Issues |
+| Contribute to the Class Diagram (Garden, Plant, Task objects)| 0.5 hour | ✅ Completed | No Issues |
+| Upload the Class Diagram | 5 minutes | ✅ Completed | No Issues |
 
 </details>
 
