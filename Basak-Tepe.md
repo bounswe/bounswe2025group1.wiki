@@ -64,8 +64,7 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Create review issue template | 10 minutes | ✅ Completed | No Issues |
-| Create merge request for review issue template | 5 minutes | ✅ Completed | No Issues |
+| Implement a review issue template & request pull | 15 minutes | ✅ Completed | No Issues |
 | Attend Weekly Meeting #4 | 1 hour | ✅ Completed | No Issues |
 | Attend Class Diagram Meeting | 1 hour | ✅ Completed | No Issues |
 | Contribute to the Class Diagram (Garden, Plant, Task objects)| 0.5 hour | ✅ Completed | No Issues |
@@ -79,6 +78,7 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
+| Implement a workflow for blocking pushes to main & request pull | 15 minutes | ✅ Completed | No Issues |
 | Attend Weekly Meeting #5 | 1 hour | Pending | |
 
 
