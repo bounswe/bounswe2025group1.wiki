@@ -47,6 +47,11 @@
 
 ### Design
 - [Class Diagram](https://github.com/bounswe/bounswe2025group1/wiki/Class-Diagram)
+- [Use Case Diagram #1 - Task Assignment](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram-%231-%E2%80%90-Task-Assignment)
+- [Use Case Diagram #2 - Garden Creation](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram-%232-%E2%80%90-Garden-Creation)
+- [Use Case Diagram #3 - Posting on Forum](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram-%233-%E2%80%90-Posting-on-Forum)
+- [Use Case Diagram #4 - Reporting and Removal of Forum Posts](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram-%234-%E2%80%90-Reporting-and-Removal-of-Forum-Posts)
+- [Use Case Diagram #5 - Changing Personal Information of a Logged In User](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram-%235-%E2%80%90-Changing-Personal-Information-of-a-Logged-In-User)
 
 
 ## 📚 Resources
