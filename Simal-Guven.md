@@ -60,3 +60,27 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 | Attend customer meeting | 1 hour | Completed | No Issues  |  
 
 </details>
+
+
+<details>
+  <summary>📅 <i>Week 4</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Design use case diagram #1 - Task Assignment | 105 minutes | Completed | No Issues |  
+| Attend Weekly Meeting #4 | 1 hour | Completed | No Issues |  
+ 
+
+</details>
+
+
+<details>
+  <summary>📅 <i>Week 4</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Design sequence diagram #1 - Task Assignment | - minutes | Pending | No Issues |  
+| Attend Weekly Meeting #5 | - hour | Pending | No Issues |  
+ 
+
+</details>
