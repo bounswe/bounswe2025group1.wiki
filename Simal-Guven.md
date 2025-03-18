@@ -75,7 +75,7 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 
 
 <details>
-  <summary>📅 <i>Week 4</i></summary>
+  <summary>📅 <i>Week 5</i></summary>
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
