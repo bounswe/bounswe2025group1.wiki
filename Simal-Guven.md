@@ -31,7 +31,7 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 
 | Task Name  | Duration | Result     | Issue of the Task |
 |------------|----------|------------|-------------------|
-| Creating Personal Wiki Page | 20m     | Completed  | No Issues        |
+| Created Personal Wiki Page | 30m     | Completed  | No Issues        |
 
 </details>
 
@@ -55,9 +55,9 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Create a scenario | 45 minutes | Completed | No Issues |  
-| Attend Weekly Meeting #3 | 1 hour | Completed | No Issues |  
-| Attend customer meeting | 1 hour | Completed | No Issues  |  
+| Created scenario #7 | 45 minutes | Completed | No Issues |  
+| Attended Weekly Meeting #3 | 1 hour | Completed | No Issues |  
+| Attended customer meeting | 1 hour | Completed | No Issues  |  
 
 </details>
 
@@ -67,8 +67,8 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Design use case diagram #1 - Task Assignment | 105 minutes | Completed | No Issues |  
-| Attend Weekly Meeting #4 | 1 hour | Completed | No Issues |  
+| Designed use case diagram #1 - Task Assignment | 105 minutes | Completed | No Issues |  
+| Attended Weekly Meeting #4 | 1 hour | Completed | No Issues |  
  
 
 </details>
@@ -79,8 +79,8 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Design sequence diagram #1 - Task Assignment | - minutes | Pending | No Issues |  
-| Attend Weekly Meeting #5 | - hour | Pending | No Issues |  
+| Designed sequence diagram #1 - Task Assignment | - minutes | Pending | No Issues |  
+| Attended Weekly Meeting #5 | - hour | Pending | No Issues |  
  
 
 </details>
