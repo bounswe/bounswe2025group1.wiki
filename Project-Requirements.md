@@ -41,6 +41,7 @@
 | 1.0     | Başak | 26/02/2025 | Ceylanberk, Eymen | Initial Draft |
 | 1.1     | Bahadır | 06/03/2025 | Eymen | Elaborated on some requirements and added more|
 | 1.2     | İnan | 08/03/2025 | Eymen | Changed the structure of the page |
+| 1.3     | Başak | 19/03/2025 | - | Employ changes from moodle feedback |
 
 ---
 ## Introduction
@@ -56,12 +57,13 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ### **1 User Management**
 
-- **1.1**: The system shall allow users to register and create an account using email, username, name, surname, password, and optional location information.  
+- **1.1**: Users shall be able to register and create an account using email, username, name, surname, password, and optional location information.
 - **1.2**: The system shall allow users to log in and log out securely.  
 - **1.3**: Users shall be able to edit all their profile information.  
 - **1.4**: Users shall be able to upload optional profile pictures.  
-- **1.5**: Users shall be able to follow other users to filter forum posts based on followed users.  
-- **1.6**: The system shall recommend nearby gardens for users who provided their location information.  
+- **1.5**: Users shall be able to follow other users.  
+- **1.6**: Users shall be able to filter the forum feed to display only posts from users they follow.
+- **1.7**: The system shall recommend nearby gardens for users who provided their location information.  
 
 ---
 
@@ -69,12 +71,12 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 - **2.1**: The system shall allow users to create, assign, update, and delete gardening tasks.  
 - **2.2**: Users shall be able to track task progress with status updates (e.g., "Pending," "In Progress," "Completed").  
-- **2.3**: There shall be predefined task types and an option for creating custom task types.  
-- **2.4**: Tasks shall include a title, description, and optional deadline.  
-- **2.5**: Tasks shall support multiple assignees if necessary.  
+- **2.3**: The system shall provide a set of predefined task types (system-defined), and users shall have the option to create custom (user-defined)task types.
+- **2.4**: The systems shall have tasks with a title, description, and optional deadline.  
+- **2.5**: The system shall allow users to assign multiple assignees to tasks. 
 - **2.6**: The system shall support tasks without assignees, allowing users to self-assign on a voluntary basis.  
 - **2.7**: Users shall be able to accept or decline tasks assigned to them.  
-- **2.8**: Task notifications shall be sent to assigned users.  
+- **2.8**: The system shall send task notifications to assigned users.  
 
 ---
 
@@ -82,7 +84,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 - **3.1**: Users shall be able to log and track harvest data (e.g., plant type, quantity, date).  
 - **3.2**: The system shall allow users to schedule maintenance tasks.  
-- **3.3**: Users shall receive maintenance reminders.  
+- **3.3**: The system shall send automated maintenance reminders to users based on scheduled maintenance tasks.
 - **3.4**: The system shall support a calendar structure for scheduling tasks and maintenance based on specific dates.  
 
 ---
@@ -90,7 +92,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 ### **4 Weather-Based Gardening Reminders**
 
 - **4.1**: The system shall integrate with a weather API to fetch real-time weather data.  
-- **4.2**: Users shall receive gardening reminders based on weather conditions.  
+- **4.2**: Users shall receive automated gardening reminders based on weather conditions from API.
 
 ---
 
@@ -98,9 +100,9 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 - **5.1**: Users shall be able to create, edit, and delete discussion posts.  
 - **5.2**: Users shall be able to comment on forum posts.  
-- **5.3**: Admins shall have moderation rights, including the ability to delete inappropriate content.  
-- **5.4**: Moderators shall be authorized to delete inappropriate content and manage user reports.  
-- **5.5**: Guests shall have read-only access to public forum posts.  
+- **5.3**: The system shall provide admins with moderation rights, including the ability to delete inappropriate content.  
+- **5.4**: The system shall provide moderators with authorization to delete inappropriate content and manage user reports.  
+- **5.5**: The system shall provide read-only access to public forum posts for guests.  
 - **5.6**: Users shall be able to report inappropriate posts to moderators.  
 
 ---
@@ -109,7 +111,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 - **6.1**: The system shall send email or in-app notifications for task updates, weather alerts, and forum activity.  
 - **6.2**: Users shall have the option to enable or disable specific notifications individually.  
-- **6.3**: Notifications shall be sent for tasks nearing their deadlines.  
+- **6.3**: The system shall **send** notifications for tasks nearing their deadlines.  
 
 ---
 
@@ -125,47 +127,47 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ##### **7.1.2 System Administrator Role**
 
-- **7.1.2.1**: There shall be a single or a limited number of **System Administrator(s)** with full control over the platform.  
-- **7.1.2.2**: **System Administrator(s)** shall be able to manage every forum post on the platform.  
-- **7.1.2.3**: **System Administrator(s)** shall be able to manage any title in any garden.  
-- **7.1.2.4**: **System Administrator(s)** shall have the authority to close gardens if abuse of the software is detected.  
-- **7.1.2.5**: **System Administrator(s)** shall manage **Moderators** and system-related issues exclusively.  
+- **7.1.2.1**: The system shall have a single or a limited number of **System Administrator(s)** with full control over the platform.  
+- **7.1.2.2**: The system shall let **System Administrator(s)** manage every forum post on the platform.  
+- **7.1.2.3**: The system shall let **System Administrator(s)** manage any title in any garden.  
+- **7.1.2.4**: The system shall let **System Administrator(s)** have the authority to close gardens if abuse of the software is detected.  
+- **7.1.2.5**: The system shall let **System Administrator(s)** manage **Moderators** and system-related issues exclusively.  
 
 ---
 
 #### **7.1.3 Moderator Role**
 
 - **7.1.3.1**: The system shall support a variable number of **Moderators**.  
-- **7.1.3.2**: **Moderators** shall be authorized to manage forum content, including deleting inappropriate posts.  
-- **7.1.3.3**: **Moderators** shall have the authority to receive user reports and take appropriate actions.  
-- **7.1.3.4**: **Moderators** shall be authorized to remove gardens based on user reports or observed violations.  
-- **7.1.3.5**: **Moderators** shall have the authority to ban users who abuse the system.  
+- **7.1.3.2**: The system shall let **Moderators** manage forum content, including deleting inappropriate posts.  
+- **7.1.3.3**: The system shall let **Moderators** receive user reports and take appropriate actions.  
+- **7.1.3.4**: The system shall let **Moderators** remove gardens based on user reports or observed violations.  
+- **7.1.3.5**: The system shall let **Moderators** ban users who abuse the system.  
 
 ---
 
 #### **7.1.4 Member Role**
 
 - **7.1.4.1**: Users who register to the platform shall automatically become **Members**.  
-- **7.1.4.2**: **Members** shall be able to request to join a garden.  
-- **7.1.4.3**: **Members** shall be able to leave a garden.  
-- **7.1.4.4**: **Members** shall be able to create a garden.  
-- **7.1.4.5**: **Members** shall be able to create, assign, and track tasks within the gardens they belong to.  
-- **7.1.4.6**: **Members** shall be able to create and comment on forum posts.  
-- **7.1.4.7**: **Members** shall be able to edit only their own profile information.  
-- **7.1.4.8**: **Members** shall be able to log, view, and update harvest and maintenance schedules within the gardens they belong to.  
-- **7.1.4.9**: **Members** shall receive relevant notifications about tasks, posts, and garden activities.  
-- **7.1.4.10**: **Members** shall be able to accept or decline tasks assigned to them.  
+- **7.1.4.2**: The system shall let **Members** request to join a garden.  
+- **7.1.4.3**: The system shall let **Members** leave a garden.  
+- **7.1.4.4**: The system shall let **Members** create a garden.  
+- **7.1.4.5**: The system shall let **Members** create, assign, and track tasks within the gardens they belong to.  
+- **7.1.4.6**: The system shall let **Members** screate and comment on forum posts.  
+- **7.1.4.7**: The system shall let **Members** edit only their own profile information.  
+- **7.1.4.8**: The system shall let **Members** log, view, and update harvest and maintenance schedules within the gardens they belong to.  
+- **7.1.4.9**: The system shall let **Members** receive relevant notifications about tasks, posts, and garden activities.  
+- **7.1.4.10**: The system shall let **Members** accept or decline tasks assigned to them.  
 
 ---
 
 #### **7.1.5 Guest Role**
 
-- **7.1.5.1**: **Guests** (users without an account) shall have read-only access to public forum posts.  
-- **7.1.5.2**: **Guests** shall have read-only access to basic garden information.  
-- **7.1.5.3**: **Guests** shall not have the ability to create or edit tasks; they may only view task summaries if publicly accessible.  
-- **7.1.5.4**: **Guests** shall not have permission to post or comment on the forum.  
-- **7.1.5.5**: **Guests** shall have limited or no access to harvest or maintenance scheduling information.  
-- **7.1.5.6**: **Guests** shall be able to upgrade to **Member** status via the registration process.  
+- **7.1.5.1**: The system shall let **Guests** (users without an account) have read-only access to public forum posts.  
+- **7.1.5.2**: The system shall let **Guests** have read-only access to basic garden information.  
+- **7.1.5.3**: The system shall not let **Guests** create or edit tasks; they may only view task summaries if publicly accessible.  
+- **7.1.5.4**: The system shall not let **Guests** post or comment on the forum.  
+- **7.1.5.5**: The system shall not let **Guests** view harvest or maintenance scheduling information.  
+- **7.1.5.6**: The system shall let **Guests** upgrade to **Member** status via the registration process.  
 
 ---
 
@@ -176,30 +178,30 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 #### **7.6.1 Manager Role**
 
 - **7.6.1.1**: The user who creates a garden shall automatically become the **Manager** of that garden.  
-- **7.6.1.2**: **Managers** shall have full control over their garden, including assigning tasks, managing members, and editing garden settings.  
-- **7.6.1.3**: **Managers** shall be able to accept or remove members from their garden.  
-- **7.6.1.4**: **Managers** shall be able to appoint other **Members** as additional **Managers** of the garden.  
-- **7.6.1.5**: **Managers** shall have full access to create, modify, and delete tasks.  
-- **7.6.1.6**: **Managers** shall have the ability to view, edit, and delete any harvest or maintenance schedules for their garden.  
-- **7.6.1.7**: **Managers** shall have full control to manage and moderate forum posts within their garden.  
-- **7.6.1.8**: **Managers** shall be able to create custom tasks.  
+- **7.6.1.2**: The system shall let **Managers** have full control over their garden, including assigning tasks, managing members, and editing garden settings.  
+- **7.6.1.3**: The system shall let **Managers** accept or remove members from their garden.  
+- **7.6.1.4**: The system shall let **Managers** appoint other **Members** as additional **Managers** of the garden.  
+- **7.6.1.5**: The system shall let **Managers** access to create, modify, and delete tasks.  
+- **7.6.1.6**: The system shall let **Managers** view, edit, and delete any harvest or maintenance schedules for their garden.  
+- **7.6.1.7**: The system shall let **Managers** manage and moderate forum posts within their garden.  
+- **7.6.1.8**: The system shall let **Managers** create custom tasks.  
 
 ---
 
 #### **7.6.2 Worker Role**
 
-- **7.6.2.1**: **Members** who are accepted into a garden shall become **Workers** in that garden.  
-- **7.6.2.2**: **Workers** shall be able to accept or decline tasks assigned by a **Manager**.  
-- **7.6.2.3**: **Workers** shall be able to update the status of tasks assigned to them.  
-- **7.6.2.4**: **Workers** shall be able to log, view, and update harvest and maintenance schedules for tasks assigned to them.  
-- **7.6.2.5**: **Workers** shall have permission to post and comment on forum posts within the gardens they belong to.  
+- **7.6.2.1**: The system shall let **Members** who are accepted into a garden shall become **Workers** in that garden.  
+- **7.6.2.2**: The system shall let **Workers** accept or decline tasks assigned by a **Manager**.  
+- **7.6.2.3**: The system shall let **Workers** update the status of tasks assigned to them.  
+- **7.6.2.4**: The system shall let **Workers** log, view, and update harvest and maintenance schedules for tasks assigned to them.  
+- **7.6.2.5**: The system shall let **Workers** post and comment on forum posts within the gardens they belong to.  
 
 
 ## Non-Functional Requirements
 
 ### 1 Performance
 - **1.1**: The system shall handle up to 300 concurrent users.
-- **1.2**: The response time for critical actions (task creation, forum posting) shall not exceed 2 seconds.
+- **1.2**:  The system shall have a response time for critical actions (task creation, forum posting) less than 2 seconds.
 
 ### 2 Security
 - **2.1**: The system shall enforce HTTPS for secure communication.
