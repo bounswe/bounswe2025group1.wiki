@@ -73,7 +73,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **2.1**: The system shall allow users to create, assign, update, and delete gardening tasks.  
 - **2.2**: Users shall be able to track task progress with status updates (e.g., "Pending," "In Progress," "Completed").  
 - **2.3**: The system shall provide a set of predefined task types (system-defined): harvest and maintanence schedules, and users shall have the option to create custom (user-defined) task types.
-- **2.4**: The systems shall have tasks with a title, description, and optional deadline.  
+- **2.4**: The system shall have tasks with a title, description, and optional deadline.  
 - **2.5**: The system shall allow users to assign multiple assignees to tasks. 
 - **2.6**: The system shall support tasks without assignees, allowing users to self-assign on a voluntary basis.  
 - **2.7**: Users shall be able to accept or decline tasks assigned to them.  
@@ -153,7 +153,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **7.1.4.3**: The system shall let **Members** leave a garden.  
 - **7.1.4.4**: The system shall let **Members** create a garden.  
 - **7.1.4.5**: The system shall let **Members** create, assign, and track tasks within the gardens they manage.  
-- **7.1.4.6**: The system shall let **Members** screate and comment on forum posts.  
+- **7.1.4.6**: The system shall let **Members** create and comment on forum posts.  
 - **7.1.4.7**: The system shall let **Members** edit only their own profile information.  
 - **7.1.4.8**: The system shall let **Members** log, view, and update harvest and maintenance schedules within the gardens they belong to.  
 - **7.1.4.9**: The system shall let **Members** receive relevant notifications about tasks, posts, and garden activities.  
