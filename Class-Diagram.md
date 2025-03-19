@@ -54,6 +54,7 @@ classDiagram
     Task <|-- CustomTask
 
      class WeatherService {
+        -String weatherData
         +fetchWeatherData()
         +sendWeatherAlerts()
     }
