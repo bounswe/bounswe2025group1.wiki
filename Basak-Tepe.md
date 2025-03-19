@@ -78,7 +78,12 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Implement a workflow for blocking pushes to main & request pull | 15 minutes | ✅ Completed | No Issues |
+| Implement a workflow for blocking pushes to main & request pull | 15 minutes | ✅ Completed | This will not help us |
+| Update review issue template to cover different types of reviews | 10 minutes | ✅ Completed | No Issues |
+| Attend Use Case #3 formation meeting | 0.5 hour | ✅ Completed | No Issues |
+| Update SRS based on Moodle feedback | 20 minutes | ✅ Completed | No Issues |
+| Update the Class Diagram | 5 minutes | Pending | |
+| Update the Use Case Diagram (Combine all 4) | 5 minutes | Pending | |
 | Attend Weekly Meeting #5 | 1 hour | Pending | |
 
 
