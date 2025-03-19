@@ -41,7 +41,8 @@
 | 1.0     | Başak | 26/02/2025 | Ceylanberk, Eymen | Initial Draft |
 | 1.1     | Bahadır | 06/03/2025 | Eymen | Elaborated on some requirements and added more|
 | 1.2     | İnan | 08/03/2025 | Eymen | Changed the structure of the page |
-| 1.3     | Başak | 19/03/2025 | - | Employ changes from moodle feedback |
+| 1.3     | Başak | 19/03/2025 | Bahadır | Employ changes from moodle feedback |
+| 1.4     | Bahadır | 19/03/2025 | - | Revision After Review: Elaborations and Fixes |
 
 ---
 ## Introduction
@@ -55,7 +56,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ---
 
-### **1 User Management**
+### **1. User Management**
 
 - **1.1**: Users shall be able to register and create an account using email, username, name, surname, password, and optional location information.
 - **1.2**: The system shall allow users to log in and log out securely.  
@@ -67,11 +68,11 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ---
 
-### **2 Task Assignments & Tracking**
+### **2. Task Assignments & Tracking**
 
 - **2.1**: The system shall allow users to create, assign, update, and delete gardening tasks.  
 - **2.2**: Users shall be able to track task progress with status updates (e.g., "Pending," "In Progress," "Completed").  
-- **2.3**: The system shall provide a set of predefined task types (system-defined), and users shall have the option to create custom (user-defined)task types.
+- **2.3**: The system shall provide a set of predefined task types (system-defined): harvest and maintanence schedules, and users shall have the option to create custom (user-defined) task types.
 - **2.4**: The systems shall have tasks with a title, description, and optional deadline.  
 - **2.5**: The system shall allow users to assign multiple assignees to tasks. 
 - **2.6**: The system shall support tasks without assignees, allowing users to self-assign on a voluntary basis.  
@@ -80,7 +81,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ---
 
-### **3 Harvest & Maintenance Scheduling**
+### **3. Harvest & Maintenance Scheduling**
 
 - **3.1**: Users shall be able to log and track harvest data (e.g., plant type, quantity, date).  
 - **3.2**: The system shall allow users to schedule maintenance tasks.  
@@ -89,25 +90,25 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ---
 
-### **4 Weather-Based Gardening Reminders**
+### **4. Weather-Based Gardening Reminders**
 
 - **4.1**: The system shall integrate with a weather API to fetch real-time weather data.  
 - **4.2**: Users shall receive automated gardening reminders based on weather conditions from API.
 
 ---
 
-### **5 Community Forum**
+### **5. Community Forum**
 
 - **5.1**: Users shall be able to create, edit, and delete discussion posts.  
 - **5.2**: Users shall be able to comment on forum posts.  
-- **5.3**: The system shall provide admins with moderation rights, including the ability to delete inappropriate content.  
-- **5.4**: The system shall provide moderators with authorization to delete inappropriate content and manage user reports.  
+- **5.3**: The system shall provide system administrators with moderation rights, including the ability to delete inappropriate content.  
+- **5.4**: The system shall provide moderators with authorization to delete inappropriate content, manage user reports and alter forum posts.  
 - **5.5**: The system shall provide read-only access to public forum posts for guests.  
 - **5.6**: Users shall be able to report inappropriate posts to moderators.  
 
 ---
 
-### **6 Notifications**
+### **6. Notifications**
 
 - **6.1**: The system shall send email or in-app notifications for task updates, weather alerts, and forum activity.  
 - **6.2**: Users shall have the option to enable or disable specific notifications individually.  
@@ -115,7 +116,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ---
 
-### **7 Role-Based Access Control**
+### **7. Role-Based Access Control**
 
 ---
 
@@ -138,7 +139,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 #### **7.1.3 Moderator Role**
 
 - **7.1.3.1**: The system shall support a variable number of **Moderators**.  
-- **7.1.3.2**: The system shall let **Moderators** manage forum content, including deleting inappropriate posts.  
+- **7.1.3.2**: The system shall let **Moderators** manage forum content, including deleting inappropriate posts and alter posts.  
 - **7.1.3.3**: The system shall let **Moderators** receive user reports and take appropriate actions.  
 - **7.1.3.4**: The system shall let **Moderators** remove gardens based on user reports or observed violations.  
 - **7.1.3.5**: The system shall let **Moderators** ban users who abuse the system.  
@@ -151,7 +152,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **7.1.4.2**: The system shall let **Members** request to join a garden.  
 - **7.1.4.3**: The system shall let **Members** leave a garden.  
 - **7.1.4.4**: The system shall let **Members** create a garden.  
-- **7.1.4.5**: The system shall let **Members** create, assign, and track tasks within the gardens they belong to.  
+- **7.1.4.5**: The system shall let **Members** create, assign, and track tasks within the gardens they manage.  
 - **7.1.4.6**: The system shall let **Members** screate and comment on forum posts.  
 - **7.1.4.7**: The system shall let **Members** edit only their own profile information.  
 - **7.1.4.8**: The system shall let **Members** log, view, and update harvest and maintenance schedules within the gardens they belong to.  
@@ -163,7 +164,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 #### **7.1.5 Guest Role**
 
 - **7.1.5.1**: The system shall let **Guests** (users without an account) have read-only access to public forum posts.  
-- **7.1.5.2**: The system shall let **Guests** have read-only access to basic garden information.  
+- **7.1.5.2**: The system shall let **Guests** have read-only access to basic garden information (garden name, location etc.).  
 - **7.1.5.3**: The system shall not let **Guests** create or edit tasks; they may only view task summaries if publicly accessible.  
 - **7.1.5.4**: The system shall not let **Guests** post or comment on the forum.  
 - **7.1.5.5**: The system shall not let **Guests** view harvest or maintenance scheduling information.  
@@ -178,13 +179,12 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 #### **7.6.1 Manager Role**
 
 - **7.6.1.1**: The user who creates a garden shall automatically become the **Manager** of that garden.  
-- **7.6.1.2**: The system shall let **Managers** have full control over their garden, including assigning tasks, managing members, and editing garden settings.  
+- **7.6.1.2**: The system shall let **Managers** assign tasks to members of the garden.
 - **7.6.1.3**: The system shall let **Managers** accept or remove members from their garden.  
 - **7.6.1.4**: The system shall let **Managers** appoint other **Members** as additional **Managers** of the garden.  
 - **7.6.1.5**: The system shall let **Managers** access to create, modify, and delete tasks.  
-- **7.6.1.6**: The system shall let **Managers** view, edit, and delete any harvest or maintenance schedules for their garden.  
-- **7.6.1.7**: The system shall let **Managers** manage and moderate forum posts within their garden.  
-- **7.6.1.8**: The system shall let **Managers** create custom tasks.  
+- **7.6.1.6**: The system shall let **Managers** view, edit, and delete any harvest or maintenance schedules for their garden. 
+- **7.6.1.7**: The system shall let **Managers** create custom task types.  
 
 ---
 
@@ -199,31 +199,31 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ## Non-Functional Requirements
 
-### 1 Performance
-- **1.1**: The system shall handle up to 300 concurrent users.
-- **1.2**:  The system shall have a response time for critical actions (task creation, forum posting) less than 2 seconds.
+### 8. Performance
+- **8.1**: The system shall handle up to 300 concurrent users.
+- **8.2**:  The system shall have a response time for critical actions (task creation, forum posting) less than 2 seconds.
 
-### 2 Security
-- **2.1**: The system shall enforce HTTPS for secure communication.
-- **2.2**: User authentication shall be implemented using OAuth or JWT.
-- **2.3**: Passwords shall be stored securely using hashing.
-- **2.4**: Latest available versions of development tools (frameworks, libraries etc.) shall be used.
-- **2.5**: _PoLP (Principle of Least Privilage)_ shall be enforced.
+### 9. Security
+- **9.1**: The system shall enforce HTTPS for secure communication.
+- **9.2**: User authentication shall be implemented using OAuth or JWT.
+- **9.3**: Passwords shall be stored securely using hashing.
+- **9.4**: Latest available versions of development tools (frameworks, libraries etc.) shall be used.
+- **9.5**: _PoLP (Principle of Least Privilage)_ shall be enforced.
 
-### 3 Usability
-- **3.1**: The UI shall be mobile-friendly and accessible.
-- **3.2**: Users shall be able to navigate the system with minimal training.
+### 10. Usability
+- **10.1**: The UI must be responsive and comply with accessibility standards.
+- **10.2**: Users shall be able to navigate the system with minimal training.
 
-### 4 Availability
-- **4.1**: The system shall have an uptime of 99.9%.
-- **4.2**: Data backups shall be performed daily.
-- **4.3**: The system shall process synchronized data and provide updated information to the user.
+### 11. Availability
+- **11.1**: The system shall have an uptime of 99.9%.
+- **11.2**: Data backups shall be performed daily.
+- **11.3**: The system shall process synchronized data and provide updated information to the user.
 
-### 5 Maintainability
-- **5.1**: The system shall follow a modular architecture to facilitate future updates.
-- **5.2**: Code documentation shall be maintained for all major modules.
+### 12. Maintainability
+- **12.1**: The system shall follow a modular architecture to facilitate future updates.
+- **12.2**: Code documentation shall be maintained for all major modules.
 
 ## Appendix
-- **5.1** [Glossary](https://github.com/bounswe/bounswe2025group1/wiki/Glossary) 
+- **A.** [Glossary](https://github.com/bounswe/bounswe2025group1/wiki/Glossary) 
 
 ---
