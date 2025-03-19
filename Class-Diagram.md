@@ -1,7 +1,7 @@
 ```mermaid 
 classDiagram
-    %% User Management Classes
-    class User {
+    %% User Management Classes    
+     class User {
         -int userId
         -String email
         -String username
@@ -16,26 +16,52 @@ classDiagram
         +uploadProfilePicture()
         +followUser()
         +unfollowUser()
+        +filterForumFeed()
     }
 
-    %% Task Management Classes
-    class Task {
+        class Task {
+        <<abstract>>
         -int taskId
         -String title
         -String description
-        -DateTime deadline
+        -DateTime date or deadline
         -TaskStatus status
-        -TaskType type
+        -AssignmentStatus assignmentStatus
         -Set<User> assignees
-        -boolean isCustom
-        -String harvestType     %% Only for HARVEST tasks
-        -double harvestAmount   %% Only for HARVEST tasks
         +create()
         +update()
         +delete()
         +changeStatus()
         +assignUser()
+        +acceptTask()
+        +declineTask()
     }
+
+    class HarvestTask {
+        -Map<Plant, double> harvestAmounts
+    }
+    
+    class MaintenanceTask {
+        -String maintenanceType
+    }
+
+    class CustomTask {
+        -String customType
+    }
+
+    Task <|-- HarvestTask
+    Task <|-- MaintenanceTask
+    Task <|-- CustomTask
+
+     class WeatherService {
+        +fetchWeatherData()
+        +sendWeatherAlerts()
+    }
+
+    class ForumFeed {
+        +filterByFollowedUsers()
+    }
+    
 
     %% Garden Management Classes
     class Garden {
@@ -52,7 +78,7 @@ classDiagram
         +removeMember()
         +appointManager()
     }
-
+    
     class GardenMembership {
         -int membershipId
         -DateTime joinDate
@@ -69,16 +95,14 @@ classDiagram
         -String species
         -String careInstructions
         -String photoUrl
-        -String growthStage
         +add()
         +update()
         +getDetails()
         +uploadPhoto()
-        +logWatering()
     }
 
-    %% Forum and Communication Classes
-    class ForumPost {
+    %% Forum and Communication Classes    
+     class ForumPost {
         -int postId
         -String title
         -String content
@@ -89,6 +113,7 @@ classDiagram
         +delete()
         +report()
     }
+
 
     class Comment {
         -int commentId
@@ -127,11 +152,29 @@ classDiagram
         COMPLETED
     }
 
+     %% Garden Roles (Now Properly Defined)
     class GardenRole {
-        <<enumeration>>
-        MANAGER
-        WORKER
+        <<abstract>>
     }
+
+    class Manager {
+        + manageGarden()
+        + assignTasks()
+        + acceptOrRemoveMembers()
+        + createCustomTasks()
+        + editGardenDetails()
+    }
+
+    class Worker {
+        + acceptOrDeclineTask()
+        + completeAssignedTask()
+        + logMaintenance()
+        + logHarvest()
+        + commentOnGardenForum()
+    }
+    
+    GardenRole <|-- Manager
+    GardenRole <|-- Worker
 
     class NotificationType {
         <<enumeration>>
@@ -144,20 +187,46 @@ classDiagram
         HARVEST_READY
     }
 
-    class SystemRole {
-        <<enumeration>>
-        SYSTEM_ADMINISTRATOR
-        MODERATOR
-        MEMBER
-        GUEST
+      class SystemRole {
+        <<abstract>>
     }
     
-    class TaskType {
-        <<enumeration>>
-        MAINTENANCE
-        HARVEST
+    
+    class SystemAdministrator {
+        + manageUsers()
+        + manageForums()
+        + closeGarden()
+        + appointModerators()
     }
 
+    class Moderator {
+        + reviewReport()
+        + deleteInappropriateContent()
+        + banUser()
+    }
+
+    class Member {
+        + requestJoinGarden()
+        + leaveGarden()
+        + createTask()
+        + acceptTask()
+        + commentOnForum()
+        + logHarvest()
+    }
+
+    class Guest {
+        + viewPublicPosts()
+        + viewPublicGardens()
+        + register()
+    }
+    
+    SystemRole <|-- SystemAdministrator
+    SystemRole <|-- Moderator
+    SystemRole <|-- Member
+    SystemRole <|-- Guest
+    
+ 
+    
     %% Relationships
     User "1" -- "*" User : follows
     User "*" -- "1" SystemRole : has
@@ -177,5 +246,10 @@ classDiagram
     GardenMembership "*" -- "1" GardenRole : has
 
     Garden "1" -- "*" Plant : has
+    
+    WeatherService "*" -- "1" Notification : sends alerts
+    Notification "*" -- "1" User : received by
+    ForumFeed "1" -- "*" ForumPost : contains
+
 
 ```
