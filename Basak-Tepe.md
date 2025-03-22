@@ -13,8 +13,6 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 ### **Experience**
 - **Data Engineering Intern** – Eczacıbaşı Bilişim (Python)  
 - **Full Stack Developer Intern** – SunExpress Airlines (C#, React)  
-- **Backend Developer Intern** – Defia (Spring)  
-- **Frontend Developer Intern** – PrimeTek Informatics (Vue.js)  
 
 ### **Contact**  
 📧 **Email:** basak.tepe@std.bogazici.edu.tr
@@ -32,7 +30,7 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 |--------------------|------------|------------|----------------|  
 | Create Personal Wiki Page | 15 minutes | ✅ Completed | No Issues |
 | Edit Home Wiki Page     | 10 minutes | ✅ Completed | No Issues |  
-| Take Weekly Meeting  #1 Notes   | 35 minutes | ✅ Completed | No Issues |  
+| Take Weekly Meeting #1 Notes   | 35 minutes | ✅ Completed | No Issues |  
 </details>
 
 <details>
@@ -64,7 +62,7 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Implement a review issue template & request pull | 15 minutes | ✅ Completed | No Issues |
+| Implement a review issue template | 15 minutes | ✅ Completed | No Issues |
 | Attend Weekly Meeting #4 | 1 hour | ✅ Completed | No Issues |
 | Attend Class Diagram Meeting | 1 hour | ✅ Completed | No Issues |
 | Contribute to the Class Diagram (Garden, Plant, Task objects)| 0.5 hour | ✅ Completed | No Issues |
@@ -78,13 +76,17 @@ I'm **Basak**, a senior year **Computer Engineering** student, deeply interested
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Implement a workflow for blocking pushes to main & request pull | 15 minutes | ✅ Completed | This will not help us |
-| Update review issue template to cover different types of reviews | 10 minutes | ✅ Completed | No Issues |
+| Update review issue template to cover different types | 10 minutes | ✅ Completed | No Issues |
 | Attend Use Case #3 formation meeting | 0.5 hour | ✅ Completed | No Issues |
 | Update SRS based on Moodle feedback | 20 minutes | ✅ Completed | No Issues |
-| Update the Class Diagram | 5 minutes | Pending | |
-| Update the Use Case Diagram (Combine all 4) | 5 minutes | Pending | |
-| Attend Weekly Meeting #5 | 1 hour | Pending | |
+| Update the Class Diagram | 25 minutes | ✅ Completed | No Issues |
+| Update the Use Case Diagram (Combine all 4 / with Şimal)| 20 minutes | Pending | |
+| Take Weekly Meeting  #5 Notes | 20 minutes | ✅ Completed | No Issues |
+| Form project task board | 10 minutes | ✅ Completed | No Issues |
 
 
+</details>
+
+<details>
+  <summary>📅 <i>Week 6</i></summary>
 </details>
