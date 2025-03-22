@@ -1,12 +1,10 @@
 # **About Me**  
 
 Hello ✨
-I'm **Basak**, a senior year **Computer Engineering** student, deeply interested in **arts and technology**.
+I'm **Basak**, a senior year **Computer Engineering** student, interested in **arts and technology**.
 
 ### 👩‍💻 **Technical Skills & Interests**
 - 💻 **Building Software**: Currently interning as a Data Engineer, I often work with **Python, SQL, and Airflow**. 
-- 🖼️ **Image Processing**: Experienced with **OpenCV and OCR technologies**.
-- 🌐 **Web Scraping**: Worked with **Selenium, Cloudsraper, and BeautifulSoup** libraries.
 - 🎨 **Arts**: Passionate about classical music, sculpture, mosaics, photography, culinary arts, and oil painting. 
 - ✈️ **Traveling**: Love exploring new places and cultures whenever possible.
 
