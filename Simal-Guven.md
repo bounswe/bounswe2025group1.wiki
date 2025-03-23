@@ -79,8 +79,9 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Designed sequence diagram #1 - Task Assignment | - minutes | Pending | No Issues |  
-| Attended Weekly Meeting #5 | - hour | Pending | No Issues |  
+| Designed sequence diagram #1 - Task Assignment | 110 minutes | Completed | No Issues |  
+| Merges use case diagrams into lucidchart - Task Assignment | 130 minutes | Completed | No Issues | 
+| Attended Weekly Meeting #5 | - hour | Didn't meet | No Issues |  
  
 
 </details>
