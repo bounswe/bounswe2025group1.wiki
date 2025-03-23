@@ -47,6 +47,7 @@
 
 ### Design
 - [Class Diagram](https://github.com/bounswe/bounswe2025group1/wiki/Class-Diagram)
+- [Use Case Diagram Merged](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram)
 - [Use Case Diagram #1 - Task Assignment](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram-%231-%E2%80%90-Task-Assignment)
 - [Use Case Diagram #2 - Garden Management](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram-%232-%E2%80%90-Garden-Management)
 - [Use Case Diagram #3 - Forum Management](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram-%233-%E2%80%90-Forum-Management)
