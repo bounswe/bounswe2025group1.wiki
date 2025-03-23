@@ -1,1 +1,3 @@
-![XLPBSzis4BxhL-paa3O79-933tKodZXIb7gcJZH-j6UON4aOWm07WEngclptXXG0WX1avP14t_VjOh4FB3yfJQJULMp0SAr12v1qizLGKec5fe8F1gJGGiA3Gcd-UuFLe_lnTOTAMqAKA8aMbhlRAutLLLbHJfNscHl2oSRv-4V8f-u74hr5URMw7WoQ60ZVC8GtSr5LEqxr7huIMIA75IESetm3_mq00Dg_F7qJhpccGgwj](https://github.com/user-attachments/assets/ba0dd64a-08cb-4f6c-8cff-e3f3a6e498ef)
+![Use case diagram](https://github.com/user-attachments/assets/770d7b6b-11d0-45a0-ace4-91441c2a0aec)
+
+https://lucid.app/lucidchart/440e302b-8111-4bf8-96a3-3f8c183737d0/edit?viewport_loc=-612%2C-678%2C3213%2C1884%2C.Q4MUjXso07N&invitationId=inv_9b003e07-9350-4d80-9fda-759a806db831
