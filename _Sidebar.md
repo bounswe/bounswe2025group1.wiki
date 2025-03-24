@@ -36,13 +36,13 @@
 ### Scenarios
 - [Scenario 1](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-1:--Weather%E2%80%90Based-Gardening-Reminder-for-Crop-Protection)
 - [Scenario 2](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-2:-Asking-for-Gardening-Advice-in-the-Community-Forum) 
-- [Scenario 3](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-3) 
-- [Scenario 4](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-4)
-- [Scenario 5](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-5)
+- [Scenario 3](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-3:-Assigning-and-Tracking-Gardening-Tasks) 
+- [Scenario 4](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-4:--Customized-Notifications-for-Task-Updates,-Weather-Alerts,-and-Forum-Activity)
+- [Scenario 5](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-5:-Harvest-&-Maintenance-Scheduling)
 - [Scenario 6](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-6)
-- [Scenario 7](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-7)
-- [Scenario 8](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-8)
-- [Scenario 9](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-9)
+- [Scenario 7](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-7:-Upgrading-from-Guest-to-Member-and-Managing-Permissions)
+- [Scenario 8](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-8:--Managing-Garden-Membership-and-Role-Assignment)
+- [Scenario 9](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-9:-Request-and-Implement-Soil-Improvement-Strategies)
 - [Scenario 10](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-10)
 
 ### Design
