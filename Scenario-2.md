@@ -2,7 +2,7 @@
 
 ### Persona
 
-**John (40)** is a beginner gardener from New York City. He's recently joined a nearby community garden and is eager to start growing his first set of plants. However, he is unsure about which types of plants are best suited for New York City's urban conditions and seasonal climate. John turns to the platform's Community Forum to seek advice from more experienced users.
+**John (40)** is a beginner gardener from New York City. He's recently joined a nearby community garden and is eager to start growing his first set of plants. However, he is unsure about which types of plants are best suited for New York City's urban conditions and seasonal climate. He uses the Community Garden Planner to benefit from the experiences of other hobbyists. John turns to the platform's Community Forum to seek advice from more experienced users.
 
 ### Pre-Conditions
 - John is registered as a **Member** on the platform.
@@ -37,12 +37,7 @@
 
 ---
 
-**Reviewed by**: Süleyman Tolga Acar
-
-**Review date**: 03.03.2025
-
----
-
-**Revised by**: Ceylanberk Tola
-
-**Revision Date**: 24 March, 2025
+| Version | Created By | Create Date | Reviewer     | Review Date |
+|---------|------------|-------------|--------------|-------------|
+| 1.0     | Berat Sayın |  25.02.2025   | Tolga Acar  | 03.03.2025  |
+| 2.0     | Ceylanberk Tola | 24.03.2025  | Başak Tepe  | 25.03.2025  |
