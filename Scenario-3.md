@@ -41,3 +41,8 @@
 - Notification System (FR 6.1, 6.2)  
 - Role-based Access Control (FR 7.6.1.2, 7.6.2.2)
 
+
+| Version | Created By | Create Date | Reviewer     | Review Date |
+|---------|------------|-------------|--------------|-------------|
+| 1.0     | Ahmet Ayberk Durak|  25.02.2025   | Tolga Acar  | 03.03.2025  |
+| 2.0     | Ceylanberk Tola | 24.03.2025  | Başak Tepe  | 25.03.2025  |
