@@ -4,7 +4,7 @@
 
 ## User Persona
 
-**Keanu Leaves (55)** – A casual gardener in California who mostly joined the community garden for relaxation and recreation in his retirement. He has been a member of the platform for three months now. Since he has plenty of free time, he wants to stay in the loop and use the Tracker to monitor gardening activities and contribute to the community.
+**Keanu Leaves (55)** – A casual gardener in California who mostly joined the community garden for relaxation and recreation in his retirement. He has been a member of the platform for three months now. He can't go to the garden every day, so Keanu joined Community Garden Planner to stay updated with everything to make sure he does not miss out. Since he has plenty of free time, he wants to stay in the loop and use the Tracker to monitor gardening activities and contribute to the community.
 
 ---
 
@@ -31,11 +31,12 @@
    - **Task title**: Garden-Wide Weed Removal Mission  
    - **Priority**: High  
    - **Due date**: Next Saturday  
-   - **Volunteers needed**: 5
+   - **Volunteers needed**: 5 (The system allows setting a target number of volunteers, but the task can proceed with fewer if needed.)
 7. Other gardeners view the maintenance task and volunteer by responding through the platform (FR 2.6).
 8. One day before the scheduled task, the system sends **automated maintenance reminders** to all garden members (FR 3.3, FR 6.1).
 9. The garden team completes the task together on Saturday.
 10. Keanu logs back into the platform and updates the task status to **“Completed”** (FR 2.2, FR 3.4).
+11. He posts on the forum: “Thanks to everyone who helped today — garden looks amazing!”.
 
 ---
 
@@ -63,10 +64,8 @@
 
 ---
 
-**Reviewed by**: Ceylanberk Tola  
-**Review date**: 6 March 2025  
 
----
-
-**Revised by**: Ceylanberk Tola  
-**Revised date**: 24 March, 2025
+| Version | Created By | Create Date | Reviewer     | Review Date |
+|---------|------------|-------------|--------------|-------------|
+| 1.0     | Başak Tepe|  25.02.2025   | Ceylanberk Tola  | 06.03.2025  |
+| 2.0     | Ceylanberk Tola | 24.03.2025  | Başak Tepe  | 26.03.2025  |
