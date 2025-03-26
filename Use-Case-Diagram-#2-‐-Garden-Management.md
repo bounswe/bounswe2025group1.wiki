@@ -1,4 +1,0 @@
-# Garden Management - Use Case Diagram
-
-
-![ZLJBRjim4BppAnQ-f3sakHU1aSBf2wY18gdHOx6cjWeHYXH8ocXGzD-x4X-Y5BV8nQ1sPsOV7Fh61tHXwBG8AcY2Z-WQCh1pX45P0sWQsAF1bZeo0GwUO8VySwkmTTW9WJ9O1vizTKTo6q0FyLWI4pbbuZcdlbltc3BnM3Ys8OTyZApy9OGZ6T2qtEScDJhtje7V0k0YJo3h2RfOcDMyQis8PkZWIOwZRAPXy-XJoSFkHmpM](https://github.com/user-attachments/assets/589f2fec-e25f-4ee2-b348-8f5d6ffc3f30)
