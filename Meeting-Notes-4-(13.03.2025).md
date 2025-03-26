@@ -21,12 +21,15 @@
 - [x] Ceylanberk Tola 
 
 ## 📌 Agenda  
-- Talking about UML Diagrams  
-- Deciding on UML diagram plan (Class and Use-Case)  
+- Discuss UML Diagrams
+- Deciding on UML diagram plan for Class and Use-Case diagrams
+- Discuss how to handle scenario 6
 
 ## 💬 Discussion Topics  
-- Determining the team size for the Class and Use-Case Diagrams 
-- Time planning and deadlines for UML diagram creation  
+- Determined the team sizes for Class and Use-Case diagrams,3 for Class and 8 for Use-Case diagrams
+- Decided to create a poll to determine the teams for Class and Use-Case diagrams
+- Discussed the scenario 6 and decided to write it from scratch
+- Discussed the UML diagrams and decided to research about them
 
 ## ✅ Actions  
 
@@ -34,12 +37,12 @@
 |----|---------------------------------|-----------------|------------|
 | 1  | Updating Scenario 6                         | Bahadır Kuşcan    | 20.03.2025 |
 | 2  | Research about UML Diagrams          | Everyone           | 14.03.2025 |
-| 3  | Poll about Class Diagram Team (3 Members), Use-Case Diagram (8 Members) | Everyone  | 14.03.2025 |
-| 4  | Creating Use-Case Diagram (8 Members) | TBD               | 16.03.2025 |
-| 5  | Creating Class Diagram (3 Members)  | TBD               | 16.03.2025 |
-| 6  | Creating Sequence Diagram             | TBD               | 18.03.2025 |
+| 3  | Poll to determine teams for Class diagram (3 Members) and Use-Case diagram (8 Members) | Everyone  | 14.03.2025 |
+| 4  | Creating Class Diagram  | Süleyman Tolga Acar, Burak Altunay, Başak Tepe               | 16.03.2025 |
+| 5  | Creating Use-Case Diagram | Ceylanberk Tola, Bahadır Kuşcan, Berat Sayın, İnan Kazancı, Simal Guven, Ahmet Ayberk Durak, Muhittin Koybasi, Eymen Celikturk               | 16.03.2025 |
+| 6  | Creating Sequence Diagram             | Everyone               | 18.03.2025 |
 
 ## 📌 Reviewer  
 
-- **Reviewer:** Burak Altunay  
-- **Review Date:** 14/03/2025  
+- **Reviewer:** Burak Altunay
+- **Review Date:** 14/03/2025

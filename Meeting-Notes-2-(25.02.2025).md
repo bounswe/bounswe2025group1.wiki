@@ -21,30 +21,27 @@
 - [x] Bahadır Kuşcan
 - [x] Başak Tepe
 - [ ] Ceylanberk Tola
+
 ## Agenda
 - Select a team project
-- Write draft of the requirements
+- Write a draft of the requirements
 - Write elicitation questions
 - Create scenarios
-## Discussion Topics
-- We have opened a poll and voted to decide which project is the best to implement - selected 4th project Community Garden Planner 🌱 
-- Discussed on the requirements and written a draft
-- Learned the concept of elicitation questions and written down those come to mind
-- Created three scenarios and discussed goals and steps for each, taken notes
-## Actions
 
+## Discussion Topics
+- Opened a poll and voted to decide which project is the best to implement. We selected 4th project Community Garden Planner 🌱.
+- Discussed the requirements and written a draft.
+- Researched and learned the concept of elicitation questions and written down several questions.
+- Created three scenarios, discussed goals and steps for each.
+
+## Actions
 | # | Details | Assignee(s) | Deadline
 | -- | -- | -- | -- |
 | 1| Create a page for discussed requirements, clean up the draft, request two reviews on your work | Başak Tepe| 26.02.2025
 | 2| Create a page for discussed elicitation questions, clean up the draft, request two reviews on your work | Bahadır Kuşcan| 26.02.2025
 | 3| Create a page for discussed scenarios, clean up the draft, request two reviews on your work | Berat Sayın , Ahmet Ayberk Durak| 26.02.2025
 
+## 📌 Reviewer  
 
-
-
-
-
-
-
-
-
+- **Reviewer:** Muhiittin Köybaşı
+- **Review Date:** 25/02/2025

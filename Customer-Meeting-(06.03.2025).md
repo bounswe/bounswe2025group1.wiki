@@ -21,10 +21,10 @@
 - [x] Bahadır Kuşcan
 - [x] Başak Tepe
 - [x] Ceylanberk Tola
+
 ## Agenda
 - Features requested by the customer
 - Clarification questions by the stakeholders
-
 
 ## Discussion Topics
 
@@ -72,7 +72,6 @@
 **A**: All information is open to change.
 
 ### Further Decisions
-
 Here is a list of decisions that are taken according to the suggestions of the stakeholders and the customer:
 - **Administration System:** Platform admins and garden admins should be distinct terms.
   - **Platform Management**
@@ -96,3 +95,8 @@ Here is a list of decisions that are taken according to the suggestions of the s
 | # | Details | Assignee(s) | Deadline
 | -- | -- | -- | -- |
 | 1| Revise the Project Requirements | İnan Kazancı | 09.03.2025
+
+## 📌 Reviewer  
+
+- **Reviewer:** Ceylanberk Tola
+- **Review Date:** 06/03/2025

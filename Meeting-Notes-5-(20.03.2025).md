@@ -53,4 +53,4 @@ From now on, that week's note taker has to **(at least 2 days before)**:
 ## 📌 Reviewer  
 
 - **Reviewer:** Ceylanberk Tola
-- **Review Date:** 21 March, 2025
+- **Review Date:** 21/03/2025
