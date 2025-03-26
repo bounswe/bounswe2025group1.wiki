@@ -2,7 +2,7 @@
 
 ### Persona
 
-**Mia Thompson (30)** is a part-time graphic designer and hobbyist gardener living in Denver, Colorado. She actively participates in her community garden but has a packed schedule. Because she can’t regularly check the platform, she relies on notifications to stay updated — but only wants to be alerted about critical events to avoid unnecessary distractions.
+**Mia Thompson (30)** is a part-time graphic designer and hobbyist gardener living in Denver, Colorado. She actively participates in her community garden but has a packed schedule. She joined Community Garden Planner to help her stay updated on the garden as she tries to keep up with her schedule. Because she can’t regularly check the platform, she relies on notifications to stay updated — but only wants to be alerted about critical events to avoid unnecessary distractions.
 
 ---
 
@@ -26,9 +26,9 @@
    - **In-App Notifications**:
      - Enabled: All Task Updates, Weather Alerts, Forum Activity
 4. Mia saves her updated preferences (FR 6.2).
-5. Two days later, a heatwave warning is detected in Denver via the integrated weather API (FR 4.1).
+5. Two days later, a heatwave warning is detected in Denver via the integrated weather API (FR 4.1). (The weather alert can be triggered based on forecasted highs 24–48 hours in advance).
 6. The system sends Mia an **email notification**:
-   > “🌡️ Heatwave Alert! Tomorrow’s temperature will reach 38°C. Ensure your plants are well-watered.”
+   > “🌡️ Heatwave Alert! Tomorrow’s temperature will reach  100°F. Ensure your plants are well-watered.”
 7. Mia logs into the platform and creates a **watering task** in the Task Management section.
 8. That evening, one of Mia’s **forum posts** receives a new reply.
 9. Mia receives another **email notification**:
@@ -65,12 +65,8 @@
 
 ---
 
-**Reviewed by**: Muhittin Koybasi
- 
-**Review date**: 06.03.2025  
 
----
-
-**Revised by**: Ceylanberk Tola  
-
-**Revised date**: 24 March, 2025
+| Version | Created By | Create Date | Reviewer     | Review Date |
+|---------|------------|-------------|--------------|-------------|
+| 1.0     | Ceylanberk Tola |  25.02.2025   | Muhittin Koybasi  | 06.03.2025  |
+| 2.0     | Ceylanberk Tola | 24.03.2025  | Başak Tepe  | 26.03.2025  |
