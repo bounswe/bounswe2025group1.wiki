@@ -1,59 +1,110 @@
-# Glossary
+# Glossary for Community Garden Planner
 
-**Admin**  
-- A user role with full privileges to manage tasks, user permissions, forum posts, and system settings.
+## A
 
-**Automatic Synchronization**  
-- A feature that enables the application to automatically sync data between the local device and the server once an internet connection is detected, without manual intervention.
+### **Assignment**
+The process of designating a specific gardening task to a user or group of users.
 
-**Data Refresh**  
-- The process of updating stored data to ensure that the most current information is available for offline access during future sessions.
+### **Assignee**
+A user who has been assigned a specific task within the system.
 
-**Data Synchronization**  
-- The process of ensuring that data remains consistent across the user's device and the central server by updating changes made offline once an internet connection is re-established.
+## C
 
-**Forum**  
-- A discussion board where users can create, edit, and comment on discussion threads about gardening topics.
+### **Calendar Structure**
+A system feature that visually represents scheduled tasks and events by date.
 
-**Guest**  
-- A user (unauthenticated or minimally authenticated) who has read-only access to certain public forum posts and basic garden info, but limited or no ability to create tasks or post on the forum.
+### **Community Forum**
+An online space where users can create discussion posts, share experiences, seek advice, and interact with other members.
 
-**Harvest Data**  
-- Information about garden yields (plant type, quantity, harvest date, quality notes).
+### **Concurrent Users**
+The number of users actively using the system at the same time.
 
-**Local Data Storage**  
-- The method of storing data directly on the user's device, allowing access to information without relying on network connectivity.
+## D
 
-**Maintenance Schedule**  
-- A planned set of recurring tasks (e.g., fertilizing, trimming) with scheduled dates or triggers for ongoing garden upkeep.
+### **Deadline**
+The latest possible date by which a task must be completed.
 
-**Member**  
-- A registered user who can create tasks, comment on forum posts, update harvest or maintenance schedules, and edit their own profile.
+## F
 
-**Mobile Application**  
-- A software application designed to run on mobile devices, allowing users to access the platform's features on smartphones or tablets.
+### **Follow Feature**
+A system functionality allowing users to follow other users to receive updates on their activities and posts.
 
-**Moderation**  
-- Administrative actions in the Community Forum to remove inappropriate content, manage user posts, or handle user disputes.
+### **Forum Feed**
+A dynamic list of forum posts, which users can filter based on their preferences, such as only displaying posts from followed users.
 
-**Notifications**  
-- Alerts sent via email or in-app messages for task updates, weather alerts, new forum posts, or other garden-related events.
+## G
 
-**Offline Functionality**  
-- The capability of the application to operate without an active internet connection, enabling users to access certain features and data while offline.
+### **Garden Management**
+The process of organizing, scheduling, and overseeing tasks and activities related to the maintenance of a community garden.
 
-**Pending Sync**  
-- A status indicating that locally stored data or user inputs are awaiting synchronization with the central server when an internet connection becomes available.
+### **Garden Manager**
+A user with administrative privileges over a specific community garden, responsible for assigning tasks and managing garden members.
 
-**PoLP (Principle of Least Privilage)**  
-- A security concept ensuring that users, applications and systems are granted only the minimum permissions necessary to perform their tasks.
+### **Garden Worker**
+A member of a garden who is responsible for carrying out assigned tasks related to its maintenance and upkeep.
 
-**Task**  
-- A gardening-related assignment (e.g., watering, weeding, harvesting) that can be assigned to one or more users, featuring statuses like “Pending,” “In Progress,” or “Completed.”
+### **Guest Role**
+A user role that allows read-only access to certain public information without requiring registration.
 
-**Weather API**  
-- An external service providing real-time weather data (e.g., temperature, rainfall predictions), used to generate garden reminders or schedule tasks.
+## H
 
+### **Harvest Logging**
+The process of recording details about harvested crops, including plant type, quantity, and date.
 
+## M
 
+### **Maintenance Schedule**
+A structured plan for performing regular gardening activities such as watering, pruning, and fertilizing.
 
+### **Member Role**
+A registered user with access to create gardens, assign and accept tasks, and participate in discussions.
+
+### **Moderator**
+A user with permissions to oversee forum content, moderate discussions, and take actions such as removing inappropriate posts.
+
+## N
+
+### **Notification**
+An automated message or alert sent to users regarding task updates, weather conditions, or forum activity.
+
+## P
+
+### **Permission Levels**
+A hierarchical structure defining the actions users can perform within the system based on their assigned roles.
+
+### **Platform Management**
+The administration and governance of the entire Community Garden Planner, including user roles, forum content, and garden activities.
+
+## R
+
+### **Role-Based Access Control (RBAC)**
+A security feature that assigns permissions to users based on their role within the system.
+
+## S
+
+### **Scheduling**
+The process of planning gardening tasks and maintenance activities for specific dates.
+
+### **Self-Assignment**
+A feature allowing users to voluntarily take on unassigned tasks.
+
+### **System Administrator**
+A user with the highest level of access, responsible for overseeing the platform and managing roles, permissions, and forum content.
+
+## T
+
+### **Task**
+An activity related to gardening, such as planting, weeding, or harvesting, which can be assigned to one or more users.
+
+### **Task Status**
+The current state of a task, such as "Pending," "In Progress," or "Completed."
+
+## U
+
+### **User Management**
+The system functionality that allows users to register, log in, edit profiles, and manage their roles and permissions.
+
+## W
+
+### **Weather-Based Gardening Reminder**
+An automated notification generated based on weather data to help users plan their gardening activities accordingly.
