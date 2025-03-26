@@ -2,7 +2,7 @@
 
 ### Persona
 
-**Sophia (35)** is a busy professional and a passionate gardening enthusiast living in San Francisco, California. She is an active member of a shared community garden, but due to her demanding work schedule, she finds it challenging to keep up with all the garden maintenance tasks herself. To ensure fair contribution and efficient upkeep, she uses the Community Garden Planner to assign and track responsibilities among members.
+**Sophia (35)** is a busy professional and a passionate gardening enthusiast living in San Francisco, California. She is an active member of a shared community garden, but due to her demanding work schedule, she finds it challenging to keep up with all the garden maintenance tasks herself. She registered to Community Garden Planner to easily find a community of volunteers to help her with tasks.  To ensure fair contribution and efficient upkeep, she uses the Community Garden Planner to assign and track responsibilities among members.
 
 ### Pre-Conditions
 - Sophia is registered as a **Member** and holds the **Manager** role for her garden.
@@ -28,7 +28,7 @@
 10. Satisfied, she leaves a thumbs-up or brief comment of thanks on the task (optional feature for feedback or acknowledgment).
 
 ### Post-Conditions
-- The task is stored in the garden's task history with status set to **Completed**.
+- The task is stored in the garden's task history with the status set to **Completed**.
 - Sophia confirms the work has been done, and no further action is needed.
 - Task responsibility is distributed and tracked fairly among the garden members.
 
@@ -41,14 +41,3 @@
 - Notification System (FR 6.1, 6.2)  
 - Role-based Access Control (FR 7.6.1.2, 7.6.2.2)
 
----
-
-**Reviewed by**: Süleyman Tolga Acar  
-
-**Review date**: 03.03.2025
-
----
-
-**Revised by**: Ceylanberk Tola
-
-**Revised date**: 24 March, 2025
