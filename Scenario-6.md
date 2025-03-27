@@ -2,7 +2,8 @@
 
 ### Persona
 
-**Logan (50)** is a dedicated farmer living in a remote village where internet access is scarce and inconsistent. He primarily uses traditional farming methods but is eager to adopt technology to enhance productivity and make informed decisions. However, his limited connectivity makes it hard to rely on cloud-based tools. He recently heard about the **Community Garden Planner** and hopes to benefit from its features during his occasional visits to nearby towns.
+**Logan (50)** is a dedicated farmer living in a remote village where internet access is scarce and inconsistent. He primarily uses traditional farming methods but is eager to adopt technology to enhance productivity and make informed decisions. However, his limited connectivity makes it hard to rely on cloud-based tools.  
+Logan’s main motivation for using the **Community Garden Planner** is to gain timely, weather-based insights and manage his crop-related tasks more efficiently — even when he’s offline. He hopes this tool can help reduce crop loss due to weather surprises and improve his overall yield.
 
 ---
 
