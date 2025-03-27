@@ -76,5 +76,5 @@ Logan’s main motivation for using the **Community Garden Planner** is to gain 
 
 | Version | Created By       | Create Date | Reviewer         | Review Date  |
 |---------|------------------|-------------|------------------|--------------|
-| 1.0     | Bahadır Kuscan  | 05.03.2025  | [Your Reviewer]  | 06.03.2025   |
+| 1.0     | Bahadır Kuscan  | 05.03.2025  | Ceylanberk Tola | 06.03.2025   |
 | 2.0     | Ceylanberk Tola  | 27.03.2025  |   |    |
