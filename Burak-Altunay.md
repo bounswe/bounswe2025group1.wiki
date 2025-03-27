@@ -38,8 +38,60 @@ Beyond my professional experience, I actively work on **personal API projects** 
 <details>
   <summary>📅 <i>Week 1</i></summary>
 
-| Task Name  | Duration | Result     | Issue of the Task |
-|------------|----------|------------|-------------------|
-| Example Task | 3h      | Completed  | No Issues        |
+| Task Name          | Duration    | Status     |  
+|--------------------|------------|------------|  
+| Create Personal Wiki Page | 15 minutes | ✅ Completed |
+| Edit Home Wiki Page     | 10 minutes | ✅ Completed |  
+| Attend Weekly Meeting #1  | 30 minutes | ✅ Completed |  
+</details>
 
+<details>
+  <summary>📅 <i>Week 2</i></summary>
+
+| Task Name          | Duration    | Status     |  
+|--------------------|------------|------------|  
+| Review Elicitation Questions  | 10 minutes | ✅ Completed |  
+| Attend Weekly Meeting #2 | 1 hour | ✅ Completed |  
+
+
+</details>
+
+<details>
+  <summary>📅 <i>Week 3</i></summary>
+
+| Task Name          | Duration    | Status     |  
+|--------------------|------------|------------| 
+| Create a scenario | 20 minutes | ✅ Completed |  
+| Attend Weekly Meeting #3 | 1 hour | ✅ Completed |  
+| Attend customer meeting | 30 minutes | ✅ Completed |
+| Edit Home Wiki Page     | 10 minutes | ✅ Completed |   
+
+</details>
+
+<details>
+  <summary>📅 <i>Week 4</i></summary>
+
+| Task Name          | Duration    | Status     | 
+|--------------------|------------|------------|  
+| Attend Weekly Meeting #4 | 1 hour | ✅ Completed |
+| Attend Class Diagram Meeting | 1 hour | ✅ Completed |
+| Contribute to the Class Diagram | 30 minutes  | ✅ Completed |
+| Moderate Weekly Meeting #4  | 1 hour | ✅ Completed |
+| Review Weekly Meeting #4 Notes  | 10 minutes | ✅ Completed |
+
+
+</details>
+
+
+<details>
+  <summary>📅 <i>Week 5</i></summary>
+
+| Task Name          | Duration    | Status     |  
+|--------------------|------------|------------|  
+| Update SRS based on Moodle feedback | 30 minutes | ✅ Completed |
+
+</details>
+
+<details>
+  <summary>📅 <i>Week 6</i></summary>
 </details>
