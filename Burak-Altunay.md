@@ -50,8 +50,7 @@ Beyond my professional experience, I actively work on **personal API projects** 
 
 | Task Name          | Duration    | Status     |  
 |--------------------|------------|------------|  
-| Create Requirements Wiki Page | 15 minutes | ✅ Completed |
-| Request 2 reviews for requirements  | 5 minutes | ✅ Completed |  
+| Review elicitation questions  | 10 minutes | ✅ Completed |  
 | Attend Weekly Meeting #2 | 1 hour | ✅ Completed |  
 
 
