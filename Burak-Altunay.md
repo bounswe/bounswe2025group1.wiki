@@ -50,7 +50,7 @@ Beyond my professional experience, I actively work on **personal API projects** 
 
 | Task Name          | Duration    | Status     |  
 |--------------------|------------|------------|  
-| Review elicitation questions  | 10 minutes | ✅ Completed |  
+| Review Elicitation Questions  | 10 minutes | ✅ Completed |  
 | Attend Weekly Meeting #2 | 1 hour | ✅ Completed |  
 
 
@@ -88,14 +88,7 @@ Beyond my professional experience, I actively work on **personal API projects** 
 
 | Task Name          | Duration    | Status     |  
 |--------------------|------------|------------|  
-| Update review issue template to cover different types | 10 minutes | ✅ Completed |
-| Attend Use Case #3 formation meeting | 0.5 hour | ✅ Completed |
-| Update SRS based on Moodle feedback | 20 minutes | ✅ Completed |
-| Update the Class Diagram | 25 minutes | ✅ Completed |
-| Update the Use Case Diagram (Combine all 4 / with Şimal)| 20 minutes |
-| Take Weekly Meeting  #5 Notes | 20 minutes | ✅ Completed |
-| Form project task board | 10 minutes | ✅ Completed |
-
+| Update SRS based on Moodle feedback | 30 minutes | ✅ Completed |
 
 </details>
 
