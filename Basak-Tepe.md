@@ -78,7 +78,7 @@ I'm **Basak**, a senior year **Computer Engineering** student, interested in **a
 | Attend Use Case #3 formation meeting | 0.5 hour | ✅ Completed | No Issues |
 | Update SRS based on Moodle feedback | 20 minutes | ✅ Completed | No Issues |
 | Update the Class Diagram | 25 minutes | ✅ Completed | No Issues |
-| Update the Use Case Diagram (Combine all 4 / with Şimal)| 20 minutes | Pending | |
+| Update the Use Case Diagram (Combine all 4 / with Şimal)| 20 minutes | ✅ Completed | No Issues |
 | Take Weekly Meeting  #5 Notes | 20 minutes | ✅ Completed | No Issues |
 | Form project task board | 10 minutes | ✅ Completed | No Issues |
 
@@ -86,5 +86,16 @@ I'm **Basak**, a senior year **Computer Engineering** student, interested in **a
 </details>
 
 <details>
-  <summary>📅 <i>Week 6</i></summary>
+
+ <summary>📅 <i>Week 6</i></summary>
+
+  | Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Review scenarios 1-5 | 25 minutes | ✅ Completed | No Issues |
+| Review glossary| 15 minutes | ✅ Completed | No Issues |
+| Attend Weekly Meeting #6 | 30 minutes | ✅ Completed | No Issues |
+| Create sequence diagrams 2 & 4 | 1 hour | ✅ Completed | No Issues |
+| Review sequence diagrams 1 & 3 | - | Pending | No Issues |
+
+
 </details>
