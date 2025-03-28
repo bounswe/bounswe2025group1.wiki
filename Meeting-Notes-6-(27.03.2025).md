@@ -35,7 +35,7 @@
 | #  | **Details**                                         | **Assignee(s)**       | **Deadline**   |
 |----|---------------------------------|-----------------|------------|
 | 1  | Creating a poll for Backend, Frontend, and Mobile teams | Everyone | 28.03.2025 |
-| 2  | Determining the number of members for each team | TBD | 28.03.2025 |
+| 2  | Determining the number of members for each team | Everyone | 28.03.2025 |
 
 
 
