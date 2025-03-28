@@ -19,6 +19,12 @@ An online space where users can create discussion posts, share experiences, seek
 ### **Concurrent Users**
 The number of users actively using the system at the same time.
 
+### **Comment**
+A response or reply posted by users on discussion posts in the forum.
+
+### **Custom Task Type**
+A user-defined category for tasks that allows flexibility beyond the system-defined types (such as harvest or maintenance schedules).
+
 ## D
 
 ### **Deadline**
@@ -37,6 +43,9 @@ A dynamic list of forum posts, which users can filter based on their preferences
 ### **Garden Management**
 The process of organizing, scheduling, and overseeing tasks and activities related to the maintenance of a community garden.
 
+### **Garden Role**
+ An abstract classification (with roles Manager and Worker) detailing responsibilities within a garden.
+
 ### **Garden Manager**
 A user with administrative privileges over a specific community garden, responsible for assigning tasks and managing garden members.
 
@@ -52,6 +61,9 @@ A user role that allows read-only access to certain public information without r
 The process of recording details about harvested crops, including plant type, quantity, and date.
 
 ## M
+
+### **Maintenance**
+The ongoing activities required to keep the community garden functional and attractive. This includes tasks such as watering, pruning, fertilizing, and general upkeep.
 
 ### **Maintenance Schedule**
 A structured plan for performing regular gardening activities such as watering, pruning, and fertilizing.
@@ -108,3 +120,7 @@ The system functionality that allows users to register, log in, edit profiles, a
 
 ### **Weather-Based Gardening Reminder**
 An automated notification generated based on weather data to help users plan their gardening activities accordingly.
+
+### **Weather Service**
+The component that fetches real-time weather data and triggers weather-based gardening reminders.
+
