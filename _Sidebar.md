@@ -24,6 +24,7 @@
 - [Customer Meeting Notes (06.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Meeting-(06.03.2025))
 - [Weekly Meeting 4 Notes (13.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-4-(13.03.2025))
 - [Weekly Meeting 5 Notes (20.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-5-(20.03.2025))
+- [Weekly Meeting 6 Notes (27.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-6-(27.03.2025))
 ## 📁 Project
 
 ### Requirements 
