@@ -46,7 +46,7 @@ From now on, that week's note taker has to **(at least 2 days before)**:
 |----|---------------------------------|-----------------|------------|
 | 1  | Finish general review of the repository (see [#69](https://github.com/bounswe/bounswe2025group1/issues/69))                       | Başak, Bahadır, Şimal, Ceylanberk   | 27.03.2025 |
 | 2  | Report repository branch protection rules to TA (see [#72](https://github.com/bounswe/bounswe2025group1/issues/72)) | Başak           |  21.03.2025 |
-| 3  | Next weekly’s moderator (responsible for creating the issue and being prepared by **Tuesday**) | Berat Sayın  | 25.03.2025 |
+| 3  | Next weekly’s moderator (responsible for creating the issue and being prepared by **Tuesday**) | ~Berat Sayın~   Burak Altunay | 25.03.2025 |
 | 4  | Keep track of the turn of who's turn it is to be the moderator | Everyone  | Always |
 
 
