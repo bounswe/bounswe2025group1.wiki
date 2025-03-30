@@ -31,7 +31,7 @@
 - Discussed the scenario 6 and decided to write it from scratch
 - Discussed the UML diagrams and decided to research about them
 
-## ✅ Actions  
+### Actions  
 
 | #  | Details                                                                            | Assignee(s)                                 | Deadline    | Related Issues                                                                                                                                    |
 |----|-------------------------------------------------------------------------------------|---------------------------------------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
