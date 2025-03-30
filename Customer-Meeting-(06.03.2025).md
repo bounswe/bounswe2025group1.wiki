@@ -90,13 +90,16 @@ Here is a list of decisions that are taken according to the suggestions of the s
 - Users should be able to follow each other to filter forum posts to see the posts by the users followed by them.
 - There should be some number of built-in task types and an option for creating custom task types.
 
-## Actions
+### Actions
 
-| # | Details | Assignee(s) | Deadline
-| -- | -- | -- | -- |
-| 1| Revise the Project Requirements | İnan Kazancı | 09.03.2025
+| # | Details                          | Assignee(s)      | Deadline     | Related Issues                                                                                                                                    |
+|---|----------------------------------|------------------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | Revise the Project Requirements | İnan Kazancı     | 09.03.2025   | [#44](https://github.com/bounswe/bounswe2025group1/issues/44)                                                                                     |
 
-## 📌 Reviewer  
 
-- **Reviewer:** Ceylanberk Tola
-- **Review Date:** 06/03/2025
+### Version History
+
+| Version | Written By              | Create Date | Reviewer          | Review Date  |
+|---------|-------------------------|------------|-------------------|--------------|
+| 1.0     | Bahadır Kuşcan         | 06/03/2025 | Ceylanberk Tola   | 06/03/2025   |
+| 2.0     | Süleyman Tolga Acar    | 24/03/2025 | Ceylanberk Tola   | 25/03/2025   |
