@@ -30,15 +30,20 @@
 - A poll will be created to assign members to the teams  
 - The number of members for each team will be determined  
 
-## ✅ Actions  
+### Actions  
 
-| #  | **Details**                                         | **Assignee(s)**       | **Deadline**   |
-|----|---------------------------------|-----------------|------------|
-| 1  | Creating a poll for Backend, Frontend, and Mobile teams | Everyone | 28.03.2025 |
-| 2  | Determining the number of members for each team | Everyone | 28.03.2025 |
+| #  | Details                                                        | Assignee(s) | Deadline    | Related Issues |
+|----|----------------------------------------------------------------|-------------|------------|----------------|
+| 1  | Create a poll for Backend, Frontend, and Mobile teams         | Everyone    | 28.03.2025 | *(None)*       |
+| 2  | Determine the number of members for each team                 | Everyone    | 28.03.2025 | *(None)*       |
 
-**Reviewer:** Ceylanberk Tola  
-**Date:** 30/03/2025  
+
+
+### Version History
+
+| Version | Written By        | Create Date | Reviewer         | Review Date  |
+|---------|-------------------|------------|------------------|--------------|
+| 1.0     | Burak Altunay     | 27/03/2025 | Ceylanberk Tola  | 30/03/2025   |
 
 
 
