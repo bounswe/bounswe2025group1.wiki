@@ -31,18 +31,21 @@
 - Discussed the scenario 6 and decided to write it from scratch
 - Discussed the UML diagrams and decided to research about them
 
-### Actions  
+## Actions
 
-| #  | Details                                                                            | Assignee(s)                                 | Deadline    | Related Issues                                                                                                                                    |
-|----|-------------------------------------------------------------------------------------|---------------------------------------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1  | Finish general review of the repository ([#69](https://github.com/bounswe/bounswe2025group1/issues/69)) | Başak, Bahadır, Şimal, Ceylanberk           | 27.03.2025 | [#69](https://github.com/bounswe/bounswe2025group1/issues/69)                                                                                     |
-| 2  | Report repository branch protection rules to TA ([#72](https://github.com/bounswe/bounswe2025group1/issues/72)) | Başak                                       | 21.03.2025 | [#72](https://github.com/bounswe/bounswe2025group1/issues/72)                                                                                     |
-| 3  | Next weekly’s moderator (responsible for creating the issue by **Tuesday**)         | ~~Berat Sayın~~  →  **Burak Altunay**       | 25.03.2025 | [#108](https://github.com/bounswe/bounswe2025group1/issues/108)                                                                                   |
-| 4  | Keep track of whose turn it is to be the moderator   
+| # | Details                                                                               | Assignee(s)    | Deadline     | Related Issues                                                                                                          |
+|---|---------------------------------------------------------------------------------------|----------------|--------------|-------------------------------------------------------------------------------------------------------------------------|
+| 1 | Updating Scenario 6                                                                   | Bahadır Kuşcan | 20.03.2025   | [#53](https://github.com/bounswe/bounswe2025group1/issues/53)                                                          |
+| 2 | Research about UML Diagrams                                                           | Everyone       | 14.03.2025   | *(No direct issue)*                                                                                                     |
+| 3 | Poll about Class Diagram Team (3 Members) and Use-Case Diagram (8 Members)            | Everyone       | 14.03.2025   | *(No direct issue)*                                                                                                     |
+| 4 | Creating Use-Case Diagram (8 Members)                                                 | TBD            | 16.03.2025   | [#60](https://github.com/bounswe/bounswe2025group1/issues/60)                                                          |
+| 5 | Creating Class Diagram (3 Members)                                                    | TBD            | 16.03.2025   | [#55](https://github.com/bounswe/bounswe2025group1/issues/55)                                                          |
+| 6 | Creating Sequence Diagram                                                             | TBD            | 18.03.2025   | [#81](https://github.com/bounswe/bounswe2025group1/issues/81)                                                          |
+
 
 ### Version History
 
-| Version | Written By             | Create Date | Reviewer         | Review Date  |
-|---------|------------------------|------------|------------------|--------------|
-| 1.0     | Başak Tepe            | 20/03/2025 | Ceylanberk Tola  | 21/03/2025   |
-| 2.0     | Süleyman Tolga Acar   | 24/03/2025 | Ceylanberk Tola  | 25/03/2025   |
+| Version | Written By            | Create Date  | Reviewer          | Review Date  |
+|---------|-----------------------|--------------|-------------------|--------------|
+| 1.0     | Ceylanberk Tola      | 13/03/2025   | Burak Altunay     | 14/03/2025   |
+| 2.0     | Süleyman Tolga Acar  | 24/03/2025   | Ceylanberk Tola   | 25/03/2025   |
