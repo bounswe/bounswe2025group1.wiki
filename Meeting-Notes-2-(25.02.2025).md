@@ -34,14 +34,18 @@
 - Researched and learned the concept of elicitation questions and written down several questions.
 - Created three scenarios, discussed goals and steps for each.
 
-## Actions
-| # | Details | Assignee(s) | Deadline
-| -- | -- | -- | -- |
-| 1| Create a page for discussed requirements, clean up the draft, request two reviews on your work | Başak Tepe| 26.02.2025
-| 2| Create a page for discussed elicitation questions, clean up the draft, request two reviews on your work | Bahadır Kuşcan| 26.02.2025
-| 3| Create a page for discussed scenarios, clean up the draft, request two reviews on your work | Berat Sayın , Ahmet Ayberk Durak| 26.02.2025
+### Actions
 
-## 📌 Reviewer  
+| # | Details                                                              | Assignee(s)                 | Deadline     | Related Issues                                                                                                                                              |
+|---|----------------------------------------------------------------------|-----------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | Create a page for discussed requirements, clean up the draft, request two reviews on your work | Başak Tepe                   | 26.02.2025   | [#23](https://github.com/bounswe/bounswe2025group1/issues/23)                                                                                              |
+| 2 | Create a page for discussed elicitation questions, clean up the draft, request two reviews on your work | Bahadır Kuşcan              | 26.02.2025   | [#21](https://github.com/bounswe/bounswe2025group1/issues/21)                                                                                              |
+| 3 | Create a page for discussed scenarios, clean up the draft, request two reviews on your work     | Berat Sayın , Ahmet Ayberk Durak | 26.02.2025   | [#22](https://github.com/bounswe/bounswe2025group1/issues/22)                                                                                              |
 
-- **Reviewer:** Muhiittin Köybaşı
-- **Review Date:** 25/02/2025
+
+### Version History
+
+| Version | Written By             | Create Date | Reviewer           | Review Date  |
+|---------|------------------------|------------|--------------------|--------------|
+| 1.0     | Şimal Güven           | 25/02/2025 | Muhiittin Köybaşı  | 25/02/2025   |
+| 2.0     | Süleyman Tolga Acar   | 27/03/2025 | Ceylanberk Tola    | 25/03/2025   |
