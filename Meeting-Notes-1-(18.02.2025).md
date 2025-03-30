@@ -37,16 +37,19 @@
   - **Task priority:** priority: low, priority: medium, priority: high
 
 
-## Actions
+### Actions
 
-| # | Details | Assignee(s) | Deadline |
-| -- | -- | -- | -- |
-| 1| Create Personal Page | Everyone | 21.02.2025 |
-| 2| Create issue labels | Eymen Esad Çeliktürk | 21.02.2025 |
-| 3| Upload Meeting Notes | Başak Tepe | 19.02.2025 |
-| 4| Review Meeting Notes | Ahmet Ayberk Durak | 21.02.2025 |
+| # | Details                  | Assignee(s)              | Deadline     | Related Issues                                                                                                                                                             |
+|---|--------------------------|--------------------------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | Create Personal Page     | Everyone                | 21.02.2025   | [#3](https://github.com/bounswe/bounswe2025group1/issues/3), [#5](https://github.com/bounswe/bounswe2025group1/issues/5), [#6](https://github.com/bounswe/bounswe2025group1/issues/6), [#7](https://github.com/bounswe/bounswe2025group1/issues/7), [#9](https://github.com/bounswe/bounswe2025group1/issues/9), [#10](https://github.com/bounswe/bounswe2025group1/issues/10), [#11](https://github.com/bounswe/bounswe2025group1/issues/11), [#12](https://github.com/bounswe/bounswe2025group1/issues/12), [#13](https://github.com/bounswe/bounswe2025group1/issues/13), [#18](https://github.com/bounswe/bounswe2025group1/issues/18) |
+| 2 | Create issue labels      | Eymen Esad Çeliktürk     | 21.02.2025   | [#15](https://github.com/bounswe/bounswe2025group1/issues/15)                                                                                                              |
+| 3 | Upload Meeting Notes     | Başak Tepe              | 19.02.2025   | [#14](https://github.com/bounswe/bounswe2025group1/issues/14)                                                                                                              |
+| 4 | Review Meeting Notes     | Ahmet Ayberk Durak       | 21.02.2025   | [#16](https://github.com/bounswe/bounswe2025group1/issues/16)                                                                                                              |
 
-## 📌 Reviewer  
 
-- **Reviewer:** Ahmet Ayberk Durak
-- **Review Date:** 18/02/2025
+### Version History
+
+| Version | Written By             | Create Date | Reviewer              | Review Date  |
+|---------|------------------------|------------|-----------------------|--------------|
+| 1.0     | Başak Tepe            | 18/02/2025 | Ahmet Ayberk Durak    | 18/02/2025   |
+| 2.0     | Süleyman Tolga Acar   | 27/03/2025 | Ceylanberk Tola       | 25/03/2025   |
