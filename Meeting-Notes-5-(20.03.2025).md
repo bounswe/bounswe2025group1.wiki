@@ -40,17 +40,19 @@ From now on, that week's note taker has to **(at least 2 days before)**:
 - Be ready to divide and assign tasks
 
 
-## ✅ Actions  
+### Actions
 
-| #  | Details                                         | Assignee(s)       | Deadline   |
-|----|---------------------------------|-----------------|------------|
-| 1  | Finish general review of the repository (see [#69](https://github.com/bounswe/bounswe2025group1/issues/69))                       | Başak, Bahadır, Şimal, Ceylanberk   | 27.03.2025 |
-| 2  | Report repository branch protection rules to TA (see [#72](https://github.com/bounswe/bounswe2025group1/issues/72)) | Başak           |  21.03.2025 |
-| 3  | Next weekly’s moderator (responsible for creating the issue and being prepared by **Tuesday**) | ~Berat Sayın~   Burak Altunay | 25.03.2025 |
-| 4  | Keep track of the turn of who's turn it is to be the moderator | Everyone  | Always |
+| #  | Details                                                                            | Assignee(s)                                 | Deadline    | Related Issues                                                                                                                                    |
+|----|-------------------------------------------------------------------------------------|---------------------------------------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1  | Finish general review of the repository ([#69](https://github.com/bounswe/bounswe2025group1/issues/69)) | Başak, Bahadır, Şimal, Ceylanberk           | 27.03.2025 | [#69](https://github.com/bounswe/bounswe2025group1/issues/69)                                                                                     |
+| 2  | Report repository branch protection rules to TA ([#72](https://github.com/bounswe/bounswe2025group1/issues/72)) | Başak                                       | 21.03.2025 | [#72](https://github.com/bounswe/bounswe2025group1/issues/72)                                                                                     |
+| 3  | Next weekly’s moderator (responsible for creating the issue by **Tuesday**)         | ~~Berat Sayın~~  →  **Burak Altunay**       | 25.03.2025 | [#108](https://github.com/bounswe/bounswe2025group1/issues/108)                                                                                   |
+| 4  | Keep track of whose turn it is to be the moderator     
 
 
-## 📌 Reviewer  
+### Version History
 
-- **Reviewer:** Ceylanberk Tola
-- **Review Date:** 21/03/2025
+| Version | Written By             | Create Date | Reviewer         | Review Date  |
+|---------|------------------------|------------|------------------|--------------|
+| 1.0     | Başak Tepe            | 20/03/2025 | Ceylanberk Tola  | 21/03/2025   |
+| 2.0     | Süleyman Tolga Acar   | 24/03/2025 | Ceylanberk Tola  | 25/03/2025   |
