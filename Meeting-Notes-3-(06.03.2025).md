@@ -46,6 +46,8 @@
 | 3 | Create a contribution guideline page            | Ceylanberk Tola       | 13.03.2025   | [#116](https://github.com/bounswe/bounswe2025group1/issues/116)                                                                                                    |
 
 
+### Version History
+
 | Version | Written By              | Create Date | Reviewer | Review Date |
 |---------|-------------------------|------------|----------|------------|
 | 1.0     | Ahmet Ayberk Durak     | 06/03/2025 | *None*   | *None*      |
