@@ -93,7 +93,7 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
 | Designed sequence diagram #3 - Task Assignment | 90 minutes | Completed | No Issues |  
-| Reviewed sequence diagrams #2 and #4 - Task Assignment | - | Pending | No Issues | 
+| Reviewed sequence diagram #2 - Task Assignment | 30 minutes | Completed | No Issues | 
 | Attended Weekly Meeting #6 | - | Pending | No Issues |  
  
 
