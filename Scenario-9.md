@@ -75,11 +75,7 @@
 - Task Assignment System (FR 2.1 – 2.8)
 
 ---
-
-**Reviewed by**: Ceylanberk Tola  
-**Review date**: 16 March 2025  
-
----
-
-**Revised by**: Ceylanberk Tola  
-**Revised date**: 24 March, 2025
+| Version | Created By       | Create Date | Reviewer         | Review Date  |
+|---------|------------------|-------------|------------------|--------------|
+| 1.0     | Eymen Celikturk  | 05.03.2025  | Ceylanberk Tola | 06.03.2025   |
+| 2.0     | Ceylanberk Tola  | 27.03.2025  | Burak Altunay  | 03.04.2025   |
