@@ -57,9 +57,9 @@ Latest discussions and project progress.
 ### 🍀 Design
 - [Class Diagram](https://github.com/bounswe/bounswe2025group1/wiki/Class-Diagram)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2025group1/wiki/Use-Case-Diagram)
-- [Sequence Diagram #1 - Task Assignment](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram-%231)
+- [Sequence Diagram #1 - Task Assignment](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram-%231-%E2%80%90-Task-Assignment)
 - [Sequence Diagram #2 - Garden Management](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram-%232-%E2%80%90-Garden-Management)
-- [Sequence Diagram #3 - Forum Management](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram--%233-%E2%80%90-Forum-Management)
+- [Sequence Diagram #3 - Forum Management](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram-%233-%E2%80%90-Forum-Management)
 - [Sequence Diagram #4 - User Profile Management](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram-%234-%E2%80%90-User-Profile-Management)
 
 ## 🧑‍🌾📬🌾 Communication Plan  
