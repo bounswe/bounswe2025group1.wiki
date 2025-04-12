@@ -99,3 +99,17 @@ I'm **Basak**, a senior year **Computer Engineering** student, interested in **a
 
 
 </details>
+
+
+<details>
+
+ <summary>📅 <i>Week 7</i></summary>
+
+  | Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Update use case diagram with moodle feedkback | Not started | Pending | No Issues |
+| Create a roadmap for implementation | Not started | Pending | No Issues |
+
+
+
+</details>
