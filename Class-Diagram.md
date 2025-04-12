@@ -9,14 +9,14 @@ classDiagram
         -String surname
         -String password
         -String profilePicture
-        +register()
-        +login()
-        +logout()
-        +editProfile()
-        +uploadProfilePicture()
-        +followUser()
-        +unfollowUser()
-        +filterForumFeed()
+        +register() : void
+        +login() : String
+        +logout() : void
+        +editProfile() : void
+        +uploadProfilePicture() : void
+        +followUser() : void
+        +unfollowUser() : void
+        +filterForumFeed() : ForumFeed
     }
 
         class Task {
@@ -28,13 +28,13 @@ classDiagram
         -TaskStatus status
         -AssignmentStatus assignmentStatus
         -Set<User> assignees
-        +create()
-        +update()
-        +delete()
-        +changeStatus()
-        +assignUser()
-        +acceptTask()
-        +declineTask()
+        +create(): Task
+        +update(): Task
+        +delete(): void
+        +changeStatus(): void
+        +assignUser(): void
+        +acceptTask(): void
+        +declineTask(): void
     }
 
     class HarvestTask {
@@ -55,39 +55,40 @@ classDiagram
 
      class WeatherService {
         -String weatherData
-        +fetchWeatherData()
-        +sendWeatherAlerts()
+        +fetchWeatherData(): String
+        +sendWeatherAlerts(): void
     }
 
     class ForumFeed {
-        +filterByFollowedUsers()
+        +filterByFollowedUsers(): List<ForumPost>
     }
     
 
     %% Garden Management Classes
     class Garden {
         -int gardenId
+        -String type
         -String name
         -String description
         -String location
         -double size
         -boolean isPublic
-        +create()
-        +update()
-        +delete()
-        +acceptMember()
-        +removeMember()
-        +appointManager()
+        +create(): Garden
+        +update(): Garden
+        +delete(): void
+        +acceptMember(): void
+        +removeMember(): void
+        +appointManager(): void
     }
     
     class GardenMembership {
         -int membershipId
         -DateTime joinDate
         -GardenRole role
-        +requestJoin()
-        +leave()
-        +changeRole()
-        +getRole()
+        +requestJoin(): void
+        +leave(): void
+        +changeRole(): void
+        +getRole(): GardenRole
     }
     
     class Plant {
@@ -96,10 +97,10 @@ classDiagram
         -String species
         -String careInstructions
         -String photoUrl
-        +add()
-        +update()
-        +getDetails()
-        +uploadPhoto()
+        +add(): Plant
+        +update(): Plant
+        +getDetails(): String
+        +uploadPhoto(): void
     }
 
     %% Forum and Communication Classes    
@@ -109,10 +110,10 @@ classDiagram
         -String content
         -DateTime postedDate
         -DateTime lastEditedDate
-        +create()
-        +edit()
-        +delete()
-        +report()
+        +create(): ForumPost
+        +edit(): void
+        +delete(): void
+        +report(): void
     }
 
 
@@ -120,21 +121,25 @@ classDiagram
         -int commentId
         -String content
         -DateTime postedDate
-        +create()
-        +edit()
-        +delete()
-        +report()
+        +create(): Comment
+        +edit(): Comment
+        +delete(): void
+        +report(): void
     }
 
     class Notification {
         -int notificationId
         -String content
+        -String channel
         -NotificationType type
         -DateTime sentDate
         -boolean isRead
-        +send()
-        +markAsRead()
-        +delete()
+        +send(): void
+        +enable(): void
+        +setReminder(): void
+        +disable(): void
+        +markAsRead(): void
+        +delete(): void
     }
 
     %% Enum Classes
@@ -159,19 +164,21 @@ classDiagram
     }
 
     class Manager {
-        + manageGarden()
-        + assignTasks()
-        + acceptOrRemoveMembers()
-        + createCustomTasks()
-        + editGardenDetails()
+        + manageGarden(): void
+        + assignTasks(): void
+        + acceptOrRemoveMembers(): void
+        + createCustomTasks(): void
+        + editGardenDetails(): void
     }
 
     class Worker {
-        + acceptOrDeclineTask()
-        + completeAssignedTask()
-        + logMaintenance()
-        + logHarvest()
-        + commentOnGardenForum()
+        + acceptOrDeclineTask(): void
+        + completeAssignedTask(): void
+        + selfAssignTask(): void
+        + logMaintenance(): void
+        + updateTaskStatus(): void
+        + logHarvest(): void
+        + commentOnGardenForum(): void
     }
     
     GardenRole <|-- Manager
@@ -194,31 +201,39 @@ classDiagram
     
     
     class SystemAdministrator {
-        + manageUsers()
-        + manageForums()
-        + closeGarden()
-        + appointModerators()
+        + manageUsers(): void
+        + manageForums(): void
+        + closeGarden(): void
+        + appointModerators(): void
     }
 
     class Moderator {
-        + reviewReport()
-        + deleteInappropriateContent()
-        + banUser()
+        + reviewReport(): void
+        + deleteInappropriateContent(): void
+        + banUser(): void
     }
 
     class Member {
-        + requestJoinGarden()
-        + leaveGarden()
-        + createTask()
-        + acceptTask()
-        + commentOnForum()
-        + logHarvest()
+        + recommendGarden(): void
+        + requestJoinGarden(): void
+        + leaveGarden(): void
+        + createTask(): void
+        + acceptTask(): void
+        + commentOnForum(): void
+        + logHarvest(): void
+    }
+
+    class LocationService {
+      - String locationData
+      + fetchLocationData(): String
+      + sendLocationBasedRecommendations(): void
+
     }
 
     class Guest {
-        + viewPublicPosts()
-        + viewPublicGardens()
-        + register()
+        + viewPublicPosts(): List<ForumPost>
+        + viewPublicGardens(): List<Garden>
+        + register(): void
     }
     
     SystemRole <|-- SystemAdministrator
@@ -249,6 +264,7 @@ classDiagram
     Garden "1" -- "*" Plant : has
     
     WeatherService "*" -- "1" Notification : sends alerts
+    LocationService "*" -- "1" Member : sends garden recommendations
     Notification "*" -- "1" User : received by
     ForumFeed "1" -- "*" ForumPost : contains
 
