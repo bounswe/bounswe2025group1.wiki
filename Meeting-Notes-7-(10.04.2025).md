@@ -21,16 +21,62 @@
 - [x] Ceylanberk Tola  
 
 ## 📌 Agenda  
-- Finalize contributor assignments for the Backend, Frontend, and Mobile teams  
+- Finalize contributor assignments for sub-teams
 - Discuss and plan solutions for remaining open issues  
+
 
 ## 💬 Discussion Topics  
 - Team size and number of members per team  
 - Assignment of remaining open issues
-- Distribution of team members across Backend, Frontend, and Mobile 
+- Distribution of team members across sub-teams
+- Progress pattern selection
+- Roadmap for implementation
+- Tech Stack selection
+
+
+## Action items 
+
+- Progress will be feature by feature. We have **33** days for submission.
+- There will be three teams at the start, and roles will be interchanged 2 weeks into development
+(so that everyone gets to practice different fields): 
+
+| **Team**     | **Members**                            |
+|--------------|----------------------------------------|
+| Front-end    | Berat, Tolga, Başak, Muhittin          |
+| Back-end     | Ahmet, Bahadır, Burak, Ceylanberk      |
+| Mobile       | İnan, Şimal, Eymen                     |
+
+- The stack will be: **Django REST, MySQL, React, React Native**
+
+- Roadmap
+
+| Week      | Dates           | Focus Areas                                                             | Deliverables                                                               |
+|-----------|-----------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| Week 1    | Apr 7 – Apr 13  | **Garden Management**<br>**User Management**                            | - Garden creation, join/leave logic, Manager/Worker roles<br>- JWT-based login/auth<br>- Profile management (CRUD)<br>- REST endpoints for user/garden | Core domain & account setup |
+| Week 2    | Apr 14 – Apr 20 | **Task Assignment System**<br>**Role-Based Task Permissions**           | - Task creation & assignment UI (Web & Mobile)<br>- Support for assignees/self-assign<br>- REST endpoints for tasks<br>- Custom task types per garden | Core task workflows |
+| Switch Roles | Apr 21       | -                                                                        | -                                                                                          |
+| Week 3    | Apr 21 – Apr 27 | **Task Status Tracking**<br>**Deadline-Based Notifications**            | - Update task statuses (Pending/In Progress/Completed)<br>- Notification API<br>- In-app/task alerts<br>- Deadline tracking calendar | Workflow refinement |
+| Week 4    | Apr 28 – May 4  | **Community Forum System**<br>**Moderation Tools**                      | - Forum post/comment CRUD<br>- Moderator/Admin permission actions<br>- Guest read-only access<br>- Report content interface | Social interaction layer |
+| Week 5    | May 5 – May 11  | **Harvest & Maintenance Scheduling**<br>**Weather-Based Reminders**     | - Calendar-based scheduling UI<br>- Weather API integration (GET)<br>- Reminder generation logic | Automation + insights |
+| Final     | May 12 – May 15 | **Testing, Bug Fixing, Docs, Deployment**                               | - Final unit & integration tests<br>- Dockerized deployment<br>- User & System Manuals<br>- Final Submission Package | Final polish & submission |
+
+
+
+
+### What we need to deliver:
+- Application
+- User Manual
+- System Manual
+- Repository
+- Research
+- Design
+- Requirements
+
+
+
 
 
 ## 📌 Reviewer  
 
-- **Reviewer:** [Name]  
-- **Review Date:** [DD/MM/YYYY]  
+- **Reviewer:** Başak
+- **Review Date:** 12/04/2025
