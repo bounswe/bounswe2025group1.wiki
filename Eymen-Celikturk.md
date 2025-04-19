@@ -69,7 +69,30 @@ Beyond my professional experience, I actively work on **trading algorithms**, **
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
 | Revise requirements according to customer meeting | 10 minutes | ✅ Completed | No Issues |
-| Attend Weekly Meeting #4 | 1 hour | Pending |  |  
+| Attend Weekly Meeting #4 | 1 hour |  ✅ Completed | No Issues |
 
 </details>
+</details>
+
+<details>
+  <summary>📅 <i>Week 4</i></summary>
+
+| Task Name | Duration | Status | Notes |
+|-----------|----------|--------|-------|
+| Attending Weekly Meeting #4 | 1h | ✅ Completed |  |
+| Attending Use Case Diagram Meeting | 1h | ✅ Completed | Collaborated with team on diagrams |
+| Drawing Use Case & Class Diagram | 45m | ✅ Completed |take an active role about creating use case diagrams  |
+
+</details>
+
+<details>
+  <summary>📅 <i>Week 5</i></summary>
+
+| Task Name | Duration | Status | Notes |
+|-----------|----------|--------|-------|
+| Reviewing Weekly Meeting Notes | 15m | ✅ Completed |  |
+| Research on GitHub Push Restrictions | 20m | ✅ Completed | Investigated branch protection and role permissions |
+
+</details>
+
 
