@@ -26,8 +26,83 @@ Spring Boot, React, Node.js, Material-UI, Pandas, NumPy, Matplotlib, Scikit-lear
 <details>
   <summary>📅 <i>Week 1</i></summary>
 
-| Task Name  | Duration | Result     | Issue of the Task |
-|------------|----------|------------|-------------------|
-| Creating Personal Wiki Page | 40m      | Completed  | No Issues        |
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Create Personal Wiki Page | 40 minutes | Completed | No Issues |
+| Create Git Resources Page | 45 minutes | Completed | No Issues |
+</details>
 
+<details>
+  <summary>📅 <i>Week 2</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+</details>
+
+<details>
+  <summary>📅 <i>Week 3</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Create a scenario | 30 minutes | Completed | No Issues |
+| Review the scenarios | 40 minutes | Completed | No Issues |
+</details>
+
+<details>
+  <summary>📅 <i>Week 4</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Attend Weekly Meeting #4 | 1 hour | Completed | No Issues |
+| Attend Class Diagram Meeting | 1 hour | Completed | No Issues |
+| Contribute to the Class Diagram (User and Roles)| 1.5 hour | Completed | No Issues |
+</details>
+
+<details>
+  <summary>📅 <i>Week 5</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Attend Weekly Meeting  #5 | 20 minutes | Completed | No Issues |
+| Research About How to Restrict Push to Main Branch | 30 minutes | Stopped | Could not be solve without help from Furkan |
+</details>
+
+<details>
+ <summary>📅 <i>Week 6</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Attend Weekly Meeting #6 | 30 minutes | Completed | No Issues |
+| Review Sequence Diagram #4 | 45 minutes | Completed | No Issues |
+| Update Glossary | 30 minutes | Completed | No Issues |
+| Update All Meeting Notes | 1.5 hours | Completed | No Issues |
+</details>
+
+
+<details>
+ <summary>📅 <i>Week 7</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Attend Weekly Meeting #7 | 35 minutes | Completed | No Issues |
+| Review Sequence Diagram #3 | 45 minutes | Completed | No Issues |
+</details>
+
+<details>
+ <summary>📅 <i>Week 8</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Create Draft Contribution Guidelines | 1.5 hours | Completed | No Issues |
+</details>
+
+<details>
+ <summary>📅 <i>Week 9</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Attend Weekly Meeting #8 | 50 minutes | Completed | No Issues |
+| Create and Configure React App | 1.5 hours | Completed | No Issues |
+| Create a Template/Prototype for the Frontend | 3 hours | Completed | No Issues |
+| Create Pull Request Templates | 45 minutes | Completed | No Issues |
 </details>
