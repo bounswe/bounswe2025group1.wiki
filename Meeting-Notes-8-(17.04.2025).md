@@ -3,8 +3,8 @@
 ## 📅 Details  
 - **Date:** 17/04/2025  
 - **Location:** Google Meet  
-- **Duration:** [21:00 - 22:10]  
-- **Note Taker:** [Şimal Güven]  
+- **Duration:** 21:00 - 22:10  
+- **Note Taker:** Şimal Güven  
 
 ## 👥 Attendees  
 - [x] Süleyman Tolga Acar  
@@ -45,5 +45,5 @@
 
 ## 📌 Reviewer  
 
-- **Reviewer:** [Name]  
+- **Reviewer:** Muhittin Köybaşı 
 - **Review Date:** [DD/MM/YYYY]  
