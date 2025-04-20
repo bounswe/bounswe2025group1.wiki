@@ -17,6 +17,8 @@ classDiagram
         +followUser() : void
         +unfollowUser() : void
         +filterForumFeed() : ForumFeed
+        +forgotPassword() : link
+
     }
 
         class Task {
