@@ -166,7 +166,11 @@ classDiagram
     }
 
     class Manager {
+        + inviteMember(): void
+        + acceptJoinRequest(): void
+        + declineJoinRequest(): void
         + manageGarden(): void
+        + assignManager(): void
         + assignTasks(): void
         + acceptOrRemoveMembers(): void
         + createCustomTasks(): void
@@ -175,6 +179,7 @@ classDiagram
 
     class Worker {
         + acceptOrDeclineTask(): void
+        + leaveGarden(): void
         + completeAssignedTask(): void
         + selfAssignTask(): void
         + logMaintenance(): void
@@ -203,6 +208,7 @@ classDiagram
     
     
     class SystemAdministrator {
+        + giveLocationInformation(): void
         + manageUsers(): void
         + manageForums(): void
         + closeGarden(): void
@@ -216,11 +222,14 @@ classDiagram
     }
 
     class Member {
+        + createGarden(): Notification
         + recommendGarden(): void
         + requestJoinGarden(): void
         + leaveGarden(): void
         + createTask(): void
         + acceptTask(): void
+        + acceptInvitation(): void
+        + declineInvitation(): void
         + commentOnForum(): void
         + logHarvest(): void
     }
