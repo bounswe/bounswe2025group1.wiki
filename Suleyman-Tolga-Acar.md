@@ -106,3 +106,13 @@ Spring Boot, React, Node.js, Material-UI, Pandas, NumPy, Matplotlib, Scikit-lear
 | Create a Template/Prototype for the Frontend | 3 hours | Completed | No Issues |
 | Create Pull Request Templates | 45 minutes | Completed | No Issues |
 </details>
+
+<details>
+ <summary>📅 <i>Week 10</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Containerize the Projects | 1.5 hours| Completed | No Issues |
+| Switched Backend to Use PostgreSQL | 1.5 hours | Completed | No Issues |
+| Experiment and Report the Backend Register Endpoint Bug | 15 minutes | Completed | No Issues |
+</details>
