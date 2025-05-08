@@ -95,7 +95,6 @@ I'm **Basak**, a senior year **Computer Engineering** student, interested in **a
 | Review glossary| 15 minutes | ✅ Completed | No Issues |
 | Attend Weekly Meeting #6 | 30 minutes | ✅ Completed | No Issues |
 | Create sequence diagrams 2 & 4 | 1 hour | ✅ Completed | No Issues |
-| Review sequence diagrams 1 & 3 | - | Pending | No Issues |
 
 
 </details>
@@ -107,10 +106,52 @@ I'm **Basak**, a senior year **Computer Engineering** student, interested in **a
 
   | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|  
-| Update use case diagram with moodle feedkback | Not started | Pending | No Issues |
-| Create a roadmap for implementation | Not started | Pending | No Issues |
-| Review Meeting Notes #7 | Not started | Pending | No Issues |
+| Update use case diagram with moodle feedkback | 30 minutes |  ✅ Completed | No Issues |
+| Review Meeting Notes #7 | 10 minutes | ✅ Completed | No Issues |
 
+
+
+</details>
+
+<details>
+
+ <summary>📅 <i>Week 8</i></summary>
+
+  | Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Design and code the register frontend page | 20 minutes |  ✅ Completed | No Issues |
+| Design and code the login frontend page | 20 minutes |  ✅ Completed | No Issues |
+| Design and code the forgot password frontend page | 20 minutes |  ✅ Completed | No Issues |
+| Design and code the reset password frontend page | 20 minutes |  ✅ Completed | No Issues |
+| Code register frontend page tests | 20 minutes |  ✅ Completed | No Issues |
+| Code login frontend page tests  | 20 minutes |  ✅ Completed | No Issues |
+| Code reset password frontend page tests  | 20 minutes |  ✅ Completed | No Issues |
+| Code forgot password frontend page tests  | 20 minutes |  ✅ Completed | No Issues |
+
+
+</details>
+
+
+<details>
+
+ <summary>📅 <i>Spring Break</i></summary>
+
+
+</details>
+
+
+<details>
+
+ <summary>📅 <i>Week 9</i></summary>
+
+
+ | Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------| 
+| Take Weekly Meeting  #9 Notes | 20 minutes | ✅ Completed | No Issues |
+| Add Recaptcha to register frontend page | 10 minutes |  ✅ Completed | No Issues |
+| Add Recaptcha to login frontend page | 5 minutes |  ✅ Completed | No Issues |
+| Add Recaptcha verification to backend | 20 minutes |  ✅ Completed | No Issues |
+| Code garden and task pages for frontend | Not started |  Pending | No Issues |
 
 
 </details>
