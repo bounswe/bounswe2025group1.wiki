@@ -113,6 +113,30 @@ Spring Boot, React, Node.js, Material-UI, Pandas, NumPy, Matplotlib, Scikit-lear
 | Task Name          | Duration    | Status     | Notes          |  
 |--------------------|------------|------------|----------------|
 | Containerize the Projects | 1.5 hours| Completed | No Issues |
-| Switched Backend to Use PostgreSQL | 1.5 hours | Completed | No Issues |
+| Switched Backend to Use PostgreSQL | 1 hour | Completed | No Issues |
 | Experiment and Report the Backend Register Endpoint Bug | 15 minutes | Completed | No Issues |
+</details>
+
+<details>
+ <summary>📅 <i>Week 11</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Fix Minor Bugs in Login/Register Pages for Frontend | 30 minutes | Completed | No Issues |
+| Create Profile Page for Frontend | 1.5 hours | Completed | No Issues |
+| Review the PR #154 for Backend (Role based access, garden and task features) | 30 minutes | Completed | Had to Add Unit Tests |
+| Create Unit Tests for Backend for both existing and new features | 2 hours | Completed | No Issues |
+| Experiment and Report the Backend Register Endpoint Bug | 15 minutes | Completed | No Issues |
+</details>
+
+<details>
+ <summary>📅 <i>Week 12</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Review Forum Feature For Backend | 30 minutes | Completed | Found a Minor Bug and Reported It |
+| Experiment and Report the Backend Forum Comment Endpoint Bug | 15 minutes | Completed | No Issues |
+| Create Forum Pages for Frontend | 3 hours | Completed | Found a Minor Bug in Forum Feature in Backend and Reported it |
+| Create Weather Widget for Frontend | 1.5 hours | Completed | No Issues |
+| Review the PR #166 for Frontend (Minor bugfix and ReCaptcha changes) | 30 minutes | Completed | No Issues |
 </details>
