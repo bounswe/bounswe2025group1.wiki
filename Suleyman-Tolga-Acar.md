@@ -140,3 +140,14 @@ Spring Boot, React, Node.js, Material-UI, Pandas, NumPy, Matplotlib, Scikit-lear
 | Create Weather Widget for Frontend | 1.5 hours | Completed | No Issues |
 | Review the PR #166 for Frontend (Minor bugfix and ReCaptcha changes) | 30 minutes | Completed | No Issues |
 </details>
+
+<details>
+ <summary>📅 <i>Week 13</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|
+| Review Garden and Task Features for Frontend | 30 minutes | Completed | Found Several Breaking Bugs |
+| Delete api.js file from Frontend and Use the Actual Endpoints Instead | 1 hour | Completed | No Issues |
+| Redesign Home Page Widgets for Frontend | 1 hour | Completed | No Issues |
+| Fix the Tests for Frontend for the New Changes  | 1.5 hours | Completed | No Issues |
+</details>
