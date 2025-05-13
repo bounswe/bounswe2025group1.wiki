@@ -11,13 +11,11 @@ That you have met as a group (if any), and how you have or plan to overcome them
 ## 2. Project Plan 
 (Project Libre or GitHub Roadmap. Milestones and tasks must be well defined. )
 
-## 3. Summary of Work
-A table that provides a brief and clear summary of work done byeach team member. Each
-member should write their own contributions. All reported contributions must be verifiable.
-HINTS:
-• Poor examples: “I attended the lectures and group meetings” or “I designed project plan”.
-• Good example: “Researched the Swagger API Development support tools with <X> (another team member) and prepared the infrastructure. The resulting API documentation can
-be seen at <URI> (URI of your API documentation). ”
+## 3 Contribution Table
+| Member | Contribution |
+|----------|----------|
+|  [Ceylanberk Tola](https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola) | Authored merge commits to integrate core features and enforce PR templates (merge commits [#127](https://github.com/bounswe/bounswe2025group1/commit/...127) & [#139](https://github.com/bounswe/bounswe2025group1/commit/...139)); scaffolded the initial backend setup for the Django Project (PR [#140](https://github.com/bounswe/bounswe2025group1/pull/140)); developed the profile struct and endpoints (PR [#145](https://github.com/bounswe/bounswe2025group1/pull/145); PR [#146](https://github.com/bounswe/bounswe2025group1/pull/146)); designed and implemented Role-Based Access Control and garden management endpoints (PR [#154](https://github.com/bounswe/bounswe2025group1/pull/154)); fixed incorrect response logic when fetching comments on a post (PR [#176](https://github.com/bounswe/bounswe2025group1/pull/176)); added task-type features to the post model (PR [#177](https://github.com/bounswe/bounswe2025group1/pull/177)); researched and implemented the external weather API integration in both backend and frontend (PR [#178](https://github.com/bounswe/bounswe2025group1/pull/178)); opened and managed 31 issues to coordinate development tasks and resolve merge conflicts (e.g. issue [#164](https://github.com/bounswe/bounswe2025group1/issues/164)); co-created the Project Requirements, driving initial SRS and terminology alignment (see the [Project Requirements](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements)), updated all 10 Scenario pages in the project wiki based on feedback (https://github.com/bounswe/bounswe2025group1/issues/79); contributed to sequence and use-case diagram creation(https://github.com/bounswe/bounswe2025group1/issues/109) created meeting notes template(https://github.com/bounswe/bounswe2025group1/issues/8) and personal page template(https://github.com/bounswe/bounswe2025group1/issues/3) served as note-taker for Meeting Notes 4(https://github.com/bounswe/bounswe2025group1/issues/52) and reviewed multiple meeting notes(e.g. https://github.com/bounswe/bounswe2025group1/issues/45); supported backend teammates with debugging and endpoint design whenever they hit roadblocks; and consistently contributed to 7 of the 9 weekly meetings, driving communication and alignment across the team.| 
+
 
 ## 4. Evaluation 
 Evaluation of tools and processes you have used to manage your team project. This is a lessons
