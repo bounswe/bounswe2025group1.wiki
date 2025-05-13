@@ -94,7 +94,30 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 |--------------------|------------|------------|----------------|  
 | Designed sequence diagram #3 - Task Assignment | 90 minutes | Completed | No Issues |  
 | Reviewed sequence diagram #2 - Task Assignment | 30 minutes | Completed | No Issues | 
-| Attended Weekly Meeting #6 | - | Pending | No Issues |  
+| Attended Weekly Meeting #6 | 40 minutes | Completed | No Issues |  
  
+
+</details>
+
+<details>
+  <summary>📅 <i>Week 8</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Reviewed frontend PR #153- Review  | 20 minutes | Completed | No Issues |  
+| Reviewed feature/133-login-register-mobile -Review | 20 minutes | Completed | No Issues | 
+| Started Garden mobile implementation with integrating captcha into login-register feature | 90 minutes | Completed | No Issues |  
+| Written task view and gardenmembership view API endpoints in order to continue mobil dev | 100 minutes | Completed | No Issues | 
+| Started feature/173-garden-mobile | 300 minutes | Continuing | No Issues | 
+
+</details>
+
+<details>
+  <summary>📅 <i>Week 9</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|   
+| Reviewed feature/135-forum-mobile -Review  | 100 minutes | Completed | No Issues | 
+| Completed feature/173-garden-mobile, solved merge conflicts, merged | 250 minutes | Completed | No Issues | 
 
 </details>
