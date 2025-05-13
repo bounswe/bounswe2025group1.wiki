@@ -89,6 +89,70 @@ Beyond my professional experience, I actively work on **trading algorithms**, **
 | Research on GitHub Push Restrictions | 20m | ✅ Completed | Investigated branch protection and role permissions |
 
 </details>
+<details>
+
+ <summary>📅 <i>Week 6</i></summary>
+
+  | Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Updating all 10 scenario with moodle feedkback | 2.5 hours |  ✅ Completed | No Issues |
+| Review Meeting Notes #6 | 10 minutes | ✅ Completed | No Issues |
+
+
+
+</details>
+<details>
+
+ <summary>📅 <i>Week 7</i></summary>
+
+  | Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Attended weekly meeting| 30 minutes |  ✅ Completed | No Issues |
+
+
+
+
+</details>
+
+<details>
+
+ <summary>📅 <i>Week 8</i></summary>
+
+  | Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|  
+| Creating initial backend django project | 30 minutes |  ✅ Completed | No Issues |
+| Reviewing login-register mechanism in backend and merged into development| 20 minutes |  ✅ Completed | No Issues |
+| Adding user model in backend  | 10 minutes |  ✅ Completed | No Issues |
+| Write all profile based endpoints(getProfile, changeProfilePhoto etc.)| 1 hour |  ✅ Completed | No Issues |
+
+
+</details>
+
+
+<details>
+
+ <summary>📅 <i>Spring Break</i></summary>
+
+
+</details>
+
+
+<details>
+
+ <summary>📅 <i>Week 9</i></summary>
+
+
+ | Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------| 
+| Implementing role based structure in backend | 30 minutes |  ✅ Completed | No Issues |
+| Implement and update all endpoint regarding role based mechanism | 1 hour |  ✅ Completed | No Issues |
+| Review and resolving conflict in problematic PR | 25 minutes |  ✅ Completed | No Issues |
+| Fixing bug about fetch command endpoint | 5 minutes |  ✅ Completed | No Issues |
+| Adding pre defined task type to backend | 15 minutes |  ✅ Completed | No Issues |
+| External Api call from openweather implementation both backend and frontend | 45 minutes|  ✅ Completed | No Issues |
+
+</details>
+
 
 
 
