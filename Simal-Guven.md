@@ -121,3 +121,15 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 | Completed feature/173-garden-mobile, solved merge conflicts, merged | 250 minutes | Completed | No Issues | 
 
 </details>
+
+<details>
+  <summary>📅 <i>Week 10</i></summary>
+
+| Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------|   
+| Completed feature/182 weather api mobile, created a PR, merged | 200 minutes | Completed | No Issues | 
+| Completed feature/189 self assigning a task, created a PR, merged | 150 minutes | Completed | No Issues | 
+| Reviewed Bug/184 follow mechanism mobile -Review | 40 minutes | Completed | No Issues | 
+| Reviewed feature/187-block-unblock -Review, detected a bug asked for a fix | 60 minutes | Completed | No Issues | 
+
+</details>
