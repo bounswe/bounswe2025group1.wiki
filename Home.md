@@ -78,4 +78,4 @@ Interested in contributing? Check out our practices.
 
 ## Demos
 [Frontend Demo](https://drive.google.com/file/d/16VZHgKK6gIRwSPU3b89PE-skG0rkDdP8/view?usp=sharing)
-
+[Mobile Demo](https://drive.google.com/file/d/1WZUHMpsSOmbORC8UD2znLExmrUsN9xTm/view?usp=sharing)
