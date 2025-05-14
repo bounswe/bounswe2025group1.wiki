@@ -76,3 +76,6 @@ Interested in contributing? Check out our practices.
 ## 📚🍂🍁 Research & Resources  
 - [Git & GitHub Resources](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)  
 
+## Demos
+[Frontend Demo](https://drive.google.com/file/d/16VZHgKK6gIRwSPU3b89PE-skG0rkDdP8/view?usp=sharing)
+
