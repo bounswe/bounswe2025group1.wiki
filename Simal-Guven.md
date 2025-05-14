@@ -119,6 +119,7 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 |--------------------|------------|------------|----------------|   
 | Reviewed feature/135-forum-mobile -Review  | 100 minutes | Completed | No Issues | 
 | Completed feature/173-garden-mobile, solved merge conflicts, merged | 250 minutes | Completed | No Issues | 
+| Attended Weekly Meeting #9 | 40 minutes | Completed | No Issues |  
 
 </details>
 
