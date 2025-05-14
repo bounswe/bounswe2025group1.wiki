@@ -132,5 +132,6 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 | Completed feature/189 self assigning a task, created a PR, merged | 150 minutes | Completed | No Issues | 
 | Reviewed Bug/184 follow mechanism mobile -Review | 40 minutes | Completed | No Issues | 
 | Reviewed feature/187-block-unblock -Review, detected a bug asked for a fix | 60 minutes | Completed | No Issues | 
+| Reviewed PR Added "my-gardens" endpoint to Backend -Review | 20 minutes | Completed | No Issues | 
 
 </details>
