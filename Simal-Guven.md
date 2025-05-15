@@ -108,7 +108,8 @@ Hello! I'm **Simal** ✨ , a junior year Computer Engineering student at Bogazic
 | Reviewed feature/133-login-register-mobile -Review | 20 minutes | Completed | No Issues | 
 | Started Garden mobile implementation with integrating captcha into login-register feature | 90 minutes | Completed | No Issues |  
 | Written task view and gardenmembership view API endpoints in order to continue mobil dev | 100 minutes | Completed | No Issues | 
-| Started feature/173-garden-mobile | 300 minutes | Continuing | No Issues | 
+| Started feature/173-garden-mobile | 300 minutes | Continuing | No Issues |
+| Weekly meeting 8 note taking | 50 minutes | Completed | No Issues |  
 
 </details>
 
