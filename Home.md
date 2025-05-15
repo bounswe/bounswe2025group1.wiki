@@ -38,7 +38,7 @@ Latest discussions and project progress.
 - [Weekly Meeting 7 Notes (10.04.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-7-(10.04.2025))
 - [Weekly Meeting 8 Notes (17.04.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-8-(17.04.2025))
 - Spring Break
-- [Weekly Meeting 8 Notes (17.04.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-8-(08.05.2025))
+- [Weekly Meeting 9 Notes (18.05.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-9-(08.05.2025))
 
 ## 📁🌱🪴 Project
 ### 🌿 Requirements 
