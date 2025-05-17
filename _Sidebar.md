@@ -1,5 +1,8 @@
 ## 🏠 [Home](https://github.com/bounswe/bounswe2025group1/wiki)
 
+## 📝 Milestone Report
+- [Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Milestone-Report)
+
 ## 👥 Team Members
 - [Ceylanberk Tola](https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola)
 - [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)

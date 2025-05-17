@@ -6,11 +6,26 @@ This wiki serves as the central hub for our project's documentation and collabor
 
 
 ## 📜🏡🧺 Table of Contents
-- [👥 Team Members](#-team-members)  
-- [📅 Weekly Meeting Reports](#-weekly-meeting-reports)  
-- [📢 Communication Plan](#-communication-plan)  
-- [📖 Contribution Guidelines](#-contribution-guidelines)  
-- [📚 Research & Resources](#-research--resources)  
+- [Welcome to the **Boun SWE 2025 - Group 1** Wiki!](#welcome-to-the-boun-swe-2025---group-1-wiki)
+  - [📜🏡🧺 Table of Contents](#-table-of-contents)
+  - [📝 Milestone Report](#-milestone-report)
+  - [🧑‍🌾👩‍🌾👨‍🌾 Team Members](#-team-members)
+  - [📅🌲🪵 Meeting Reports](#-meeting-reports)
+  - [📁🌱🪴 Project](#-project)
+    - [🌿 Requirements](#-requirements)
+    - [🌸 Elicitation Questions](#-elicitation-questions)
+    - [🌳  Scenarios](#--scenarios)
+    - [🍀 Design](#-design)
+  - [🧑‍🌾📬🌾 Communication Plan](#-communication-plan)
+  - [📖📦🚜 Contribution Guidelines](#-contribution-guidelines)
+  - [📚🍂🍁 Research \& Resources](#-research--resources)
+  - [Demos](#demos)
+
+## 📝 Milestone Report
+
+Our milestone report synthesizes the team's progress on requirements, design, and implementation with reflections on project infrastructure and teamwork challenges. It includes deliverable status, project planning decisions, and individual member contributions with links to all relevant artifacts.
+
+- [Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Milestone-Report)
 
 ## 🧑‍🌾👩‍🌾👨‍🌾 Team Members  
 Meet our team members and explore their contributions:  
