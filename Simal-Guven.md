@@ -251,5 +251,5 @@ Custom React Native styles with greenish background (#dbeccf)
 - Easy to extend for weekly forecasts or severe weather alerts
 
 
-### Branch
+### 🔀 Branch
 This implementation was included in the feature/182-weatherAPI-mobile branch and merged via [PR #188](https://github.com/bounswe/bounswe2025group1/pull/188).
