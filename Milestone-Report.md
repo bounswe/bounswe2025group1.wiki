@@ -9,13 +9,17 @@ you have made and your assessment regarding them. These include, but are not lim
 That you have met as a group (if any), and how you have or plan to overcome them.
 
 ## 2. Project Plan 
-The Task Board can be accessed [here](https://github.com/orgs/bounswe/projects/100)
+To track our issues, we used a Task Board from GitHub projects. It can be accessed [here](https://github.com/orgs/bounswe/projects/100). This helped us with status updates and easily addressing unassigned tasks from the backlog.
+
 | Milestone                          | Description                                                      | Date      | Status        |
 |------------------------------------|------------------------------------------------------------------|----------------|----------------|
-| Project Initialization             | Set up GitHub structure, team pages, and templates               | Feb 25, 2025  |  Completed   |
-| Requirement Analysis  and Design             | Create glossary, scenarios, use cases, class, sequence diagrams            | April 6, 2025  |  Completed   |
-| Implementation      | Mobile and Web Development                 | April 14, 2025  |  Completed   |
-| Submission Milestone       | Integration and deployment                  | May 14, 2025  |  Completed   |
+| Project Initialization             | Set up GitHub structure, team pages, and templates               | Feb 11 - Feb 24   |  Completed   |
+| Requirement Analysis   | Create glossary and requirements, customer meeting, elicitation           | Feb 24 - Mar 10  |  Completed |
+| Design   | Create scenarios, use cases, class, sequence diagrams            | Mar 11 - Mar 30  |  Completed |
+| Eid   | -       | Mar 31 - Apr 4 |  - |
+| Implementation      | Mobile and Web Development                 | Apr 5 - Apr 27 |  Completed   |
+| Spring Break   | -          | Apr 28 - May 5  | - |
+| Submission Milestone       | Implementation, Integration, Deployment and Submission                  | May 6 - May 14  |  Completed   |
 
 ## 3. Implementation Details + Contribution Table
 MOBILE - Can find PR and issue links below on contribution table 
