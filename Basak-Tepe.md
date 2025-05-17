@@ -151,7 +151,24 @@ I'm **Basak**, a senior year **Computer Engineering** student, interested in **a
 | Add Recaptcha to register frontend page | 10 minutes |  ✅ Completed | No Issues |
 | Add Recaptcha to login frontend page | 5 minutes |  ✅ Completed | No Issues |
 | Add Recaptcha verification to backend | 20 minutes |  ✅ Completed | No Issues |
-| Code garden and task pages for frontend | Not started |  Pending | No Issues |
 
+
+</details>
+
+
+<details>
+
+ <summary>📅 <i>Week 10</i></summary>
+
+
+ | Task Name          | Duration    | Status     | Notes          |  
+|--------------------|------------|------------|----------------| 
+| Design and code the GardenList frontend page | 20 minutes |  ✅ Completed | No Issues |
+| Design and code the GardenDetails frontend page | 20 minutes |  ✅ Completed | No Issues |
+| Design and code the Tasks frontend page | 20 minutes |  ✅ Completed | No Issues |
+| Code GardenList frontend page tests  | 20 minutes |  ✅ Completed | No Issues |
+| Code GardenDetails password frontend page tests  | 20 minutes |  ✅ Completed | No Issues |
+| Code Tasks password frontend page tests  | 20 minutes |  ✅ Completed | No Issues |
+| Prepare Milestone Report - project plan section  | 30 minutes |  ✅ Completed | No Issues |
 
 </details>
