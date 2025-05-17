@@ -157,7 +157,7 @@ Integrated the Open-WeatherAPI to provide real-time weather forecasts based on g
 
 
 ### Mobile Implementation Details
-Can find PR and issue links below on contribution table 
+Can find PR and issue links below on contribution table, more detail regarding the implementation are described in corresponeding PR comments throughly.
 
 The mobile frontend of our Garden Community App was developed using React Native with Expo Router, collaboratively implemented by Şimal Güven and Eymen Çeliktürk. The architecture follows a modular and scalable pattern where each feature (authentication, tasks, forum, gardens) is separated into screens and context-aware components.
 
