@@ -9,7 +9,9 @@ you have made and your assessment regarding them. These include, but are not lim
 That you have met as a group (if any), and how you have or plan to overcome them.
 
 ## 2. Project Plan 
-To track our issues, we used a Task Board from GitHub projects. It can be accessed [here](https://github.com/orgs/bounswe/projects/100). This helped us with status updates and easily addressing unassigned tasks from the backlog.
+To track our issues, we used a Task Board from GitHub projects. It can be accessed [here](https://github.com/orgs/bounswe/projects/100). This helped us with status updates and easily addressing unassigned tasks from the backlog. We did not use the iterations part of GitHub Projects effectively, yet we tried to match our completed issues to iterations that they would fall into before submission. 
+
+However, as mentioned before, the kanban board was of great use to us for the whole project duration. We used it effectively with custom columns to track task assignments and status. 
 
 | Milestone                          | Description                                                      | Date      | Status        |
 |------------------------------------|------------------------------------------------------------------|----------------|----------------|
@@ -20,6 +22,9 @@ To track our issues, we used a Task Board from GitHub projects. It can be access
 | Implementation      | Mobile and Web Development                 | Apr 5 - Apr 27 |  Completed   |
 | Spring Break   | -          | Apr 28 - May 5  | - |
 | Submission Milestone       | Implementation, Integration, Deployment and Submission                  | May 6 - May 14  |  Completed   |
+
+Above are the phases that our project went through, again noting that we did not use iterations.
+Before implementation, we decided to have a detailed roadmap for the month ahead of us. It can be found [here](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-7-(10.04.2025)) among meeting notes #7. However, due to many external factors, we were not able to keep up with it, so we made reductions. 
 
 ## 3. Implementation Details + Contribution Table
 MOBILE - Can find PR and issue links below on contribution table 
