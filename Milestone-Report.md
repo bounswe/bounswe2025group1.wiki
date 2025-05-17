@@ -114,8 +114,8 @@ The application uses Docker for containerization and includes Nginx configuratio
 * ESLint for code linting with Airbnb configuration
 * Testing setup with Vitest and React Testing Library
 
-
-MOBILE - Can find PR and issue links below on contribution table 
+### Mobile Implementation Details
+Can find PR and issue links below on contribution table 
 
 The mobile frontend of our Garden Community App was developed using React Native with Expo Router, collaboratively implemented by Şimal Güven and Eymen Çeliktürk. The architecture follows a modular and scalable pattern where each feature (authentication, tasks, forum, gardens) is separated into screens and context-aware components.
 
