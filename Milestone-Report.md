@@ -18,6 +18,94 @@ The Task Board can be accessed [here](https://github.com/orgs/bounswe/projects/1
 | Submission Milestone       | Integration and deployment                  | May 14, 2025  |  Completed   |
 
 ## 3. Implementation Details + Contribution Table
+### **Frontend Implementation**
+
+#### **Technology Stack**
+
+The frontend of the Community Garden Planner application is built using modern web technologies:
+
+* React 19: The application is built using the latest React version, providing efficient rendering and component-based architecture.
+* Vite: Used as the build tool and development server, offering fast refresh and optimized production builds.
+* React Router v7: For client-side routing and navigation between different pages of the application.
+* Material UI v7: The UI component library that provides a cohesive design system with customizable components.
+* nginx: Used for serving the application in production, providing static file serving and reverse proxy capabilities.
+* Docker: For containerization, ensuring consistent environments across development and production.
+* Vitest and React Testing Library: For testing, providing a fast and efficient testing framework for React applications.
+
+#### **Project Structure**
+
+The project follows a feature-based architecture:
+
+* `/src/components`: Reusable UI components with separation of concerns (e.g., `TaskBoard.jsx` for drag-and-drop functionality, `GardenCard.jsx` for garden visualization)
+* `/src/contexts`: Context API implementations with `AuthContext.jsx` handling JWT authentication flow and user state persistence
+* `/src/pages`: Feature-scoped page components organized by domain (auth, garden, forum, profile, task)
+
+#### **Key Features and Components**
+
+#### 1. Authentication System
+
+The application implements JWT-based authentication with React Context API. The `AuthContext` provides:
+
+* Token persistence via `localStorage` with automatic restoration on page reload
+* Encapsulated authentication methods (`login`, `register`, `logout`) with token management
+* User state management with React's `useState` and `useEffect` hooks
+* Protected route handling with conditional rendering in the routing configuration
+
+#### 2. UI/UX Design
+
+* Responsive Design: Implemented with Material UI's breakpoint system (`xs`, `sm`, `md`, `lg`, `xl`) and responsive spacing units.
+* Custom Theme Implementation: Theme extends Material UI with primary colors (`#558b2f`, `#7cb342`, `#33691e`) and secondary colors (`#ff9800`, `#ffb74d`, `#f57c00`), coupled with `responsiveFontSizes` for adaptive typography.
+* Component Styling: Global style overrides through `theme.components` configurations, including custom border radius (8px), button transformations, and elevation effects on hover states.
+
+#### 3. Key Components
+
+1. Garden Management
+
+   * Garden listings with card-based UI
+   * Detailed garden view with information and interaction features
+
+2. Task Management
+
+   * Drag-and-drop task board using `@hello-pangea/dnd` library
+   * Task categorization by status (Pending, In Progress, Completed)
+
+3. Forum System
+
+   * Post listings and detailed view
+   * Comment creation functionality
+
+4. Weather Widget
+
+   * Integration with Open-Meteo API for weather forecasts
+   * Geolocation-based weather data
+
+5. Calendar Integration
+
+   * Event scheduling using `@mui/x-date-pickers` with dayjs
+
+#### **Testing Strategy**
+
+The project uses Vitest with React Testing Library for component testing. Test files are co-located with their implementation files for better organization.
+
+#### **Deployment & Building**
+
+The application uses Docker for containerization and includes Nginx configuration for production deployment. The build process is handled by Vite with optimizations for production.
+
+#### **Dependencies**
+
+* UI Components: Material UI core and icons
+* State Management: React Context API for global state (Authentication)
+* Form Handling: Native React form handling
+* Notifications: react-toastify for toast notifications
+* Drag and Drop: @hello-pangea/dnd for task board functionality
+* Date Management: dayjs with MUI date pickers
+
+#### **Development Tooling**
+
+* ESLint for code linting with Airbnb configuration
+* Testing setup with Vitest and React Testing Library
+
+
 MOBILE - Can find PR and issue links below on contribution table 
 
 The mobile frontend of our Garden Community App was developed using React Native with Expo Router, collaboratively implemented by Şimal Güven and Eymen Çeliktürk. The architecture follows a modular and scalable pattern where each feature (authentication, tasks, forum, gardens) is separated into screens and context-aware components.
