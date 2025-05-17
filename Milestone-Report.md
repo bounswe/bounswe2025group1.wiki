@@ -119,16 +119,123 @@ The application uses Docker for containerization and includes Nginx configuratio
 
 * ESLint for code linting with Airbnb configuration
 * Testing setup with Vitest and React Testing Library
+### Backend Implementation Details
+The backend of the Garden Community App was developed using Django and Django REST Framework, following a modular and scalable architecture. Key features were implemented to support secure authentication, garden and task management, user interactions, and external integrations.
 
-### Mobile Implementation Details
-Can find PR and issue links below on contribution table 
+**🔑 Authentication & Authorization**
+* Implemented token-based authentication with login, logout, registration, and password reset endpoints.
 
-The mobile frontend of our Garden Community App was developed using React Native with Expo Router, collaboratively implemented by Şimal Güven and Eymen Çeliktürk. The architecture follows a modular and scalable pattern where each feature (authentication, tasks, forum, gardens) is separated into screens and context-aware components.
+* Designed a Role-Based Access Control (RBAC) system to manage permissions across gardens and tasks.
 
-Eymen Çeliktürk led the initial setup by scaffolding the mobile project and configuring the CI pipeline .Implemented the authentication flow, including login and registration with CAPTCHA integration via an external CAPTCHA API, ensuring frontend–backend token exchange. He designed and developed the forum feature, including ForumListScreen, ForumPostScreen, and CommentView, with full CRUD operations backed by authenticated API requests. Extended follow functionality with unfollow option and block/unblock user features, which required both frontend logic and the creation of new backend endpoints using Django REST Framework.
-Şimal Güven started mobile development after her additions on backend membershipviews were ready. Garden and my-tasks tabs; task-detail page, user view page, garden detail page which contains calendar, members, tasks subtabs were implemented. To enable member status dependent task view and accept-reject-assign tasks actions TaskViewSet functions were written using Django REST Framework.Integrated the Open-Meteo weather API through a WeatherWidget component that performs real-time geolocation-based forecasts. She extended the task system by implementing a self-assignment workflow on the mobile side and defining a new self_assign backend endpoint within the TaskViewSet.Also a custom task-detail.tsx view was developed which conditionally renders controls for managers (assignment via dropdown) and workers (self-assign, accept/decline/complete buttons). 
+* Context-aware access rules were enforced throughout API endpoints based on user roles (e.g., manager vs. worker).
 
-Both developers used context-based authentication (AuthContext.tsx) to persist tokens and manage headers dynamically for all axios requests. All views are conditionally rendered based on authenticated state. They actively contributed to code reviews for each other’s PRs and resolved complex merge conflicts together, maintaining consistency in component patterns.
+**👥 User & Profile Management**
+* Created profile endpoints for retrieving and updating user data.
+
+* Implemented block/unblock functionality for managing user interactions securely.
+
+* Developed /memberships/my-gardens endpoint to support personalized views in the mobile client.
+
+**📅 Garden & Task Management**
+* Developed comprehensive garden APIs including creation, membership management, and role updates.
+
+* Task endpoints support assignment workflows, self-assignment, and status updates (accept, reject, complete).
+
+* Extended the forum system to support task-related post types for integrated discussion and delegation.
+
+🌐 External Integrations
+Integrated the Open-WeatherAPI to provide real-time weather forecasts based on geolocation.
+
+* Integrated the Captcha API to prevent program from suspicious login requests.
+
+* Ensured API consumption was consistent with frontend components via shared parameters and token handling.
+
+**🧪 Testing & Quality Assurance**
+* Performed unit and integration testing using Django’s test framework and Postman.
+
+* Debugged and validated test cases, including for third-party API integrations.
+
+
+**📦 Infrastructure & DevOps**
+* Dockerized the backend application for environment consistency and deployment readiness.
+
+* Addressed configuration issues during deployment (e.g., host IP adjustments, production-specific settings).
+
+
+### Mobile Frontend Implementation
+Can find PR and issue links below on contribution table, more detail regarding the implementation are described in corresponeding PR comments throughly.
+
+Technology Stack
+
+The mobile version of the Garden Community Planner was built with modern cross-platform tooling:
+- React Native (Expo SDK 50): Provides native app functionality across iOS and Android using JavaScript/TypeScript.
+- Expo Router: Enables file-based routing and navigation in the app, inspired by Next.js.
+- Axios: Handles HTTP requests to the Django backend and external APIs.
+- React Native Reanimated + Gesture Handler: Supports smooth interactions and animations across views.
+- React Native Picker: Enables selection inputs, used in task assignment flows.
+- react-native-calendars: Used for visualizing garden tasks on a calendar interface.
+- React Native Safe Area Context: Ensures layout compatibility across different device notches and insets.
+- AsyncStorage: Persists authentication tokens securely on the device for session continuity.
+
+Project Structure
+
+The mobile project follows a modular screen-and-context-based architecture:
+- /app: Contains Expo Router-based screen definitions, nested into domain folders (/auth, /tasks, /garden, /forum, etc.)
+- /components: Shared UI components including WeatherWidget, TaskCard, GardenCard, etc.
+- /contexts: Context providers such as AuthContext.tsx for managing authentication and global state.
+- /constants: Defines configuration variables like API_URL, COLORS, and other shared constants.
+
+Key Features and Components
+
+1. Authentication Flow
+- Implements JWT-based login and registration using React Context and AsyncStorage.
+- reCAPTCHA integration ensures bot protection using a third-party CAPTCHA service.
+- Session state is globally accessible through AuthContext, allowing auto-login and token-injected requests.
+
+2. Task and Garden Management
+- Users can view pending, in-progress, and completed tasks in separate sections.
+- Workers can accept, decline, or complete tasks.
+- Managers can assign tasks using a dropdown populated by accepted workers.
+- Self-assignment feature implemented via a dedicated /self-assign/ backend endpoint for unassigned tasks.
+- A tabbed garden view shows members, tasks, and a task calendar for each garden.
+- Real-time state updates are triggered by action responses using useEffect and re-fetching logic.
+
+3. Forum System
+- Forum list and post detail screens allow users to read posts and view comment threads.
+- Users can create comments on posts using authenticated POST requests.
+- Navigation is handled via Expo Router’s useRouter() and useLocalSearchParams().
+
+4. Weather Widget Integration
+- The app uses Open-Meteo’s free API to fetch weather data based on the user’s profile location.
+- WeatherWidget performs a 2-step fetch: geocoding to get lat/lon from city name, and then a weather request using those coordinates.
+- Displays temperature, wind speed, humidity, and feels-like temperature inside a stylized card.
+- Fully decoupled and reusable component integrated into the home screen.
+
+5. Social Features
+- Follow/unfollow and block/unblock functionalities are integrated with backend endpoints.
+- Followers and following views are shown under the profile tab using FlatList.
+
+UX & Styling
+- All components follow a consistent color scheme defined in COLORS.ts.
+- Layouts use Flexbox and responsive styles to adapt across screen sizes.
+- UI elements like buttons, dropdowns, and cards are implemented using native components with custom styles.
+- Feedback is given to the user using Alert.alert() for key interactions (e.g., task assignment, comment submission).
+
+Testing & Debugging Strategy
+- Manual testing was performed through Expo Go on both iOS and Android simulators.
+- Navigation flows, API integrations, and state synchronization were validated across screens.
+- Debugging was supported using Expo DevTools and React Native Dev Menu logging.
+
+Backend Integration & API Design
+- Backend communication is handled through axios with token headers injected from AuthContext.
+- All authenticated views and task actions (assign, accept, decline, complete, self-assign) use secure backend endpoints.
+- API calls use RESTful patterns, e.g., POST /tasks/{id}/accept/, POST /tasks/{id}/self-assign/.
+
+Collaboration Workflow
+- Şimal Güven implemented garden views, task management, self-assign logic, and weather API integration. She also contributed backend endpoints (self_assign, TaskViewSet filters).
+- Eymen Çeliktürk led the initial mobile setup, auth system, and forum integration, and added follow/block features with backend support.
+- Frequent PR reviews and code merges ensured consistency across components and logic layers.
+- Context-based architecture enabled seamless collaboration and state management across multiple screens.
 
 | Member | Contribution |
 |----------|----------|
@@ -138,8 +245,7 @@ Both developers used context-based authentication (AuthContext.tsx) to persist t
 | [Şimal Güven](https://github.com/bounswe/bounswe2025group1/wiki/Simal-Guven) |* Created a personal wiki page ([Issue #11](https://github.com/bounswe/bounswe2025group1/issues/11))<br/>* Added a glossary to requirements ([Issue #30](https://github.com/bounswe/bounswe2025group1/issues/30))<br/>* Authored ([Scenario 7](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-7)), and reviewed multiple other scenarios.<br/>* Designed use case diagram #1 with @koybasimuhittin ([Issue #62](https://github.com/bounswe/bounswe2025group1/issues/62))<br/>* Reviewed created review issue template ([Issue #49](https://github.com/bounswe/bounswe2025group1/issues/49))<br/>* Merged use case diagrams into lucidchart ([Issue #76](https://github.com/bounswe/bounswe2025group1/issues/76))<br/>* Designed sequence diagram #1 ([Issue #81](https://github.com/bounswe/bounswe2025group1/issues/81) ,[Issue #104](https://github.com/bounswe/bounswe2025group1/issues/104))<br/>* Reviewed sequence diagram #2 ([Issue #110](https://github.com/bounswe/bounswe2025group1/issues/110))<br/>* Designed sequence diagram #3 ([Issue #81](https://github.com/bounswe/bounswe2025group1/issues/81),[Issue #106](https://github.com/bounswe/bounswe2025group1/issues/106))<br/>* After first implementation issues were distributed, started learning React native<br/>* Reviewed Create Auth and Profile pages for frontend ([PR #153](https://github.com/bounswe/bounswe2025group1/pull/153))<br/>* Reviewed feature/133-login-register-mobile ([PR #171](https://github.com/bounswe/bounswe2025group1/pull/171))<br/>* Started Garden mobile implementation with integrating captcha into login-register feature ([PR #175](https://github.com/bounswe/bounswe2025group1/pull/175))<br/>* Written task view and gardenmembership view API endpoints in order to continue mobil dev ([PR #175](https://github.com/bounswe/bounswe2025group1/pull/175))<br/>* Started feature/173-garden-mobile ([PR #175](https://github.com/bounswe/bounswe2025group1/pull/175))<br/>* Reviewed feature/135-forum-mobile ([PR #180](https://github.com/bounswe/bounswe2025group1/pull/180))<br/>* Completed feature/173-garden-mobile, solved merge conflicts, merged ([Issue #173](https://github.com/bounswe/bounswe2025group1/issues/173),[PR #175](https://github.com/bounswe/bounswe2025group1/pull/175))<br/>* Completed feature/182 weather api mobile, created a PR, merged  ([Issue #182](https://github.com/bounswe/bounswe2025group1/issues/182),[PR #188](https://github.com/bounswe/bounswe2025group1/pull/188))<br/>* Completed feature/189 self assigning a task, created a PR, merged ([Issue #189](https://github.com/bounswe/bounswe2025group1/issues/189),[PR #191](https://github.com/bounswe/bounswe2025group1/pull/191))<br/>* Reviewed Bug/184 follow mechanism mobile ([PR #185](https://github.com/bounswe/bounswe2025group1/pull/185))<br/>* Reviewed feature/187-block-unblock, detected a bug asked for a fix ([PR #193](https://github.com/bounswe/bounswe2025group1/pull/193))<br/>* Reviewed PR Added "my-gardens" endpoint to Backend ([PR #196](https://github.com/bounswe/bounswe2025group1/pull/196))<br/>* Attended 8 out of 9 group meetings, taken notes in 2 of them. Attended customer meeting.
 | [Eymen Çeliktürk](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk) | * Set up the mobile app scaffold and CI pipeline (PR [#141](https://github.com/bounswe/bounswe2025group1/pull/141), issue [#134](https://github.com/bounswe/bounswe2025group1/issues/134)).<br/>* Developed mobile login, registration, and user–profile flows with CAPTCHA integration calling the external API (PR [#171](https://github.com/bounswe/bounswe2025group1/pull/171), issue [#133](https://github.com/bounswe/bounswe2025group1/issues/133)).<br/>* Implemented the mobile forum interface and data sync (PR [#180](https://github.com/bounswe/bounswe2025group1/pull/180), issue [#135](https://github.com/bounswe/bounswe2025group1/issues/135)).<br/>* Added follow/unfollow interactions in the app (PR [#185](https://github.com/bounswe/bounswe2025group1/pull/185), issue [#184](https://github.com/bounswe/bounswe2025group1/issues/184)).<br/>* Built block/unblock user functionality end-to-end, including the new backend endpoints (PR [#193](https://github.com/bounswe/bounswe2025group1/pull/193), issue [#187](https://github.com/bounswe/bounswe2025group1/issues/187)).<br/>* Deployed the mobile release by merging into main for the final demo (PR [#192](https://github.com/bounswe/bounswe2025group1/pull/192)).<br/>* Reviewed teammates’ mobile PRs ([#175](https://github.com/bounswe/bounswe2025group1/pull/175), [#188](https://github.com/bounswe/bounswe2025group1/pull/188), [#191](https://github.com/bounswe/bounswe2025group1/pull/191)) and provided feedback on key backend/frontend merges ([#140](https://github.com/bounswe/bounswe2025group1/pull/140), [#142](https://github.com/bounswe/bounswe2025group1/pull/142), [#146](https://github.com/bounswe/bounswe2025group1/pull/146), [#147](https://github.com/bounswe/bounswe2025group1/pull/147), [#169](https://github.com/bounswe/bounswe2025group1/pull/169), [#183](https://github.com/bounswe/bounswe2025group1/pull/183), [#197](https://github.com/bounswe/bounswe2025group1/pull/197)).<br/>* Participated in defining and refining the use-case diagrams and related design discussions (issues [#15](https://github.com/bounswe/bounswe2025group1/issues/15), [#24](https://github.com/bounswe/bounswe2025group1/issues/24), [#61](https://github.com/bounswe/bounswe2025group1/issues/61), [#63](https://github.com/bounswe/bounswe2025group1/issues/63), [#138](https://github.com/bounswe/bounswe2025group1/issues/138)). Attended 8 out of 9 group meetings, taken notes in 2 of them. Attended customer meeting.|
 | [Başak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe) | Issues I contributed to:<br> - [#23, Drafting out the requirements](https://github.com/bounswe/bounswe2025group1/issues/23) <br> - [#48 and #71, Creating a review issue template](https://github.com/bounswe/bounswe2025group1/issues/48) <br> - [#55, Creating class diagrams](https://github.com/bounswe/bounswe2025group1/issues/55) <br> - [#69, General Review during design phase](https://github.com/bounswe/bounswe2025group1/issues/69) <br> - [#73, Updating requirements with moodle feedback](https://github.com/bounswe/bounswe2025group1/issues/73) <br> - [#75, Updating class diagrams with moodle feedback](https://github.com/bounswe/bounswe2025group1/issues/75) <br> - [#76, Updating use case diagrams with moodle feedback](https://github.com/bounswe/bounswe2025group1/issues/76) <br> - [#77, Reviewing class diagrams](https://github.com/bounswe/bounswe2025group1/issues/77) <br> - [#83, Reviewing use case diagrams](https://github.com/bounswe/bounswe2025group1/issues/83) <br> - [#95, #96, #97, #98, #99, #112 Reviewing scenarios 1-6](https://github.com/bounswe/bounswe2025group1/issues/82) <br> - [#105, Creating sequence diagram 2](https://github.com/bounswe/bounswe2025group1/issues/105) <br> - [#107, Creating sequence diagram 4](https://github.com/bounswe/bounswe2025group1/issues/107) <br> - [#114, Reviewing the glossary](https://github.com/bounswe/bounswe2025group1/issues/114) <br> - [#130, Implementing login and register related pages](https://github.com/bounswe/bounswe2025group1/issues/130) <br> - [#163, Minor bug fix about login](https://github.com/bounswe/bounswe2025group1/issues/162) <br> - [#167, #168 Implementing garden and task related pages](https://github.com/bounswe/bounswe2025group1/issues/168) <br> My pull requests:<br> - [#47, Review issue template](https://github.com/bounswe/bounswe2025group1/pull/47) <br> - [#70, Updated review issue template](https://github.com/bounswe/bounswe2025group1/pull/70) <br> - [#166, Login-Register, API Call, and Backend Integration](https://github.com/bounswe/bounswe2025group1/pull/166) <br> - [#183, Gardens & Tasks](https://github.com/bounswe/bounswe2025group1/pull/183) <br> In terms of implementation, I mostly contributed to the front-end of our project. My implemented API call is Google Recaptcha, and backend contributions are in #166. (A LoginWithCaptchaSerializer function, some serializer & view updates.) I attended classes as much as I could, 8 out of 9 group meetings, the customer meeting, and I was the note taker in 3 of them. |
-|  [Burak Altunay](https://github.com/bounswe/bounswe2025group1/wiki/Burak-Altunay) | * Created a [personal wiki page](https://github.com/bounswe/bounswe2025group1/wiki/Burak-Altunay)<br/>* Reviewed [elicitation questions](https://github.com/bounswe/bounswe2025group1/wiki/Elicitation-Questions).<br/>* Created a [scenario](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-10).<br/>* Attended [customer meeting](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Meeting-(06.03.2025))<br/>* Participated in a dedicated [class diagram meeting](https://github.com/bounswe/bounswe2025group1/issues/56) to plan the UML structure. The completed diagram can be viewed [here]<br/>* Moderated and reviwed [weekly meeting 4](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-4-(13.03.2025))<br/>* Taken notes of [weekly meeting 6](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-6-(27.03.2025)) * Updated scenarios 6-10 based on moodle feedback.<br/>* Attended 9 out of 9 weekly team meetings along with several topic-specific meetings.|
-
+|  [Burak Altunay](https://github.com/bounswe/bounswe2025group1/wiki/Burak-Altunay) | * Created a [personal wiki page](https://github.com/bounswe/bounswe2025group1/wiki/Burak-Altunay).<br/>* Reviewed [elicitation questions](https://github.com/bounswe/bounswe2025group1/wiki/Elicitation-Questions), related issue: [#26](https://github.com/bounswe/bounswe2025group1/issues/26).<br/>* Created a [scenario](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-10).<br/>* Attended [customer meeting](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Meeting-(06.03.2025)), related issue: [#41](https://github.com/bounswe/bounswe2025group1/issues/41).<br/>* Moderated and reviwed [weekly meeting 4](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-4-(13.03.2025)), related issue: [#51](https://github.com/bounswe/bounswe2025group1/issues/51).<br/>* Participated in a dedicated [class diagram meeting](https://github.com/bounswe/bounswe2025group1/issues/56) to plan the UML structure. The completed diagram can be viewed [here](https://github.com/bounswe/bounswe2025group1/wiki/Class-Diagram), related issue: [#55](https://github.com/bounswe/bounswe2025group1/issues/55).<br/>* Updated scenarios 6-10 based on moodle feedback, related issue: [#82] (https://github.com/bounswe/bounswe2025group1/issues/82).<br/>* Taken notes of [weekly meeting 6](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-6-(27.03.2025)) , related issue: [#108](https://github.com/bounswe/bounswe2025group1/issues/108).<br/>* Attended 9 out of 9 weekly team meetings along with several topic-specific meetings.|
 ## 4. Evaluation of Tools and Processes
 Throughout the development of our project, we utilized a variety of tools and workflows to manage the team project effectively. GitHub Projects and Issues played a central role in tracking progress and assigning tasks. Each feature or bug fix was linked to an issue, and we used pull requests (PRs) combined with code reviews to ensure code quality and team alignment. Pull requests were tested both manually and with unit tests before merging. The GitHub Wiki served as a shared knowledge base for documenting meeting notes, project requirements, scenarios, diagrams and much more general information about the project, which helped maintain consistency.
 
