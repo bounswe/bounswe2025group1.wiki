@@ -6,7 +6,13 @@
 ###  1.3. Decisions and choices 
 you have made and your assessment regarding them. These include, but are not limited to, conventions and choices related to issue management, meetings, and wiki documentation)
 ###  1.4. Challenges 
-That you have met as a group (if any), and how you have or plan to overcome them.
+#### **Non-technical challenges**
+Throughout the semester, our team encountered several challenges that impacted the development and coordination of the project. The academic boycott, along with the earthquake and the resulting suspension of classes, led to a highly irregular academic schedule. These disruptions made it difficult to maintain consistent progress and communication within the team. Furthermore, as the project advanced, a few team members either left or became unresponsive, which created additional pressure on the remaining members. These circumstances required us to adapt our workflow, redistribute responsibilities, and find alternative ways to ensure the project could be completed despite the setbacks.
+
+#### **Technical challenges**
+We experienced technical issues during deployment to DigitalOcean, particularly with our containers and backend connectivity. Although everything functioned correctly in our local environment, some unexpected errors occurred after deployment. We resolved these issues by debugging locally, identifying the root causes, and then redeploying the updated version to the server.
+
+Another significant challenge was the disorganized and inconsistent state of our repository, including diagrams, documentation, and meeting notes. Over time, as the project evolved, these resources became fragmented and difficult to manage. We had to dedicate several weeks to reviewing, cleaning up, and reorganizing all project materials to ensure consistency, clarity, and better collaboration moving forward.
 
 ## 2. Project Plan 
 To track our issues, we used a Task Board from GitHub projects. It can be accessed [here](https://github.com/orgs/bounswe/projects/100). This helped us with status updates and easily addressing unassigned tasks from the backlog. We did not use the iterations part of GitHub Projects under Roadmap tab effectively, yet we tried to match our completed issues to iterations that they would fall into before submission. 
