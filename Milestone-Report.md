@@ -113,6 +113,48 @@ The application uses Docker for containerization and includes Nginx configuratio
 
 * ESLint for code linting with Airbnb configuration
 * Testing setup with Vitest and React Testing Library
+### Backend Implementation Details
+The backend of the Garden Community App was developed using Django and Django REST Framework, following a modular and scalable architecture. Key features were implemented to support secure authentication, garden and task management, user interactions, and external integrations.
+
+**🔑 Authentication & Authorization**
+* Implemented token-based authentication with login, logout, registration, and password reset endpoints.
+
+* Designed a Role-Based Access Control (RBAC) system to manage permissions across gardens and tasks.
+
+* Context-aware access rules were enforced throughout API endpoints based on user roles (e.g., manager vs. worker).
+
+**👥 User & Profile Management**
+* Created profile endpoints for retrieving and updating user data.
+
+* Implemented block/unblock functionality for managing user interactions securely.
+
+* Developed /memberships/my-gardens endpoint to support personalized views in the mobile client.
+
+**📅 Garden & Task Management**
+* Developed comprehensive garden APIs including creation, membership management, and role updates.
+
+* Task endpoints support assignment workflows, self-assignment, and status updates (accept, reject, complete).
+
+* Extended the forum system to support task-related post types for integrated discussion and delegation.
+
+🌐 External Integrations
+Integrated the Open-WeatherAPI to provide real-time weather forecasts based on geolocation.
+
+* Integrated the Captcha API to prevent program from suspicious login requests.
+
+* Ensured API consumption was consistent with frontend components via shared parameters and token handling.
+
+**🧪 Testing & Quality Assurance**
+* Performed unit and integration testing using Django’s test framework and Postman.
+
+* Debugged and validated test cases, including for third-party API integrations.
+
+
+**📦 Infrastructure & DevOps**
+* Dockerized the backend application for environment consistency and deployment readiness.
+
+* Addressed configuration issues during deployment (e.g., host IP adjustments, production-specific settings).
+
 
 ### Mobile Implementation Details
 Can find PR and issue links below on contribution table 
