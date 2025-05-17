@@ -86,4 +86,12 @@ Beyond my professional experience, I actively work on **Investbuddy**. Which is 
 | Backend Forum Unit test | 1 hour | Completed  | [issue #160](https://github.com/bounswe/bounswe2025group1/issues/160) |
 </details>
 
+<details>
+  <summary>📅 <i>Week 10</i></summary>
+
+| Task Name  | Duration | Result     | Issue of the Task |
+|------------|----------|------------|-------------------|
+| Frontend code review | 0.5 hours | Completed  | [pr #183](https://github.com/bounswe/bounswe2025group1/pull/183) |
+</details>
+
 
