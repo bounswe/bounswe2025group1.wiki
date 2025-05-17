@@ -156,15 +156,80 @@ Integrated the Open-WeatherAPI to provide real-time weather forecasts based on g
 * Addressed configuration issues during deployment (e.g., host IP adjustments, production-specific settings).
 
 
-### Mobile Implementation Details
+### Mobile Frontend Implementation
 Can find PR and issue links below on contribution table, more detail regarding the implementation are described in corresponeding PR comments throughly.
 
-The mobile frontend of our Garden Community App was developed using React Native with Expo Router, collaboratively implemented by Şimal Güven and Eymen Çeliktürk. The architecture follows a modular and scalable pattern where each feature (authentication, tasks, forum, gardens) is separated into screens and context-aware components.
+Technology Stack
 
-Eymen Çeliktürk led the initial setup by scaffolding the mobile project and configuring the CI pipeline .Implemented the authentication flow, including login and registration with CAPTCHA integration via an external CAPTCHA API, ensuring frontend–backend token exchange. He designed and developed the forum feature, including ForumListScreen, ForumPostScreen, and CommentView, with full CRUD operations backed by authenticated API requests. Extended follow functionality with unfollow option and block/unblock user features, which required both frontend logic and the creation of new backend endpoints using Django REST Framework.
-Şimal Güven started mobile development after her additions on backend membershipviews were ready. Garden and my-tasks tabs; task-detail page, user view page, garden detail page which contains calendar, members, tasks subtabs were implemented. To enable member status dependent task view and accept-reject-assign tasks actions TaskViewSet functions were written using Django REST Framework.Integrated the Open-Meteo weather API through a WeatherWidget component that performs real-time geolocation-based forecasts. She extended the task system by implementing a self-assignment workflow on the mobile side and defining a new self_assign backend endpoint within the TaskViewSet.Also a custom task-detail.tsx view was developed which conditionally renders controls for managers (assignment via dropdown) and workers (self-assign, accept/decline/complete buttons). 
+The mobile version of the Garden Community Planner was built with modern cross-platform tooling:
+- React Native (Expo SDK 50): Provides native app functionality across iOS and Android using JavaScript/TypeScript.
+- Expo Router: Enables file-based routing and navigation in the app, inspired by Next.js.
+- Axios: Handles HTTP requests to the Django backend and external APIs.
+- React Native Reanimated + Gesture Handler: Supports smooth interactions and animations across views.
+- React Native Picker: Enables selection inputs, used in task assignment flows.
+- react-native-calendars: Used for visualizing garden tasks on a calendar interface.
+- React Native Safe Area Context: Ensures layout compatibility across different device notches and insets.
+- AsyncStorage: Persists authentication tokens securely on the device for session continuity.
 
-Both developers used context-based authentication (AuthContext.tsx) to persist tokens and manage headers dynamically for all axios requests. All views are conditionally rendered based on authenticated state. They actively contributed to code reviews for each other’s PRs and resolved complex merge conflicts together, maintaining consistency in component patterns.
+Project Structure
+
+The mobile project follows a modular screen-and-context-based architecture:
+- /app: Contains Expo Router-based screen definitions, nested into domain folders (/auth, /tasks, /garden, /forum, etc.)
+- /components: Shared UI components including WeatherWidget, TaskCard, GardenCard, etc.
+- /contexts: Context providers such as AuthContext.tsx for managing authentication and global state.
+- /constants: Defines configuration variables like API_URL, COLORS, and other shared constants.
+
+Key Features and Components
+
+1. Authentication Flow
+- Implements JWT-based login and registration using React Context and AsyncStorage.
+- reCAPTCHA integration ensures bot protection using a third-party CAPTCHA service.
+- Session state is globally accessible through AuthContext, allowing auto-login and token-injected requests.
+
+2. Task and Garden Management
+- Users can view pending, in-progress, and completed tasks in separate sections.
+- Workers can accept, decline, or complete tasks.
+- Managers can assign tasks using a dropdown populated by accepted workers.
+- Self-assignment feature implemented via a dedicated /self-assign/ backend endpoint for unassigned tasks.
+- A tabbed garden view shows members, tasks, and a task calendar for each garden.
+- Real-time state updates are triggered by action responses using useEffect and re-fetching logic.
+
+3. Forum System
+- Forum list and post detail screens allow users to read posts and view comment threads.
+- Users can create comments on posts using authenticated POST requests.
+- Navigation is handled via Expo Router’s useRouter() and useLocalSearchParams().
+
+4. Weather Widget Integration
+- The app uses Open-Meteo’s free API to fetch weather data based on the user’s profile location.
+- WeatherWidget performs a 2-step fetch: geocoding to get lat/lon from city name, and then a weather request using those coordinates.
+- Displays temperature, wind speed, humidity, and feels-like temperature inside a stylized card.
+- Fully decoupled and reusable component integrated into the home screen.
+
+5. Social Features
+- Follow/unfollow and block/unblock functionalities are integrated with backend endpoints.
+- Followers and following views are shown under the profile tab using FlatList.
+
+UX & Styling
+- All components follow a consistent color scheme defined in COLORS.ts.
+- Layouts use Flexbox and responsive styles to adapt across screen sizes.
+- UI elements like buttons, dropdowns, and cards are implemented using native components with custom styles.
+- Feedback is given to the user using Alert.alert() for key interactions (e.g., task assignment, comment submission).
+
+Testing & Debugging Strategy
+- Manual testing was performed through Expo Go on both iOS and Android simulators.
+- Navigation flows, API integrations, and state synchronization were validated across screens.
+- Debugging was supported using Expo DevTools and React Native Dev Menu logging.
+
+Backend Integration & API Design
+- Backend communication is handled through axios with token headers injected from AuthContext.
+- All authenticated views and task actions (assign, accept, decline, complete, self-assign) use secure backend endpoints.
+- API calls use RESTful patterns, e.g., POST /tasks/{id}/accept/, POST /tasks/{id}/self-assign/.
+
+Collaboration Workflow
+- Şimal Güven implemented garden views, task management, self-assign logic, and weather API integration. She also contributed backend endpoints (self_assign, TaskViewSet filters).
+- Eymen Çeliktürk led the initial mobile setup, auth system, and forum integration, and added follow/block features with backend support.
+- Frequent PR reviews and code merges ensured consistency across components and logic layers.
+- Context-based architecture enabled seamless collaboration and state management across multiple screens.
 
 | Member | Contribution |
 |----------|----------|
