@@ -49,7 +49,7 @@ Both developers used context-based authentication (AuthContext.tsx) to persist t
 * Moderated and reviwed [weekly meeting 4](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-4-(13.03.2025))
 * Taken notes of [weekly meeting 6](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-6-(27.03.2025)) 
 * Updated scenarios 6-10 based on moodle feedback.
-* Attended 9 out of 9 weekly team meetings along with several topic-specific meetings.
+* Attended 9 out of 9 weekly team meetings along with several topic-specific meetings.|
 
 ## 4. Evaluation of Tools and Processes
 Throughout the development of our project, we utilized a variety of tools and workflows to manage the team project effectively. GitHub Projects and Issues played a central role in tracking progress and assigning tasks. Each feature or bug fix was linked to an issue, and we used pull requests (PRs) combined with code reviews to ensure code quality and team alignment. Pull requests were tested both manually and with unit tests before merging. The GitHub Wiki served as a shared knowledge base for documenting meeting notes, project requirements, scenarios, diagrams and much more general information about the project, which helped maintain consistency.
