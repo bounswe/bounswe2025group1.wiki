@@ -9,7 +9,13 @@ you have made and your assessment regarding them. These include, but are not lim
 That you have met as a group (if any), and how you have or plan to overcome them.
 
 ## 2. Project Plan 
-(Project Libre or GitHub Roadmap. Milestones and tasks must be well defined. )
+The Task Board can be accessed [here](https://github.com/orgs/bounswe/projects/100)
+| Milestone                          | Description                                                      | Date      | Status        |
+|------------------------------------|------------------------------------------------------------------|----------------|----------------|
+| Project Initialization             | Set up GitHub structure, team pages, and templates               | Feb 25, 2025  |  Completed   |
+| Requirement Analysis  and Design             | Create glossary, scenarios, use cases, class, sequence diagrams            | April 6, 2025  |  Completed   |
+| Implementation      | Mobile and Web Development                 | April 14, 2025  |  Completed   |
+| Submission Milestone       | Integration and deployment                  | May 14, 2025  |  Completed   |
 
 ## 3. Contribution Table
 | Member | Contribution |
