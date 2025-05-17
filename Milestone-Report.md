@@ -9,7 +9,7 @@ you have made and your assessment regarding them. These include, but are not lim
 That you have met as a group (if any), and how you have or plan to overcome them.
 
 ## 2. Project Plan 
-To track our issues, we used a Task Board from GitHub projects. It can be accessed [here](https://github.com/orgs/bounswe/projects/100). This helped us with status updates and easily addressing unassigned tasks from the backlog. We did not use the iterations part of GitHub Projects effectively, yet we tried to match our completed issues to iterations that they would fall into before submission. 
+To track our issues, we used a Task Board from GitHub projects. It can be accessed [here](https://github.com/orgs/bounswe/projects/100). This helped us with status updates and easily addressing unassigned tasks from the backlog. We did not use the iterations part of GitHub Projects under Roadmap tab effectively, yet we tried to match our completed issues to iterations that they would fall into before submission. 
 
 However, as mentioned before, the kanban board was of great use to us for the whole project duration. We used it effectively with custom columns to track task assignments and status. 
 
