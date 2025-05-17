@@ -2,9 +2,43 @@
 ## 1. Executive Summary
 
 ###  1.1. Summary of project and overall status
-###  1.2. List the status of deliverables
+Our project, Community Garden Planner, is a web application designed to support collaborative gardening through two primary features:
+
+- **Garden Task Management**: Users can create gardens by providing details such as name, description, and location. They can manage garden membership by approving or rejecting join requests, assign tasks to members, and track task progress. Users can also search for and join other gardens.
+
+- **Gardening Forum**: A dedicated forum allows users to post gardening-related content, ask questions, share tips, and comment on posts to foster a helpful and active gardening community.
+
+Although we did not implement every feature initially specified in the [project requirements](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements), we successfully delivered all core functionalities. These include user registration and login, forum participation (viewing, posting, commenting), garden creation and joining, task assignment and tracking, and user profile management.
+
+We met most of our original project goals. Given time constraints, we made deliberate decisions to prioritize essential features over some planned extensions. As a result, the application is fully functional and has been deployed.
+
+There are a few known minor bugs — for instance, profile information is not viewable from certain tabs — and some enhancements remain for future development. Nonetheless, the application is ready for demonstration and general use.
+
+
+###  1.2. List of the status of deliverables
+- **Issues & PRs**: Issues created for _almost_ all of the work done by the team. Issues are properly commented and closed. PRs are properly reviewed and merged. All closed issues can be found [here.](https://github.com/bounswe/bounswe2025group1/issues?q=is%3Aissue%20state%3Aclosed) All closed (merged or unmerged) PRs can be found [here.](https://github.com/bounswe/bounswe2025group1/pulls?page=1&q=is%3Apr+is%3Aclosed)
+
+- **Wiki**: You can check out our [wiki home page](https://github.com/bounswe/bounswe2025group1/wiki) to access all documentation related to our project such as project requirements, scenarios, diagrams, demos etc.
+  - **Communication Plan**: [Communication plan](https://github.com/bounswe/bounswe2025group1/wiki#-communication-plan) is stated in the home page and the team communicated according to the plan throughout the project along with additional solutions such as impromptu meetings and texting.
+  - **Requirements**: [Requirements](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements) went through several revisions and is up to date. Requirements page does not only include the implemented features by the project (e.g. FR 1.1) but also the desired features for future enhancement (e.g. FR 6.1).
+  - **Scenarios**: [Scenarios](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements) are listed in the home page. We have a total number of 10 user scenarios that meet the standards and provide a variety of application usage. They are not perfectly applicable in the current status of the project since they include features remaining for future development, however main goals are satisfied thanks to the implemented core features.
+  - **Research**: [Our research](https://github.com/bounswe/bounswe2025group1/wiki#-research--resources) for git resources is documented in our dedicated wiki page.
+  - **Meeting Notes**: [Our team meetings](https://github.com/bounswe/bounswe2025group1/wiki#-meeting-reports) are documented by the note taker of the meeting. They are documented clearly and concisely, they include details like date, location, duration and the note taker, attendees, agenda, discussion topics and decided actions.
+
+- **Project Plan**: We initially planned our work with determining deadlines in weekly team meetings (as seen in the [example](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-3-(06.03.2025)#actions)) and tracked issues with status labels (not started, in progress and in review). Later on in addition to that we created a [backlog](https://github.com/orgs/bounswe/projects/100), we categorized the issues by 6 different status: Waiting due to dependancy, todo, in progress, waiting for review and done. We established a roadmap in our [7th weekly team meeting](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-7-(10.04.2025)#action-items). Perfectly following this roadmap proved not to be possible for various reasons such as decreased team capacity and preparation times, so we decided to roughly follow the iterations, not strictly.
+
+- **Implementation**: Our completed code is merged to the [main branch.](https://github.com/bounswe/bounswe2025group1) All the implemented code for backend, frontend and mobile can be found there.
+  - **Backend**: Implemented endpoints for features garden creation, joining gardens, accepting users to gardens, creating/assigning/accepting/declining/completing/self-assigning tasks, creating custom task types, forum posting/commenting, login/register, password reset, user profiles, following/blocking users, and fetching weather data. API URLs can be found [here.](https://github.com/bounswe/bounswe2025group1/blob/main/gardenPlannerBackend/gardenplanner/apps/garden/urls.py) Implemented views can be found [here.](https://github.com/bounswe/bounswe2025group1/blob/main/gardenPlannerBackend/gardenplanner/apps/garden/views.py)
+  - **Frontend**: Implemented all the features backend provided except accepting/declining/completing tasks. Additionally implemented captcha verification for logging in and registering.
+  - **Mobile**: Implemented all the features backend provided except custom task types and password reset. Additionally implemented captcha verification for logging in and registering.
+
+- **Demos**: Demo videos for frontend and mobile can be found [here.](https://github.com/bounswe/bounswe2025group1/wiki#demos)
+
 ###  1.3. Decisions and choices 
-you have made and your assessment regarding them. These include, but are not limited to, conventions and choices related to issue management, meetings, and wiki documentation)
+- **Issue Management**: Issues are created and assigned after team meetings or individually during work. They are created with 6 different [template](https://github.com/bounswe/bounswe2025group1/tree/main/.github/ISSUE_TEMPLATE) choices: Bug report, documentation improvement, feature request, meeting, questions or review request. They are labeled with related team (backend,frontend or mobile), priority (low, medium or high), status (not started, in progress or in review) and other types (meeting, review, design, documentation etc.). They are tracked by their status and issues that can't be done by the assignee on time are taken over by a volunteer.
+- **Meetings**: Meetings are done weekly with respect to the [communication plan](https://github.com/bounswe/bounswe2025group1/wiki#-communication-plan) and documented in the wiki. Other than that we decided to create a whatsapp group for instant communication, planning impromptu meetings and quick work re-distributions. We chose note takers and moderators in alphabetical order for equality. Moderators ensured meetings go smoothly.
+- **Wiki Documentation**: We decided to document meeting notes following a [meeting notes template.](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-Template) We ensured that all the pages are accessible via the [home page](https://github.com/bounswe/bounswe2025group1/wiki) and the sidebar. We assigned reviewers for all changes made in the wiki.
+- **Branch and PR Management**: We restricted direct pushes to main branch. We made at least 2 approvals from reviewers mandatory for PR merges. We used [development branch](https://github.com/bounswe/bounswe2025group1/tree/development) for merges until the final merge. Our branch naming conventions and any other PR details can be found in our [contribution guidelines.](https://github.com/bounswe/bounswe2025group1/blob/main/.github/CONTRIBUTING.md#branch-management)
 ###  1.4. Challenges 
 #### **Non-technical challenges**
 Throughout the semester, our team encountered several challenges that impacted the development and coordination of the project. The academic boycott, along with the earthquake and the resulting suspension of classes, led to a highly irregular academic schedule. These disruptions made it difficult to maintain consistent progress and communication within the team. Furthermore, as the project advanced, a few team members either left or became unresponsive, which created additional pressure on the remaining members. These circumstances required us to adapt our workflow, redistribute responsibilities, and find alternative ways to ensure the project could be completed despite the setbacks.
