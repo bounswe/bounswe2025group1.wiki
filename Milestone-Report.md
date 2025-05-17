@@ -26,7 +26,25 @@ That you have met as a group (if any), and how you have or plan to overcome them
 
 
 
-## 4. Evaluation 
-Evaluation of tools and processes you have used to manage your team project. This is a lessons
-learned from the project development decisions – how effectively are the tools are being utilized &
-what changes (if any) are needed as you move forward
+## 4. Evaluation of Tools and Processes
+Throughout the development of our project, we utilized a variety of tools and workflows to manage the team project effectively. GitHub Projects and Issues played a central role in tracking progress and assigning tasks. Each feature or bug fix was linked to an issue, and we used pull requests (PRs) combined with code reviews to ensure code quality and team alignment. Pull requests were tested both manually and with unit tests before merging. The GitHub Wiki served as a shared knowledge base for documenting meeting notes, project requirements, scenarios, diagrams and much more general information about the project, which helped maintain consistency.
+
+For communication, we primarily used a WhatsApp group chat for real-time updates and quick questions, alongside Google Meet for scheduled weekly meetings. Task planning, progress updates, and integration discussions were handled in these online meetings, which helped maintain clarity on priorities and ensured alignment across team members.
+
+We used Lucidchart and Mermaid.js to create class, use-case and sequence diagrams. We chose Mermaid.js at first but then we couldn't find a suitable graph type for use-case and sequence diagrams. So, we used Mermaid.js for the class diagram and used Lucidcharts for the others for more customizable graphs. Postman was a valuable tool for API testing and debugging during backend integration, and Docker helped standardize development and deployment environments across team members.
+
+We chose Django with PostgreSQL for the backend, taking advantage of their strong integration to simplify data modeling and API development. Django’s built-in admin interface and ORM accelerated backend progress and reduced boilerplate, allowing us to focus more on application logic and API design. For the frontend, we used React, and for the mobile app, we used React Native. Since they have similar syntax and principles, this enabled us to share some common knowledge between the web and mobile applications, which was beneficial for our team.
+
+Deployment was handled manually by connecting to a DigitalOcean droplet. While we did not implement a full CI/CD pipeline, this deployment method gave us practical experience managing production environments.
+
+On the testing side, we made an effort to write unit tests for our functions and ensure PRs passed both unit tests and manual testing. We also took feedback seriously, often revisiting and refining documentation, diagrams and features based on suggestions.
+
+Overall, our toolset was effective in supporting collaboration and project management for a multi-platform application. GitHub Projects and PR-based workflows gave us structure, while Postman, Docker, and diagramming tools improved integration and development speed. Communication tools enabled us to coordinate well as a distributed team.
+
+However, some areas could be improved. Not all tasks had clearly defined deadlines or owners, which led to occasional delays or confusion. In future projects, introducing more structured planning such as weekly sprints or clearer ownership tracking would improve accountability and pace. Although unit testing helped us catch bugs early, coverage varied across modules, a more consistent testing approach or the addition of lightweight CI automation would improve long-term maintainability and confidence in our code.
+
+Although we benefited from using React and React Native in parallel, we didn’t fully leverage the potential for shared code or design reuse between the web and mobile apps. In future projects, we would explore strategies for sharing logic, styles, or UI components across platforms to improve development efficiency and reduce maintenance overhead.
+
+Manual deployment worked for this project but could become a bottleneck in larger teams or more frequent update cycles. Setting up basic CI/CD tooling in future projects would streamline this and reduce potential deployment errors.
+
+In summary, while our tools and processes served us well overall, we identified key improvements such as stronger task management, more consistent testing, and automated deployment that we would carry forward into future projects to enhance team efficiency and software quality.
