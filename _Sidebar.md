@@ -14,7 +14,7 @@
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-Template)
 
 ## 📅 Meeting Reports
-
+- [Meeting 1 - 23.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-1-Notes)
 ## 📁 Project
 
 ### Requirements 
