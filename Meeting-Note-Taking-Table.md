@@ -1,4 +1,4 @@
-# Meeting Notes Table
+# Meeting Note Taking Table
 
 | First Name     | Last Name  | Date       |
 |----------------|------------|------------|
