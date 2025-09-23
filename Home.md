@@ -32,7 +32,7 @@ Meet our team members and explore their contributions:
 - [Eymen Celikturk](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk)
 
 ## 📅🌲🪵 Meeting Reports  
-
+- [Meeting Note Taking Table](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Note-Taking-Table)
 
 ## 📁🌱🪴 Project
 ### 🌿 Requirements 
