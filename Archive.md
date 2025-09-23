@@ -1,4 +1,4 @@
-## 🏠 [Home](https://github.com/bounswe/bounswe2025group1/wiki)
+## 🏠 [Home](https://github.com/bounswe/bounswe2025group1/wiki/Home_archive)
 
 ## 📝 Milestone Report
 - [Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Milestone-Report_archive)
