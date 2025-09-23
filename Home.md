@@ -10,7 +10,7 @@ This wiki serves as the central hub for our project's documentation and collabor
   - [📜🏡🧺 Table of Contents](#-table-of-contents)
   - [🧑‍🌾👩‍🌾👨‍🌾 Team Members](#-team-members)
   - [📅🌲🪵 Meeting Reports](#-meeting-reports)
-    - [Meeting Note Taking Table] (https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Note-Taking-Table)
+    - [Meeting Note Taking Table](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Note-Taking-Table)
   - [📁🌱🪴 Project](#-project)
     - [🌿 Requirements](#-requirements)
     - [🌸 Elicitation Questions](#-elicitation-questions)
