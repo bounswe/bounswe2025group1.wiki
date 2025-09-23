@@ -8,12 +8,8 @@
 - [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)
 - [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)
 - [Bahadır Kuşcan](https://github.com/bounswe/bounswe2025group1/wiki/Bahad%C4%B1r-Ku%C5%9Fcan)
-- [Berat Sayın](https://github.com/bounswe/bounswe2025group1/wiki/Berat-Say%C4%B1n)
-- [İnan Kazancı](https://github.com/bounswe/bounswe2025group1/wiki/%C4%B0nan-Kazanc%C4%B1)
 - [Simal Guven](https://github.com/bounswe/bounswe2025group1/wiki/Simal-Guven)
 - [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2025group1/wiki/Ahmet-Ayberk-Durak)
-- [Muhittin Koybasi](https://github.com/bounswe/bounswe2025group1/wiki/Muhittin-Koybasi)
-- [Burak Altunay](https://github.com/bounswe/bounswe2025group1/wiki/Burak-Altunay)
 - [Eymen Celikturk](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk)
 
 ## 📄 Templates
@@ -63,7 +59,3 @@
 
 ## 📚 Resources
 - [Git/Github](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)
-
-## Archive
-
-- [Archive](https://github.com/bounswe/bounswe2025group1/wiki/Archive)
