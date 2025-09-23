@@ -63,3 +63,7 @@
 
 ## 📚 Resources
 - [Git/Github](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)
+
+## Archive
+
+- [Archive](https://github.com/bounswe/bounswe2025group1/wiki/Archive)
