@@ -1,8 +1,5 @@
 ## 🏠 [Home](https://github.com/bounswe/bounswe2025group1/wiki)
 
-## 📝 Milestone Report
-- [Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Milestone-Report)
-
 ## 👥 Team Members
 - [Ceylanberk Tola](https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola)
 - [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)
@@ -17,17 +14,7 @@
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-Template)
 
 ## 📅 Meeting Reports
-- [Weekly Meeting 1 Notes (18.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-1-(18.02.2025))
-- [Weekly Meeting 2 Notes (25.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-2-(25.02.2025))
-- [Weekly Meeting 3 Notes (06.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-3-(06.03.2025))
-- [Customer Meeting Notes (06.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Meeting-(06.03.2025))
-- [Weekly Meeting 4 Notes (13.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-4-(13.03.2025))
-- [Weekly Meeting 5 Notes (20.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-5-(20.03.2025))
-- [Weekly Meeting 6 Notes (27.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-6-(27.03.2025))
-- [Weekly Meeting 7 Notes (10.04.2026)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-7-(10.04.2025))
-- [Weekly Meeting 8 Notes (17.04.2026)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-8-(17.04.2025))
-- Spring Break
-- [Weekly Meeting 9 Notes (08.05.2026)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-8-(08.05.2025))
+
 ## 📁 Project
 
 ### Requirements 
