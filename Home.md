@@ -8,7 +8,6 @@ This wiki serves as the central hub for our project's documentation and collabor
 ## 📜🏡🧺 Table of Contents
 - [Welcome to the **Boun SWE 2025 - Group 1** Wiki!](#welcome-to-the-boun-swe-2025---group-1-wiki)
   - [📜🏡🧺 Table of Contents](#-table-of-contents)
-  - [📝 Milestone Report](#-milestone-report)
   - [🧑‍🌾👩‍🌾👨‍🌾 Team Members](#-team-members)
   - [📅🌲🪵 Meeting Reports](#-meeting-reports)
   - [📁🌱🪴 Project](#-project)
@@ -21,39 +20,18 @@ This wiki serves as the central hub for our project's documentation and collabor
   - [📚🍂🍁 Research \& Resources](#-research--resources)
   - [Demos](#demos)
 
-## 📝 Milestone Report
-
-Our milestone report synthesizes the team's progress on requirements, design, and implementation with reflections on project infrastructure and teamwork challenges. It includes deliverable status, project planning decisions, and individual member contributions with links to all relevant artifacts.
-
-- [Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Milestone-Report)
-
 ## 🧑‍🌾👩‍🌾👨‍🌾 Team Members  
 Meet our team members and explore their contributions:  
 - [Ceylanberk Tola](https://github.com/bounswe/bounswe2025group1/wiki/Ceylanberk-Tola)  
 - [Suleyman Tolga Acar](https://github.com/bounswe/bounswe2025group1/wiki/Suleyman-Tolga-Acar)  
 - [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe)
 - [Bahadır Kuşcan](https://github.com/bounswe/bounswe2025group1/wiki/Bahad%C4%B1r-Ku%C5%9Fcan)
-- [Berat Sayın](https://github.com/bounswe/bounswe2025group1/wiki/Berat-Say%C4%B1n)
-- [İnan Kazancı](https://github.com/bounswe/bounswe2025group1/wiki/%C4%B0nan-Kazanc%C4%B1)
 - [Simal Guven](https://github.com/bounswe/bounswe2025group1/wiki/Simal-Guven)
 - [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2025group1/wiki/Ahmet-Ayberk-Durak)
-- [Muhittin Koybasi](https://github.com/bounswe/bounswe2025group1/wiki/Muhittin-Koybasi)
-- [Burak Altunay](https://github.com/bounswe/bounswe2025group1/wiki/Burak-Altunay)
 - [Eymen Celikturk](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk)
 
 ## 📅🌲🪵 Meeting Reports  
-Latest discussions and project progress.
-- [Weekly Meeting 1 Notes (18.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-1-(18.02.2025))
-- [Weekly Meeting 2 Notes (25.02.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-2-(25.02.2025))
-- [Weekly Meeting 3 Notes (06.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-3-(06.03.2025))
-- [Customer Meeting Notes (06.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Meeting-(06.03.2025))
-- [Weekly Meeting 4 Notes (13.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-4-(13.03.2025))
-- [Weekly Meeting 5 Notes (20.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-5-(20.03.2025))
-- [Weekly Meeting 6 Notes (27.03.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-6-(27.03.2025))
-- [Weekly Meeting 7 Notes (10.04.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-7-(10.04.2025))
-- [Weekly Meeting 8 Notes (17.04.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-8-(17.04.2025))
-- Spring Break
-- [Weekly Meeting 9 Notes (18.05.2025)](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-9-(08.05.2025))
+
 
 ## 📁🌱🪴 Project
 ### 🌿 Requirements 
