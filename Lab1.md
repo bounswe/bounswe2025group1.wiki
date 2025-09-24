@@ -3,6 +3,8 @@
 ## Süleyman Tolga Acar
 
 - Moved CMPE 352 wiki pages to archive
+- Organized wiki home page and sidebar
+- Contributed to project planning
 
 ## Ahmet Ayberk Durak
 
