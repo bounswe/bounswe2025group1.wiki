@@ -1,1 +1,0 @@
-* Got familiar with the repo and project topic as a newcomer.
