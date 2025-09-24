@@ -14,3 +14,9 @@
 ## Fatih Demir
 
 - Got familiar with the repo and project topic as a newcomer
+
+## Bahadır Kuşcan
+
+- Moved CMPE 352 code to archive [#201](https://github.com/bounswe/bounswe2025group1/pull/201)
+- Helped reorganization of the wiki pages [#209](https://github.com/bounswe/bounswe2025group1/issues/209)
+- Contributed to project planning
