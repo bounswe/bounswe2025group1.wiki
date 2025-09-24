@@ -29,6 +29,7 @@ Meet our team members and explore their contributions:
 - [Simal Guven](https://github.com/bounswe/bounswe2025group1/wiki/Simal-Guven)
 - [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2025group1/wiki/Ahmet-Ayberk-Durak)
 - [Eymen Celikturk](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk)
+- [Daghan Erdonmez](https://github.com/bounswe/bounswe2025group1/wiki/Daghan-Erdonmez)
 
 ## 📅🌲🪵 Meeting Reports  
 - [Meeting Note Taking Table](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Note-Taking-Table)
