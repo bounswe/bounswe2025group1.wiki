@@ -2,8 +2,8 @@
 
 ## Süleyman Tolga Acar
 
-- Moved CMPE 352 wiki pages to archive
-- Organized wiki home page and sidebar
+- Moved CMPE 352 wiki pages to archive [#209](https://github.com/bounswe/bounswe2025group1/issues/209)
+- Organized wiki home page and sidebar [#209](https://github.com/bounswe/bounswe2025group1/issues/209)
 - Contributed to project planning
 
 ## Ahmet Ayberk Durak
