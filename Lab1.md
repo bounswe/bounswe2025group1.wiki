@@ -20,3 +20,10 @@
 - Moved CMPE 352 code to archive [#201](https://github.com/bounswe/bounswe2025group1/pull/201)
 - Helped reorganization of the wiki pages [#209](https://github.com/bounswe/bounswe2025group1/issues/209)
 - Contributed to project planning
+
+## Daghan Erdonmez
+
+- Went through the repository and tried to understand the code organization and domain of the project.
+- Added my personal wiki page to the wiki [#204](https://github.com/bounswe/bounswe2025group1/issues/204)
+- Reviewed issues [#202](https://github.com/bounswe/bounswe2025group1/issues/202), [#205](https://github.com/bounswe/bounswe2025group1/issues/205)
+- Created a new project and milestone organization on GitHub for this semesters goals.
