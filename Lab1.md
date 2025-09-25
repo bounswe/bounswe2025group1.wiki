@@ -14,6 +14,7 @@
 ## Fatih Demir
 
 - Got familiar with the repo and project topic as a newcomer
+- Added my personal wiki page to the wiki [#206](https://github.com/bounswe/bounswe2025group1/issues/206)
 
 ## Bahadır Kuşcan
 
