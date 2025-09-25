@@ -33,3 +33,8 @@
 - Added start/end date fields for issues (for effective use of the GitHub Projects Roadmap View)
 - Created milestones [here](https://github.com/bounswe/bounswe2025group1/milestones) (Check-up, Infrastructure and Final milestone)
 - Contributed to planning this semester's communication and overall plan.
+
+## Eymen Celikturk
+
+- Contacted with the group in an online setting
+- Contributed to project planning
