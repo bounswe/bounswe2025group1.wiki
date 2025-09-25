@@ -67,7 +67,7 @@ Also each week on Thursdays there will be additional online meeting on google me
 
  
 ## 📖📦🚜 Contribution Guidelines  
-Interested in contributing? Check out our practices.
+Interested in contributing? Check out our [practices](https://github.com/bounswe/bounswe2025group1/wiki/Contribution-Guidelines).
 
 ## 📚🍂🍁 Research & Resources  
 - [Git & GitHub Resources](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)  
