@@ -38,3 +38,10 @@
 
 - Contacted with the group in an online setting
 - Contributed to project planning
+
+## Ceylanberk Tola
+
+- Edited our old CMPE352 [issue templates](https://github.com/bounswe/bounswe2025group1/tree/main/.github/ISSUE_TEMPLATE)  as decided in Lab 1 [#207](https://github.com/bounswe/bounswe2025group1/issues/207)  
+- Reviewed the Contribution Guidelines changes [#210](https://github.com/bounswe/bounswe2025group1/issues/210)  
+- Helped onboard Bora, who newly joined our team  
+- Contributed to project planning by reflecting on bottlenecks we experienced in CMPE352  
