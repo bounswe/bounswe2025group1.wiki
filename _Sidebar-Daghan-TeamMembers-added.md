@@ -10,6 +10,7 @@
 - [Eymen Celikturk](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk)
 - [Fatih Demir](https://github.com/bounswe/bounswe2025group1/wiki/Fatih-Demir)
 - [Dağhan Erdönmez](https://github.com/bounswe/bounswe2025group1/wiki/Daghan-Erdonmez)
+- [Bora Depecik](https://github.com/bounswe/bounswe2025group1/wiki/Bora-Depecik)
 
 ## 📄 Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
