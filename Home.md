@@ -35,6 +35,7 @@ Meet our team members and explore their contributions:
 ## 📅🌲🪵 Meeting Reports  
 - [Meeting Note Taking Table](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Note-Taking-Table)
 - [Meeting 1 - 23.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-1-Notes)
+- [Meeting 2 - 25.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-2-Notes)
 
 ## 📁🌱🪴 Project
 ### 🌿 Requirements 
