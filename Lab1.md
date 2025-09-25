@@ -27,3 +27,9 @@
 - Went through the repository and tried to understand the code organization and domain of the project.
 - Added my personal wiki page to the wiki [#204](https://github.com/bounswe/bounswe2025group1/issues/204)
 - Created a new project and milestone organization on GitHub for this semesters goals.
+
+## Basak Tepe
+- Created contribution guidelines #210
+- Added start/end date fields for issues (for effective use of the GitHub Projects Roadmap View)
+- Created milestones [here](https://github.com/bounswe/bounswe2025group1/milestones) (Check-up, Infrastructure and Final milestone)
+- Contributed to planning this semester's communication and overall plan.
