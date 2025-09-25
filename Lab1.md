@@ -51,3 +51,8 @@
 - Took meeting notes. [#205](https://github.com/bounswe/bounswe2025group1/issues/205), [Meeting 1 - 23.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-1-Notes) 
 - Added communication plan to the wiki home page [#202](https://github.com/bounswe/bounswe2025group1/issues/202).
 - Contributed to project planning. 
+
+## Bora Depecik
+
+- Looked at my team's previous repository to understand what they have done so far.
+- Onboarded by Ceylanberk to get familiar with the project quickly.
