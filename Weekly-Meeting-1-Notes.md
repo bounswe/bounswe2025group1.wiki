@@ -39,7 +39,7 @@
 | #  | Details                           | Assignee(s)  | Deadline   |
 |----|-----------------------------------|-------------|------------|
 | 1  | Project will be opened               | Dağhan Erdönmez, Şimal Güven    | [24/09/2025] |
-| 2  | Milestones will be set        | [Person]    | [25/09/2025] |
+| 2  | Milestones will be set        | Dağhan Erdönmez    | [25/09/2025] |
 | 3  | Wiki will be organized                   | Süleyman Tolga Acar, Bahadır Kuşcan    | [24/09/2025] |
 | 4  | Personal page update                   | All team    | [25/09/2025] |
 | 5  | Communication plan page will be updated         | Şimal Güven   | [23/09/2025] |
