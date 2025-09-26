@@ -35,9 +35,9 @@
 | #  | Details                           | Assignee(s)  | Deadline   |
 |----|-----------------------------------|-------------|------------|
 | 1  | Revisit requirement considering the enhancements to the project | All team  | 30/09/2025 |
-| 2  | Delete the old branches that does not obey the naming convention | [Person]    | [DD/MM/YYYY] |
+| 2  | Delete the old branches that does not obey the naming convention| Ceylanberk Tola    | 27/09/2025 |
 
 ## 📌 Reviewer  
 
 - **Reviewer:** @cberko
-- **Review Date:** [DD/MM/YYYY]  
+- **Review Date:** [27/09/2025]  
