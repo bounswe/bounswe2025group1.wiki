@@ -16,10 +16,9 @@ Hi, I'm Fatih, currently a senior student in Bogazici University Computer Engine
 
 ## Interests
 
-- AI
+- Back-end Architecture
 - Machine Learning and Deep Learning
-- Watching Movie
-- Swimming
+
 ---
 
 ## Contact
