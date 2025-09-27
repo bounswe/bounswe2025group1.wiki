@@ -31,6 +31,7 @@ Meet our team members and explore their contributions:
 - [Eymen Celikturk](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk)
 - [Daghan Erdonmez](https://github.com/bounswe/bounswe2025group1/wiki/Daghan-Erdonmez)
 - [Bora Depecik](https://github.com/bounswe/bounswe2025group1/wiki/Bora-Depecik)
+- [Fatih Demir](https://github.com/bounswe/bounswe2025group1/wiki/Fatih-Demir)
 
 ## 📅🌲🪵 Meeting Reports  
 - [Meeting Note Taking Table](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Note-Taking-Table)
