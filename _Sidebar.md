@@ -21,7 +21,76 @@
 - [Meeting 2 - 25.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-2-Notes)
 
 ## 👩🏻‍💻👨🏻‍💻 Weekly Contribution Reports
-- [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Contribution-Reports#week-1-22-28-september)
+
+<details>
+<summary>Ceylanberk Tola</summary>
+
+- [Week 1 (22-28 September)]()
+
+</details>
+
+<details>
+<summary>Suleyman Tolga Acar</summary>
+
+- [Week 1 (22-28 September)]()
+
+</details>
+
+<details>
+<summary>Basak Tepe</summary>
+
+- [Week 1 (22-28 September)]()
+
+</details>
+
+<details>
+<summary>Bahadır Kuşcan</summary>
+
+- [Week 1 (22-28 September)]()
+
+</details>
+
+<details>
+<summary>Simal Guven</summary>
+
+- [Week 1 (22-28 September)]()
+
+</details>
+
+<details>
+<summary>Ahmet Ayberk Durak</summary>
+
+- [Week 1 (22-28 September)]()
+
+</details>
+
+<details>
+<summary>Eymen Celikturk</summary>
+
+- [Week 1 (22-28 September)]()
+
+</details>
+
+<details>
+<summary>Daghan Erdonmez</summary>
+
+- [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9022%E2%80%90DaghanErdonmez)
+
+</details>
+
+<details>
+<summary>Bora Depecik</summary>
+
+- [Week 1 (22-28 September)]()
+
+</details>
+
+<details>
+<summary>Fatih Demir</summary>
+
+- [Week 1 (22-28 September)]()
+
+</details>
 
 ## Lab Reports
 - [Lab 1 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab1)
