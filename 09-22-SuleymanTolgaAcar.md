@@ -1,3 +1,4 @@
 - Moved CMPE 352 wiki pages to archive [#209](https://github.com/bounswe/bounswe2025group1/issues/209)
 - Organized wiki home page and sidebar [#209](https://github.com/bounswe/bounswe2025group1/issues/209)
 - Contributed to project planning in the lab [Project Plan](https://github.com/orgs/bounswe/projects/119)
+- Contributed to contribution guidelines document [#210](https://github.com/bounswe/bounswe2025group1/issues/210)

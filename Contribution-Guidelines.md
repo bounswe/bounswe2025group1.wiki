@@ -3,21 +3,22 @@
 Welcome.
 We made a reflection on our CmpE352 experience and performance, and decided to make some changes and improvements in our contribution policy.
 
-
-##  1. Project Goals
+## 1. Project Goals
 
 For CmpE451, we would like to:
+
 - Maintain a clearer roadmap aligned with milestones.  
 - Ensure higher code quality with tests.  
 
-
 ## 2. Roadmap & Planning
-We now officially use GitHub Projects to manage tasks.  
+
+We now officially use GitHub Projects to manage tasks.
+
 - Roadmap Views: Timeline for seeing the start dates and end dates of issues.
 - Board Views: Daily work grouped by status.
 
-
 ## 3. Workflow
+
 1. **Branching Strategy**
    - Main branches:  
      - `main` → stable code. This branch is reserved only for **milestones** now. **No direct pushes.**
@@ -34,14 +35,14 @@ We now officially use GitHub Projects to manage tasks.
    - A branch must be deleted after PR.
    - **A PR without unit tests must be rejected.**
 
+3. **Commit Message Convention**
 
-3. **Commit Message Convention** 
      - `Add task creation endpoint`  
      - `Correct null pointer in garden service`  
 
-
 ## 4. Issues
-- Issues have:  
+
+- Issues have:
   - Clear description of the problem / feature.  
   - Acceptance criteria.  
   - Labels and type
@@ -51,4 +52,9 @@ We now officially use GitHub Projects to manage tasks.
   - Status
 
 ## 5. Testing
+
 - Every piece of code needs **tests** to be written along with it. **PR's without unit tests must be rejected.**
+
+## 6. Further Information
+
+- For more technical details on how to build, test and run the project, please refer to the [Contribution Guidelines](https://github.com/bounswe/bounswe2025group1/blob/main/.github/CONTRIBUTING.md) document.
