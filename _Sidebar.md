@@ -32,7 +32,7 @@
 <details>
 <summary>Suleyman Tolga Acar</summary>
 
-- [Week 1 (22-28 September)]()
+- [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/09-22-SuleymanTolgaAcar)
 
 </details>
 
