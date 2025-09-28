@@ -1,7 +1,7 @@
-### Created Issues:
-- [[DOCS] - Add my personal wiki page to the list of team members](https://github.com/bounswe/bounswe2025group1/issues/204)
-- [[DOCS] - Write a Report on New Frontend Expectations](https://github.com/bounswe/bounswe2025group1/issues/215)
-- [[DOCS] - Organize weekly reports page on wiki](https://github.com/bounswe/bounswe2025group1/issues/216)
+### Work Done:
+- Added my personal wiki page to the list of team members. [[Issue #204]](https://github.com/bounswe/bounswe2025group1/issues/204)
+- Wrote a [report](https://github.com/bounswe/bounswe2025group1/wiki/Frontend-Report-for-New-Expectations) about the things that can be done on the frontend side about the new expectations of this course. [[Issue #215]](https://github.com/bounswe/bounswe2025group1/issues/215)
+- Organized the wiki main page and sidebar to accommodate our weekly contribution reports [[Issue #216]](https://github.com/bounswe/bounswe2025group1/issues/216)
 
 ### Reviewed Issues:
 - [[DOCS] - Update the Communication Plan Wiki Page](https://github.com/bounswe/bounswe2025group1/issues/202)
