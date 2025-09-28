@@ -42,7 +42,7 @@ Meet our team members and explore their contributions:
 - [Ceylanberk Tola]()
 - [Suleyman Tolga Acar]()
 - [Basak Tepe]()
-- [Bahadır Kuşcan]()
+- [Bahadır Kuşcan](https://github.com/bounswe/bounswe2025group1/wiki/Bahadir-Kuscan-Weekly-Reports)
 - [Simal Guven]()
 - [Ahmet Ayberk Durak]()
 - [Eymen Celikturk]()
