@@ -107,6 +107,10 @@ Fostering a respectful, diverse, and collaborative environment is critical. The 
 - Design clear and transparent **reporting workflows** (e.g., confirmation dialogs, follow-up messages).
 - Implement **warning messages** for potentially harmful behavior and automated **flagging systems** for repeat violations.
 
+### 5.3 Account Creation and Identity Handling
+
+- Unique usernames and identity validation to prevent malicious use or spam for trust and credibility.
+
 ---
 
 ## 6. Visibility of Community Impact
