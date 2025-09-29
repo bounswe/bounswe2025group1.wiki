@@ -66,6 +66,7 @@ To support a diverse user base, the platform will adopt best practices for inter
 
 ### 3.1 Designing for Diversity
 - Support **assistive technologies** (screen readers, voice control, keyboard-only navigation) to ensure that the widest range of users can participate without barriers.
+- Support **Location Pickers** for address inputs (new) to improve UX and accessibility.
 
 ### 3.2 Accessibility Settings
 - Provide **user preferences** for font size, color contrast, and language.
