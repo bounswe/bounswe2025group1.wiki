@@ -1,0 +1,5 @@
+- Took meeting notes. [#205](https://github.com/bounswe/bounswe2025group1/issues/205), [Meeting 1 - 23.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-1-Notes) 
+- Added communication plan to the wiki home page [#202](https://github.com/bounswe/bounswe2025group1/issues/202).
+- Contributed to project planning. 
+- Assisted a new member with local deployment of the project
+- Open PR to pull CMPE 352 code to archive [PR #201](https://github.com/bounswe/bounswe2025group1/pull/201)
