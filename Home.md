@@ -41,7 +41,7 @@ Meet our team members and explore their contributions:
 ## 👩🏻‍💻👨🏻‍💻 Weekly Contribution Reports
 - [Ceylanberk Tola]()
 - [Suleyman Tolga Acar]()
-- [Basak Tepe]()
+- [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe-Weekly-Reports)
 - [Bahadır Kuşcan](https://github.com/bounswe/bounswe2025group1/wiki/Bahadir-Kuscan-Weekly-Reports)
 - [Simal Guven]()
 - [Ahmet Ayberk Durak]()
