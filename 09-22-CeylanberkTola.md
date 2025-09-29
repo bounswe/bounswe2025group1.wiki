@@ -1,0 +1,5 @@
+- Updated CMPE352 [issue templates](https://github.com/bounswe/bounswe2025group1/tree/main/.github/ISSUE_TEMPLATE) as decided in Lab 1 [#207](https://github.com/bounswe/bounswe2025group1/issues/207)  
+- Reviewed changes to Contribution Guidelines [#210](https://github.com/bounswe/bounswe2025group1/issues/210)  
+- Assisted with onboarding Bora, our new teammate  
+- Supported project planning by addressing bottlenecks from CMPE352  
+- Actively attended weekly meeting
