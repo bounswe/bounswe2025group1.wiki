@@ -1,4 +1,4 @@
-## 09-22-Basak-Tepe
+## 09-22-BasakTepe
 
 - Created issues [#210](https://github.com/bounswe/bounswe2025group1/issues/210) and [#211](https://github.com/bounswe/bounswe2025group1/issues/211)
 - Created [Contribution Guidelines](https://github.com/bounswe/bounswe2025group1/wiki/Contribution-Guidelines) [#210](https://github.com/bounswe/bounswe2025group1/issues/210)
