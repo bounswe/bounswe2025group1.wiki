@@ -73,6 +73,8 @@ To support a diverse user base, the platform will adopt best practices for inter
 - Include **theme options** (e.g., light/dark modes, high-contrast mode).
 - Offer **content format options** (e.g., text, audio summaries, simplified views) to suit diverse learning styles and needs.
 
+### 3.3 Media Support
+- Support images for gardens and forum posts for problem solving, discoverability & to overcome language barriers.
 ---
 
 ## 4. Valuing Contributions and Encouraging Participation
@@ -82,6 +84,7 @@ A key part of fostering community engagement is **recognizing user contributions
 ### 4.1 Recognition and Feedback Loops
 - Display **badges**, **achievements**, or **“Top Contributor” labels** for active users.
 - Add **likes**, **reactions**, and/or **upvotes** to forum posts and comments.
+- Add a **best answer** selection mechanism for forum questions.
 - Provide **in-app notifications** when contributions receive engagement or when milestones are reached.
 
 ### 4.2 Visible Impact
