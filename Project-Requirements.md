@@ -256,21 +256,13 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 
 ### 16. Internationalization and Localization
-- **16.1** Language and Translation
-	•	16.1.1: The system shall use a translation framework (e.g., react-i18next) to separate UI text from code and store it in language resource files.
-	•	16.1.2: The system shall avoid hardcoded text in components; instead, all UI text shall reference translation keys.
-
-
-- **16.2** Right-to-Left (RTL) Support
-	•	16.2.1: The system shall support both left-to-right (LTR) and right-to-left (RTL) script layouts.
-	•	16.2.2: The system shall correctly mirror UI layouts for RTL languages such as Arabic or Hebrew.
-
-- **16.3** Locale-Aware Formatting
-	•	16.3.1: The system shall use internationalization APIs (e.g., Intl.DateTimeFormat, Intl.NumberFormat) to display dates, times, numbers, and measurement units according to the user’s locale.
-	•	16.3.2: The system shall store dates and times in a standardized format (e.g., ISO 8601) and convert them to locale-specific formats for display.
-
-- **16.4** Multilingual Accessibility
-	•	16.4.1: The system shall include a lang attribute in the root HTML element and dynamically update it based on the selected language.
+- **16.1**: The system shall use a translation framework (e.g., react-i18next) to separate UI text from code and store it in language resource files.
+- **16.2**: The system shall avoid hardcoded text in components; instead, all UI text shall reference translation keys.
+- **16.3**: The system shall support both left-to-right (LTR) and right-to-left (RTL) script layouts.
+- **16.4**: The system shall correctly mirror UI layouts for RTL languages such as Arabic or Hebrew.
+- **16.5**: The system shall use internationalization APIs (e.g., Intl.DateTimeFormat, Intl.NumberFormat) to display dates, times, numbers, and measurement units according to the user’s locale.
+- **16.6**: The system shall store dates and times in a standardized format (e.g., ISO 8601) and convert them to locale-specific formats for display.
+- **16.7**: The system shall include a lang attribute in the root HTML element and dynamically update it based on the selected language.
     
 ## Appendix
 - **A.** [Glossary](https://github.com/bounswe/bounswe2025group1/wiki/Glossary) 
@@ -279,4 +271,4 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 
 
----
+
