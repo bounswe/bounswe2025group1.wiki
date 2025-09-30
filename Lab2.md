@@ -9,6 +9,8 @@
 ## Daghan Erdonmez
 
 ## Basak Tepe
+- Contributed to the discussion of unimplemented requirements, new requirements, and updates regarding the existing ones.
+- Created issues for SRS, design, implementation, and milestone preparation.
 
 ## Eymen Celikturk
 
