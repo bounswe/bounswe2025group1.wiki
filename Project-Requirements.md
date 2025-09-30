@@ -224,15 +224,6 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **12.1**: The system shall follow a modular architecture to facilitate future updates.
 - **12.2**: Code documentation shall be maintained for all major modules.
 
-## Appendix
-- **A.** [Glossary](https://github.com/bounswe/bounswe2025group1/wiki/Glossary) 
-
----
-
-
-
----
-
 ### 13. Accessibility and WCAG 2.1 AA Compliance
 
 - **13.1**: The system shall provide descriptive text alternatives for all non-text content (e.g., images, icons, buttons) to ensure compatibility with assistive technologies such as screen readers.  
@@ -280,3 +271,12 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 - **16.4** Multilingual Accessibility
 	•	16.4.1: The system shall include a lang attribute in the root HTML element and dynamically update it based on the selected language.
+    
+## Appendix
+- **A.** [Glossary](https://github.com/bounswe/bounswe2025group1/wiki/Glossary) 
+
+---
+
+
+
+---
