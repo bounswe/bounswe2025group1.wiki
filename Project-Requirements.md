@@ -101,16 +101,15 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 - **5.1**: Users shall be able to create, edit, and delete discussion posts.  
 - **5.2**: Users shall be able to comment on forum posts.  
-- **5.3**: The system shall provide system administrators with moderation rights, including the ability to delete inappropriate content.  
+- **5.3**: The system shall provide system administrators and moderators with moderation rights, including the ability to delete inappropriate content.  
 - **5.4**: The system shall provide moderators with authorization to delete inappropriate content, manage user reports and alter forum posts.  
 - **5.5**: The system shall provide read-only access to public forum posts for guests.  
-- **5.6**: Users shall be able to report inappropriate posts to moderators.  
-
+- **5.6**: Members shall be able to report inappropriate posts to moderators.  
 ---
 
 ### **6. Notifications**
 
-- **6.1**: The system shall send email or in-app notifications for task updates, weather alerts, and forum activity.  
+- **6.1**: The system shall in-app notifications for task updates, weather alerts, and forum activity.  
 - **6.2**: Users shall have the option to enable or disable specific notifications individually.  
 - **6.3**: The system shall **send** notifications for tasks nearing their deadlines.  
 
@@ -214,6 +213,8 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **10.1**: The UI must be responsive and comply with accessibility standards.
 - **10.2**: Users shall be able to navigate the system with minimal training.
 
+### 
+
 ### 11. Availability
 - **11.1**: The system shall have an uptime of 99.9%.
 - **11.2**: Data backups shall be performed daily.
@@ -227,3 +228,55 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **A.** [Glossary](https://github.com/bounswe/bounswe2025group1/wiki/Glossary) 
 
 ---
+
+
+
+---
+
+### 13. Accessibility and WCAG 2.1 AA Compliance
+
+- **13.1**: The system shall provide descriptive text alternatives for all non-text content (e.g., images, icons, buttons) to ensure compatibility with assistive technologies such as screen readers.  
+- **13.2**: The system shall utilize ARIA attributes (`aria-label`, `aria-describedby`, `aria-labelledby`) where standard HTML semantics are insufficient to provide meaningful descriptions of interactive components.  
+- **13.3**: The system shall ensure a minimum color contrast ratio of **4.5:1** for standard text and **3:1** for large text and graphical elements, in accordance with WCAG 2.1 AA guidelines. [[Source]](https://webaim.org/resources/contrastchecker/)
+- **13.4**: The system shall provide an optional **high-contrast mode** that can be toggled by the user to improve visibility for users with visual impairments.  
+- **13.5**: The system shall support complete keyboard navigation for all interactive elements, including task management, forum interactions, and profile actions, using standard keyboard keys (`Tab`, `Shift+Tab`, `Enter`, `Space`).  
+- **13.6**: The system shall use semantic HTML elements (e.g., `<main>`, `<nav>`, `<header>`, `<section>`, `<button>`) to enhance compatibility with assistive technologies and improve document structure.  
+- **13.7**: The system shall undergo accessibility testing using major screen readers (e.g., NVDA, VoiceOver) to verify accurate reading order, label associations, and element roles.  
+- **13.8**: The system shall ensure that all user interface components are responsive and adaptable to a variety of screen sizes and device orientations.  
+- **13.9**: The system shall allow text content to be resized up to **200%** without loss of functionality, truncation, or layout issues.  
+
+### 14. Inclusive Design
+
+- **14.1**: The system shall support a broad range of assistive technologies, including but not limited to screen readers, voice control interfaces, and full keyboard-only navigation, to ensure accessibility for users with diverse abilities.  
+- **14.2**: The system shall implement **location picker components** for address inputs to enhance user experience and improve accessibility for users with motor or cognitive impairments.  
+- **14.3**: The system shall provide configurable **user accessibility preferences**, including options to adjust font size, color contrast, and interface language.  
+- **14.4**: The system shall offer multiple **theme options**, including light mode, dark mode, and a high-contrast accessibility mode, allowing users to select a display that best suits their visual needs.  
+- **14.5**: The system shall support the inclusion and display of images within garden pages and forum posts to facilitate problem-solving, improve content discoverability, and reduce language barriers.  
+
+- ### 15. Valuing Contributions and Encouraging Participation
+
+- **15.1**: The system shall implement a recognition mechanism that awards badges, achievements, or “Top Contributor” labels to users based on their activity and engagement within the platform.  
+- **15.2**: The system shall support user engagement features such as likes, reactions, and upvotes for forum posts and comments to promote community interaction.  
+- **15.3**: The system shall provide a “best answer” selection feature for forum questions to highlight high-quality contributions.  
+- **15.4**: The system shall deliver in-app notifications to users when their contributions receive engagement (e.g., likes, replies, upvotes) or when activity-based milestones are achieved.  
+- **15.5**: The system shall display personalized feedback indicating the impact of a user’s contributions on garden progress (e.g., “Your completed task increased the harvest yield by 20%”).  
+- **15.6**: The system shall include impact summaries on user profile pages that visualize cumulative contributions and achievements to encourage ongoing participation.  
+
+
+
+### 16. Internationalization and Localization
+- **16.1** Language and Translation
+	•	16.1.1: The system shall use a translation framework (e.g., react-i18next) to separate UI text from code and store it in language resource files.
+	•	16.1.2: The system shall avoid hardcoded text in components; instead, all UI text shall reference translation keys.
+
+
+- **16.2** Right-to-Left (RTL) Support
+	•	16.2.1: The system shall support both left-to-right (LTR) and right-to-left (RTL) script layouts.
+	•	16.2.2: The system shall correctly mirror UI layouts for RTL languages such as Arabic or Hebrew.
+
+- **16.3** Locale-Aware Formatting
+	•	16.3.1: The system shall use internationalization APIs (e.g., Intl.DateTimeFormat, Intl.NumberFormat) to display dates, times, numbers, and measurement units according to the user’s locale.
+	•	16.3.2: The system shall store dates and times in a standardized format (e.g., ISO 8601) and convert them to locale-specific formats for display.
+
+- **16.4** Multilingual Accessibility
+	•	16.4.1: The system shall include a lang attribute in the root HTML element and dynamically update it based on the selected language.
