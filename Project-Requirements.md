@@ -64,27 +64,28 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **1.4**: Users shall be able to upload optional profile pictures.  
 - **1.5**: Users shall be able to follow other users.  
 - **1.6**: Users shall be able to filter the forum feed to display only posts from users they follow.
-- **1.7**: The system shall recommend nearby gardens for users who provided their location information.  
+- **1.7**: Users shall be able to block other users and report them.
+- **1.8**: The system shall recommend nearby gardens for users who provided their location information.  
 
 ---
 
 ### **2. Task Assignments & Tracking**
 
 - **2.1**: The system shall allow users to create, assign, update, and delete gardening tasks.  
-- **2.2**: Users shall be able to track task progress with status updates (e.g., "Pending," "In Progress," "Completed").  
-- **2.3**: The system shall provide a set of predefined task types (system-defined): harvest and maintanence schedules, and users shall have the option to create custom (user-defined) task types.
+- **2.2**: Garden Members shall be able to track task progress with status updates (e.g., "Pending," "In Progress," "Completed").  
+- **2.3**: The system shall offer predefined task categories (e.g., harvest and maintenance) while also allowing users to define and create their own custom task types.
 - **2.4**: The system shall have tasks with a title, description, and optional deadline.  
 - **2.5**: The system shall allow users to assign multiple assignees to tasks. 
 - **2.6**: The system shall support tasks without assignees, allowing users to self-assign on a voluntary basis.  
-- **2.7**: Users shall be able to accept or decline tasks assigned to them.  
+- **2.7**: Garden members shall be able to accept or decline tasks assigned to them.  
 - **2.8**: The system shall send task notifications to assigned users.  
 
 ---
 
 ### **3. Harvest & Maintenance Scheduling**
 
-- **3.1**: Users shall be able to log and track harvest data (e.g., plant type, quantity, date).  
-- **3.2**: The system shall allow users to schedule maintenance tasks.  
+- **3.1**: Garden Members shall be able to log and track harvest data (e.g., plant type, quantity, date).  
+- **3.2**: The system shall allow garden members to schedule maintenance tasks.  
 - **3.3**: The system shall send automated maintenance reminders to users based on scheduled maintenance tasks.
 - **3.4**: The system shall support a calendar structure for scheduling tasks and maintenance based on specific dates.  
 
@@ -92,15 +93,15 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ### **4. Weather-Based Gardening Reminders**
 
-- **4.1**: The system shall integrate with a weather API to fetch real-time weather data.  
+- **4.1**: The system shall integrate with a weather API to fetch real-time weather data, using either user-provided location information or the browser’s location services. 
 - **4.2**: Users shall receive automated gardening reminders based on weather conditions from API.
 
 ---
 
 ### **5. Community Forum**
 
-- **5.1**: Users shall be able to create, edit, and delete discussion posts.  
-- **5.2**: Users shall be able to comment on forum posts.  
+- **5.1**: Members shall be able to create, edit, and delete discussion posts.  
+- **5.2**: Members shall be able to comment on forum posts.  
 - **5.3**: The system shall provide system administrators and moderators with moderation rights, including the ability to delete inappropriate content.  
 - **5.4**: The system shall provide moderators with authorization to delete inappropriate content, manage user reports and alter forum posts.  
 - **5.5**: The system shall provide read-only access to public forum posts for guests.  
@@ -202,12 +203,14 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **8.1**: The system shall handle up to 300 concurrent users.
 - **8.2**:  The system shall have a response time for critical actions (task creation, forum posting) less than 2 seconds.
 
-### 9. Security
+### 9. Privacy & Security
 - **9.1**: The system shall enforce HTTPS for secure communication.
 - **9.2**: User authentication shall be implemented using OAuth or JWT.
 - **9.3**: Passwords shall be stored securely using hashing.
 - **9.4**: Latest available versions of development tools (frameworks, libraries etc.) shall be used.
 - **9.5**: _PoLP (Principle of Least Privilage)_ shall be enforced.
+- **9.6**: The system shall collect only the minimum data required for functionality.
+- **9.7**: Users shall be able to view, export, and delete their personal data.
 
 ### 10. Usability
 - **10.1**: The UI must be responsive and comply with accessibility standards.
