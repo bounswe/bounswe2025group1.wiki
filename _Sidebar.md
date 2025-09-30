@@ -19,6 +19,7 @@
 ## 📅 Meeting Reports
 - [Meeting 1 - 23.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-1-Notes)
 - [Meeting 2 - 25.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-2-Notes)
+- [Meeting 3 - 30.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-3-Notes)
 
 ## 👩🏻‍💻👨🏻‍💻 Weekly Contribution Reports
 
