@@ -17,3 +17,9 @@
 ## Şimal Güven
 
 ## Bora Depecik
+
+## Ahmet Ayberk Durak
+- Contributed to the formation of new requirements related to those standarts:
+ - Web Content Accessibility Guidelines (WCAG) 2.1 AA
+ - Activity Streams 2.0
+ - Design Criteria: Smart Environments
