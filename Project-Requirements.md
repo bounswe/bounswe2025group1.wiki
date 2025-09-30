@@ -59,24 +59,24 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 ### **1. User Management**
 
 - **1.1**: Users shall be able to register and create an account using email, username, name, surname, password, and optional location information.
-- **1.2**: The system shall allow users to log in and log out securely.  
-- **1.3**: Users shall be able to edit all their profile information.  
-- **1.4**: Users shall be able to upload optional profile pictures.  
-- **1.5**: Users shall be able to follow other users.  
-- **1.6**: Users shall be able to filter the forum feed to display only posts from users they follow.
+- **1.2**: The system shall allow members to log in and log out securely.  
+- **1.3**: Members shall be able to edit all their profile information.  
+- **1.4**: Members shall be able to upload optional profile pictures.  
+- **1.5**: Members shall be able to follow other members.  
+- **1.6**: Members shall be able to filter the forum feed to display only posts from members they follow.
 - **1.7**: Users shall be able to block other users and report them.
-- **1.8**: The system shall recommend nearby gardens for users who provided their location information.  
+- **1.8**: The system shall recommend nearby gardens for members who provided their location information.  
 
 ---
 
 ### **2. Task Assignments & Tracking**
 
-- **2.1**: The system shall allow users to create, assign, update, and delete gardening tasks.  
+- **2.1**: The system shall allow members to create, assign, update, and delete gardening tasks.  
 - **2.2**: Garden Members shall be able to track task progress with status updates (e.g., "Pending," "In Progress," "Completed").  
 - **2.3**: The system shall offer predefined task categories (e.g., harvest and maintenance) while also allowing users to define and create their own custom task types.
 - **2.4**: The system shall have tasks with a title, description, and optional deadline.  
-- **2.5**: The system shall allow users to assign multiple assignees to tasks. 
-- **2.6**: The system shall support tasks without assignees, allowing users to self-assign on a voluntary basis.  
+- **2.5**: The system shall allow members to assign multiple assignees to tasks. 
+- **2.6**: The system shall support tasks without assignees, allowing members to self-assign on a voluntary basis.  
 - **2.7**: Garden members shall be able to accept or decline tasks assigned to them.  
 - **2.8**: The system shall send task notifications to assigned users.  
 
