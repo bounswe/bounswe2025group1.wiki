@@ -7,6 +7,7 @@
 ## Bahadır Kuşcan
 
 ## Daghan Erdonmez
+- Contributed to the discussion of existing and newly added requirements and updated them with my teammates. [#231](https://github.com/bounswe/bounswe2025group1/issues/231)
 
 ## Basak Tepe
 - Contributed to the discussion of unimplemented requirements, new requirements, and updates regarding the existing ones.
