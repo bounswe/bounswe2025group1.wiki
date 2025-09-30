@@ -244,7 +244,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **14.4**: The system shall offer multiple **theme options**, including light mode, dark mode, and a high-contrast accessibility mode, allowing users to select a display that best suits their visual needs.  
 - **14.5**: The system shall support the inclusion and display of images within garden pages and forum posts to facilitate problem-solving, improve content discoverability, and reduce language barriers.  
 
-- ### 15. Valuing Contributions and Encouraging Participation
+### 15. Valuing Contributions and Encouraging Participation
 
 - **15.1**: The system shall implement a recognition mechanism that awards badges, achievements, or “Top Contributor” labels to users based on their activity and engagement within the platform.  
 - **15.2**: The system shall support user engagement features such as likes, reactions, and upvotes for forum posts and comments to promote community interaction.  
