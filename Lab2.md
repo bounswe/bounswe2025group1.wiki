@@ -18,6 +18,11 @@
 ## Eymen Celikturk
 
 ## Ceylanberk Tola
+- Participated in the discussion of unimplemented, newly proposed, and revised requirements.
+- Added new requirements addressing privacy concerns (9.6, 9.7).
+- Added a requirement addresing blocking and reporting mechanism on users (1.7)
+- Standardized role terminology by replacing generic “users” with precise roles such as “Members”, "Guest" (e.g., 1.3).
+
 
 ## Şimal Güven
 
