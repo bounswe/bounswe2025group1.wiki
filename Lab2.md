@@ -25,6 +25,7 @@
 
 
 ## Şimal Güven
+- Contributed to the discussion of existing and newly added requirements. Specifically updated [#225](https://github.com/bounswe/bounswe2025group1/issues/225)
 
 ## Bora Depecik
 
