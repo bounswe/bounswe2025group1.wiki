@@ -39,6 +39,7 @@ Meet our team members and explore their contributions:
 - [Meeting 2 - 25.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-2-Notes)
 - [Meeting 3 - 30.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-3-Notes)
 - [Meeting 4 - 02.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-4-Notes)
+- [Meeting 5 (Customer Meeting) - 02.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-5-Notes)
 
 ## 👩🏻‍💻👨🏻‍💻 Weekly Contribution Reports
 - [Ceylanberk Tola]()
