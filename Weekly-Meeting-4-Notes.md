@@ -8,7 +8,7 @@
 
 ## 👥 Attendees  
 - [ ] Süleyman Tolga Acar  
-- [ ] Eymen Esad Çeliktürk  
+- [x] Eymen Esad Çeliktürk  
 - [x] Ahmet Ayberk Durak  
 - [x] Şimal Güven    
 - [x] Bahadır Kuşcan  
@@ -29,16 +29,14 @@
 - Possible UI design changes
 
 
-## ✅ Actions  
+## ✅ Action Items
 
-
-| #  | Details                           | Assignee(s)  | Deadline   |
+| #  | Details                           | Assignee(s) | Deadline   |
 |----|-----------------------------------|-------------|------------|
-| 1  | [Action Item 1]                   | [Person]    | [DD/MM/YYYY] |
-| 2  | [Action Item 2]                   | [Person]    | [DD/MM/YYYY] |
-| 3  | [Action Item 3]                   | [Person]    | [DD/MM/YYYY] |
+| 1  | Şimal will upload elicatation questions to wiki | Şimal    | 03.10.2025 |
+| 2  | Front-end team will discuss ui changes | Başak, Ceylanberk, Tolga, Dağhan | 05.10.2025 |
 
 ## 📌 Reviewer  
 
-- **Reviewer:** [Name]  
-- **Review Date:** [DD/MM/YYYY]  
+- **Reviewer:** Ceylanberk
+- **Review Date:** 
