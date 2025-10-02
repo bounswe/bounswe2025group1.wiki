@@ -41,5 +41,5 @@
 
 ## 📌 Reviewer  
 
-- **Reviewer:** Ceylanberk Tola 
-- **Review Date:** 02/10/2025  
+- **Reviewer:**
+- **Review Date:** [_/_/_]  
