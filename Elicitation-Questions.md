@@ -52,3 +52,36 @@ This document outlines a set of elicitation questions designed to gather essenti
 **Reviewed by:**  Burak Altunay
 
 **Review date:**  26.02.2025
+
+---
+
+Rest of the document outlines a set of elicitation questions designed to gather essential requirements and expectations. They were specifically added to address CMPE451 requirements such as W3C Standards. Questions were discussed at [Customer Meeting](https://github.com/bounswe/bounswe2025group1/issues/219).
+
+### Accessibility
+- Which assistive technologies are most important for your target audience (screen readers, voice navigation, etc.)?
+- Which accessibility preferences are most critical to provide at launch (font size, color contrast, language)?
+- In which order should these preferences be implemented?
+- Should image display include accessibility options (e.g., zoom, high-contrast filters)?
+- Do we need to follow a specific ARIA design pattern library?
+
+### Engagement & Community Participation
+- What types of user activities should earn badges or achievements (e.g., posting, completing tasks, helping others)?
+- Which engagement features are most important for the community: likes, upvotes, reactions, or all of them?
+- Who should be able to select the “best answer” ?
+
+### Notifications
+- Which actions should trigger notifications?
+- Are there any limitations or filters that should apply to notifications?
+
+### User Profiles & Impact
+- What should be shown in impact summaries on user profiles (tasks completed, gardens joined, posts created)?
+
+### Language & Localization
+- How many languages should be available for manual selection?
+- Should features adapt based on user location?
+
+---
+**Reviewed by:**  Şimal Güven
+
+**Review date:**  03.10.2025
+
