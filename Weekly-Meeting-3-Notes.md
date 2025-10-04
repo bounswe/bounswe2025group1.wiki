@@ -30,6 +30,7 @@
 - Updated old project requirements and added new ones according to W3C standards and smart environments guidelines present in the [enhancements to projects](https://moodle.bogazici.edu.tr/mod/page/view.php?id=997853) page
 - Generic issues are opened for determining a mapping project stages to milestones
 - A customer meeting is arranged to 02.10.2025 at 21.00
+- Last semesters unmet requirements will be implemented week2.[Unmet requirements](https://github.com/bounswe/bounswe2025group1/issues/230)
 
 ## ✅ Actions  
 
@@ -38,8 +39,7 @@
 | 1  | Less generic issues will be opened for the new enhancements  |   Dağhan Erdönmez    | [01/10/2025] |
 | 2  | Questions will be prepared for the customer meeting | All | [02/10/2025] |
 
-
 ## 📌 Reviewer  
 
-- **Reviewer:**
-- **Review Date:** [_/_/_]  
+- **Reviewer:** Şimal Güven
+- **Review Date:** [04/10/2025]  
