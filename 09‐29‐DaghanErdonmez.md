@@ -1,0 +1,5 @@
+### Work Done:
+- Contributed to the update of software requirements specification at Lab. [[Issue #231]](https://github.com/bounswe/bounswe2025group1/issues/231)
+- Created issues [#233](https://github.com/bounswe/bounswe2025group1/issues/233), [#234](https://github.com/bounswe/bounswe2025group1/issues/234), [#235](https://github.com/bounswe/bounswe2025group1/issues/235), [#236](https://github.com/bounswe/bounswe2025group1/issues/236) as a rough guide for the implementation of the new requirements.
+- Participated in the customer meeting and validated that our requirements were on par with the expectations of the customer. [[Meeting Notes]](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-5-Notes)
+- As requested, wrote a [report](https://github.com/bounswe/bounswe2025group1/wiki/Evaluation-of-Web-of-Things-(WoT)-Thing-Description-Relevance) with Başak Tepe, explaining why the Web of Things requirements in the new expectations are not suitable for our project and why we will not pursue that way.
