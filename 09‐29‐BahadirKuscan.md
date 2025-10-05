@@ -1,0 +1,4 @@
+- Contributed to project requirements update according to 1st and 2nd subsections of "W3C standards" and all subsections of "smart environments" in the lab [Issue #231](https://github.com/bounswe/bounswe2025group1/issues/231)
+- Took meeting notes for the lab [Issue #232](https://github.com/bounswe/bounswe2025group1/issues/232)
+- Participated in the team meeting and helped prepare elicitation questions for the customer meeting [Issue #218](https://github.com/bounswe/bounswe2025group1/issues/218)
+- Participated in the customer meeting where we asked our prepared questions [Issue #219](https://github.com/bounswe/bounswe2025group1/issues/219)
