@@ -1,0 +1,2 @@
+- Contributed to the formation of new requirements related to standards [#231](https://github.com/bounswe/bounswe2025group1/issues/231)
+- Worked with team to prepare elicitation questions [#237](https://github.com/bounswe/bounswe2025group1/issues/237)
