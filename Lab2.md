@@ -30,7 +30,4 @@
 ## Bora Depecik
 
 ## Ahmet Ayberk Durak
-- Contributed to the formation of new requirements related to those standarts [#231](https://github.com/bounswe/bounswe2025group1/issues/231):
- - Web Content Accessibility Guidelines (WCAG) 2.1 AA
- - Activity Streams 2.0
- - Design Criteria: Smart Environments
+- Contributed to the formation of new requirements related to standards [#231](https://github.com/bounswe/bounswe2025group1/issues/231):
