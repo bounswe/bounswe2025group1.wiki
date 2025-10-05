@@ -41,19 +41,6 @@ Meet our team members and explore their contributions:
 - [Meeting 4 - 02.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-4-Notes)
 - [Meeting 5 (Customer Meeting) - 02.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-5-Notes)
 
-## 👩🏻‍💻👨🏻‍💻 Weekly Contribution Reports
-- [Ceylanberk Tola]()
-- [Suleyman Tolga Acar]()
-- [Basak Tepe](https://github.com/bounswe/bounswe2025group1/wiki/Basak-Tepe-Weekly-Reports)
-- [Bahadır Kuşcan](https://github.com/bounswe/bounswe2025group1/wiki/Bahadir-Kuscan-Weekly-Reports)
-- [Simal Guven]()
-- [Ahmet Ayberk Durak]()
-- [Eymen Celikturk]()
-- [Daghan Erdonmez](https://github.com/bounswe/bounswe2025group1/wiki/Daghan-Erdonmez-Weekly-Reports)
-- [Bora Depecik]()
-- [Fatih Demir]()
-
-
 ## 📁🌱🪴 Project
 ### 🌿 Requirements 
 - [Project Requirements](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements)
