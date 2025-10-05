@@ -8,7 +8,7 @@
 
 ## 👥 Attendees  
 - [x] Süleyman Tolga Acar  
-- [ ] Eymen Esad Çeliktürk  
+- [x] Eymen Esad Çeliktürk  
 - [x] Ahmet Ayberk Durak  
 - [x] Şimal Güven    
 - [x] Bahadır Kuşcan  
