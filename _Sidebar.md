@@ -70,7 +70,9 @@
 <details>
 <summary>Eymen Celikturk</summary>
 
-- [Week 1 (22-28 September)]()
+- [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/9%E2%80%9022%E2%80%90Eymen%E2%80%90Celikturk)
+- [Week 2 (29 September - 5 October)]()
+
 
 </details>
 
