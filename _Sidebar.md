@@ -59,6 +59,7 @@
 <summary>Simal Guven</summary>
 
 - [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9022%E2%80%90SimalGuven)
+- [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9022%E2%80%90SimalGuven)
 
 </details>
 
