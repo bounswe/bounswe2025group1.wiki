@@ -28,6 +28,8 @@
 - Contributed to the discussion of existing and newly added requirements. Specifically updated [#225](https://github.com/bounswe/bounswe2025group1/issues/225)
 
 ## Bora Depecik
+- Contributed to the discussion of adding new requirements based on the updated standards.
+- Corrected some old requirements that didn't represent the project correctly.
 
 ## Ahmet Ayberk Durak
 - Contributed to the formation of new requirements related to standards [#231](https://github.com/bounswe/bounswe2025group1/issues/231):
