@@ -250,11 +250,12 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 ### 15. Valuing Contributions and Encouraging Participation
 
 - **15.1**: The system shall implement a recognition mechanism that awards badges, achievements, or “Top Contributor” labels to users based on their activity and engagement within the platform.  
-- **15.2**: The system shall support user engagement features such as likes, reactions, and upvotes for forum posts and comments to promote community interaction.  
-- **15.3**: The system shall provide a “best answer” selection feature for forum questions to highlight high-quality contributions.  
-- **15.4**: The system shall deliver in-app notifications to users when their contributions receive engagement (e.g., likes, replies, upvotes) or when activity-based milestones are achieved.  
-- **15.5**: The system shall display personalized feedback indicating the impact of a user’s contributions on garden progress (e.g., “Your completed task increased the harvest yield by 20%”).  
-- **15.6**: The system shall include impact summaries on user profile pages that visualize cumulative contributions and achievements to encourage ongoing participation.  
+- **15.2**: Badges and achievements should be based on the community contribution of the users. Badges shall be awarded to garden members who complete tasks.
+- **15.3**: The system shall support user engagement features such as likes, reactions, and upvotes for forum posts and comments to promote community interaction.  
+- **15.4**: The system shall provide a “best answer” selection feature for forum questions to highlight high-quality contributions.  
+- **15.5**: The system shall deliver in-app notifications to users when their contributions receive engagement (e.g., likes, replies, upvotes) or when activity-based milestones are achieved.  
+- **15.6**: The system shall display personalized feedback indicating the impact of a user’s contributions on garden progress (e.g., “Your completed tasks are x% of all tasks.”).  
+- **15.7**: The system shall include impact summaries on garden pages that visualize cumulative contributions to encourage ongoing participation.  
 
 
 
@@ -266,6 +267,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **16.5**: The system shall use internationalization APIs (e.g., Intl.DateTimeFormat, Intl.NumberFormat) to display dates, times, numbers, and measurement units according to the user’s locale.
 - **16.6**: The system shall store dates and times in a standardized format (e.g., ISO 8601) and convert them to locale-specific formats for display.
 - **16.7**: The system shall include a lang attribute in the root HTML element and dynamically update it based on the selected language.
+- **16.8**: The system shall use the language of the user's environment as default. The system shall also let users change language based on their preferences.
     
 ## Appendix
 - **A.** [Glossary](https://github.com/bounswe/bounswe2025group1/wiki/Glossary) 
