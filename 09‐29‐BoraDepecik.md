@@ -6,4 +6,4 @@
 
 - Attended customer meeting and took notes for my team.
 
-- Worked on revising the requirements based on the results of the customer meeting
+- Revised the requirements based on the results of the customer meeting
