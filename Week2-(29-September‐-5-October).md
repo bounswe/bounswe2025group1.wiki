@@ -1,0 +1,5 @@
+- Contributed to the update of software requirements specification at Lab. [[Issue #225]](https://github.com/bounswe/bounswe2025group1/issues/225)
+- Reviewed weekly meeting 3 [[Issue #232]](https://github.com/bounswe/bounswe2025group1/issues/232)
+- Helped creating elicitation questions for the new requirements in meeting 4. [[Issue #225]](https://github.com/bounswe/bounswe2025group1/issues/225)
+- Participated in the customer meeting. [[Issue #239]](https://github.com/bounswe/bounswe2025group1/issues/239)
+- Uploaded elicitation questions into the wiki - updated the old page from Cmpe352. [[Issue #237]](https://github.com/bounswe/bounswe2025group1/issues/237)
