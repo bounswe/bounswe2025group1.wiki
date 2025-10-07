@@ -1,4 +1,4 @@
-# Lab x Report
+# Lab 3 Report
 
 ## Süleyman Tolga Acar
 
@@ -19,6 +19,7 @@
 
 
 ## Basak Tepe
+- Contributed to the update of SRS with enhancements from the October 7 class discussions.
 
 ## Eymen Celikturk
 
