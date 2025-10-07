@@ -3,16 +3,14 @@
 ## Süleyman Tolga Acar
 
 
-
 ## Ahmet Ayberk Durak
 
 
 ## Fatih Demir
-
-
+- Contributed to the back-end planning of the applications that will be presented in the upcoming demo. (21/10/2025)
+- Organized repo to facilitate development. [#260](https://github.com/bounswe/bounswe2025group1/issues/260)
 
 ## Bahadır Kuşcan
-
 
 
 ## Daghan Erdonmez
