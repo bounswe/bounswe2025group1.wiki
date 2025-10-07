@@ -15,6 +15,8 @@
 ## 📄 Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-Template)
+- [Lab Report Template](https://github.com/bounswe/bounswe2025group1/wiki/Lab-Report-Template)
+
 
 ## 📅 Meeting Reports
 - [Meeting 1 - 23.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-1-Notes)
