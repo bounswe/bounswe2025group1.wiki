@@ -42,7 +42,7 @@
 
 ## 📌 Reviewer  
 
-- **Reviewer:** 
-- **Review Date:** [XX/10/2025]  
+- **Reviewer:** Fatih Demir
+- **Review Date:** [07/10/2025]  
 
 
