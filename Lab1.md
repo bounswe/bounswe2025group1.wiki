@@ -29,6 +29,7 @@
 - Created a new project and milestone organization on GitHub for this semesters goals.
 
 ## Basak Tepe
+
 - Created [Contribution Guidelines](https://github.com/bounswe/bounswe2025group1/wiki/Contribution-Guidelines) [#210](https://github.com/bounswe/bounswe2025group1/issues/210)
 - Added start/end date fields for issues (for effective use of the GitHub Projects Roadmap View)
 - Created milestones [here](https://github.com/bounswe/bounswe2025group1/milestones) (Check-up, Infrastructure and Final milestone)
@@ -48,9 +49,9 @@
 
 ## Şimal Güven
 
-- Took meeting notes. [#205](https://github.com/bounswe/bounswe2025group1/issues/205), [Meeting 1 - 23.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-1-Notes) 
+- Took meeting notes. [#205](https://github.com/bounswe/bounswe2025group1/issues/205), [Meeting 1 - 23.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-1-Notes)
 - Added communication plan to the wiki home page [#202](https://github.com/bounswe/bounswe2025group1/issues/202).
-- Contributed to project planning. 
+- Contributed to project planning.
 
 ## Bora Depecik
 
