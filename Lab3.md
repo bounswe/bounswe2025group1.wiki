@@ -27,3 +27,5 @@
 ## Şimal Güven
 
 ## Bora Depecik
+- Contributed to the discussion of back-end related issues for the current milestone.
+- Opened all the necessary back-end issues for the current milestone.
