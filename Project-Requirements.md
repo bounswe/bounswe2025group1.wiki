@@ -24,8 +24,8 @@
       - [7.2 Garden Management](#72-garden-management)
       - [7.2.1 Manager Role](#721-manager-role)
       - [7.2.2 Worker Role](#722-worker-role)
-    - [8.Garden Features](#8garden-features)
-      - [8.1. Garden Chat](#81-garden-chat)
+    - [8. Garden Features](#8garden-features)
+      - [8.1 Garden Chat](#81-garden-chat)
       - [8.2 Garden Events](#82-garden-events)
   - [Non-Functional Requirements](#non-functional-requirements)
     - [9. Performance](#9-performance)
@@ -35,8 +35,16 @@
     - [13. Accessibility and WCAG 2.1 AA Compliance](#13-accessibility-and-wcag-21-aa-compliance)
     - [14. Inclusive Design](#14-inclusive-design)
     - [15. Valuing Contributions and Encouraging Participation](#15-valuing-contributions-and-encouraging-participation)
-    - [16. Internationalization and Localization](#16-internationalization-and-localization)
-    - [17. Ethics \& Data Protection](#17-ethics--data-protection)
+  - 16 [Internationalization and Localization](#16-internationalization-and-localization)
+    - 16.1 [Language and Translation](#161-language-and-translation)
+    - 16.2 [Right-to-Left (RTL) Support](#162-right-to-left-rtl-support)
+    - 16.3 [Locale-Aware Formatting](#163-locale-aware-formatting)
+    - 16.4 [Multilingual Accessibility](#164-multilingual-accessibility)
+  - 17 [Ethics & Data Protection](#17-ethics--data-protection)
+    - 17.1 [Privacy by Design](#171-privacy-by-design)
+    - 17.2 [Transparency & Accountability](#172-transparency--accountability)
+    - 17.3 [Fairness & Non-Discrimination](#173-fairness--non-discrimination)
+    - 17.4 [Security & Protection](#174-security--protection)
   - [Appendix](#appendix)
 
 ## Revision History
@@ -78,11 +86,11 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **2.2**: Users shall be able to track task progress with status updates (e.g., "Pending," "In Progress," "Completed").  
 - **2.3**: The system shall provide a set of predefined task types (system-defined): harvest and maintanence schedules, and users shall have the option to create custom (user-defined) task types.
 - **2.4**: The system shall have tasks with a title, description, and optional deadline.  
-- **2.5**: The system shall allow users to assign multiple assignees to tasks. 
+- **2.5**: The system shall allow users to assign multiple assignees to tasks.
 - **2.6**: The system shall support tasks without assignees, allowing users to self-assign on a voluntary basis.  
 - **2.7**: Users shall be able to accept or decline tasks assigned to them.  
 - **2.8**: The system shall send task notifications to assigned users.  
-- **2.9**: The system shall send notifications to task assigners about acceptance or decline of the task. 
+- **2.9**: The system shall send notifications to task assigners about acceptance or decline of the task.
 
 ### **3. Harvest & Maintenance Scheduling**
 
@@ -165,7 +173,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **7.2.1.3**: The system shall let **Managers** accept or remove members from their garden.  
 - **7.2.1.4**: The system shall let **Managers** appoint other **Members** as additional **Managers** of the garden.  
 - **7.2.1.5**: The system shall let **Managers** access to create, modify, and delete tasks.  
-- **7.2.1.6**: The system shall let **Managers** view, edit, and delete any harvest or maintenance schedules for their garden. 
+- **7.2.1.6**: The system shall let **Managers** view, edit, and delete any harvest or maintenance schedules for their garden.
 - **7.2.1.7**: The system shall let **Managers** create custom task types.  
 - **7.2.1.8**: The system shall allow Managers to edit or delete any event within their garden. Event Managers shall be able to edit or delete only the events they created.
 
@@ -248,52 +256,60 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 ### 16. Internationalization and Localization
 
-- **16.1** Language and Translation
-  - 16.1.1: The system shall use a translation framework (e.g., react-i18next) to separate UI text from code and store it in language resource files.
-  - 16.1.2: The system shall avoid hardcoded text in components; instead, all UI text shall reference translation keys.
+#### **16.1 Language and Translation**
 
-- **16.2** Right-to-Left (RTL) Support
-  - 16.2.1: The system shall support both left-to-right (LTR) and right-to-left (RTL) script layouts.
-  - 16.2.2: The system shall correctly mirror UI layouts for RTL languages such as Arabic or Hebrew.
+- 16.1.1: The system shall use a translation framework (e.g., react-i18next) to separate UI text from code and store it in language resource files.
+- 16.1.2: The system shall avoid hardcoded text in components; instead, all UI text shall reference translation keys.
 
-- **16.3** Locale-Aware Formatting
-  - 16.3.1: The system shall use internationalization APIs (e.g., Intl.DateTimeFormat, Intl.NumberFormat) to display dates, times, numbers, and measurement units according to the user’s locale.
-  - 16.3.2: The system shall store dates and times in a standardized format (e.g., ISO 8601) and convert them to locale-specific formats for display.
+#### **16.2 Right-to-Left (RTL) Support**
 
-- **16.4** Multilingual Accessibility
-  - 16.4.1: The system shall include a lang attribute in the root HTML element and dynamically update it based on the selected language.
+- 16.2.1: The system shall support both left-to-right (LTR) and right-to-left (RTL) script layouts.
+- 16.2.2: The system shall correctly mirror UI layouts for RTL languages such as Arabic or Hebrew.
+
+#### **16.3 Locale-Aware Formatting**
+
+- 16.3.1: The system shall use internationalization APIs (e.g., Intl.DateTimeFormat, Intl.NumberFormat) to display dates, times, numbers, and measurement units according to the user’s locale.
+- 16.3.2: The system shall store dates and times in a standardized format (e.g., ISO 8601) and convert them to locale-specific formats for display.
+
+#### **16.4 Multilingual Accessibility**
+
+- 16.4.1: The system shall include a lang attribute in the root HTML element and dynamically update it based on the selected language.
 
 ### 17. Ethics & Data Protection
 
-- **17.1** Privacy by Design
-  - 17.1.1: The system shall collect only the minimum personal data necessary for functionality (e.g., username, email, location if provided voluntarily).
-  - 17.1.2: The system shall apply anonymization or pseudonymization techniques to protect personally identifiable information (PII) wherever feasible (e.g., analytics, reporting).
-  - 17.1.3: The system shall obtain explicit user consent before collecting or processing personal data.
-  - 17.1.4: The system shall allow users to view, download, and delete their data in compliance with privacy regulations such as the GDPR and CCPA.
-  - 17.1.5: The system shall clearly communicate how user data is collected, used, and shared through a transparent Privacy Policy.
-  - 17.1.6: The system shall provide user-controlled privacy settings (e.g., controlling profile visibility, data sharing preferences).
-  - 17.1.7: The system shall employ masking the exact location of a garden and only support neighboring information in order to avoid exposing a user's exactlocation.
+#### **17.1 Privacy by Design**
 
-- **17.2** Transparency & Accountability
-  - 17.2.1: The system shall make data flows and system decisions transparent and explainable to users.
-  - 17.2.2: The system shall maintain logs of all significant automated actions to ensure auditability.
-  - 17.2.3: The system shall document the assumptions, limitations, and potential biases of algorithms used.
+- 17.1.1: The system shall collect only the minimum personal data necessary for functionality (e.g., username, email, location if provided voluntarily).
+- 17.1.2: The system shall apply anonymization or pseudonymization techniques to protect personally identifiable information (PII) wherever feasible (e.g., analytics, reporting).
+- 17.1.3: The system shall obtain explicit user consent before collecting or processing personal data.
+- 17.1.4: The system shall allow users to view, download, and delete their data in compliance with privacy regulations such as the GDPR and CCPA.
+- 17.1.5: The system shall clearly communicate how user data is collected, used, and shared through a transparent Privacy Policy.
+- 17.1.6: The system shall provide user-controlled privacy settings (e.g., controlling profile visibility, data sharing preferences).
+- 17.1.7: The system shall employ masking the exact location of a garden and only support neighboring information in order to avoid exposing a user's exactlocation.
 
-- **17.3** Fairness & Non-Discrimination
-  - 17.3.1: The system shall be designed and tested to avoid reinforcing social, cultural, or demographic biases in datasets or user interactions.
-  - 17.3.2: The system shall ensure equitable access and experience for users across diverse demographics, languages, and abilities.
-  - 17.3.3: The system shall be periodically audited for fairness and unintended harms.
-  - 17.3.4: All public contributions and user recognition features (e.g., badges, achievements) shall be awarded based on transparent, merit-based criteria.
+#### **17.2 Transparency & Accountability**
 
-- **17.4** Security & Protection
-  - 17.4.1: All communication shall be encrypted via HTTPS/TLS.
-  - 17.4.2: Confidential data (e.g. passwords) shall not be stored as plain-text, strong encryption/hashing algorithms shall be used (e.g. SHA-256).
-  - 17.4.2: The system shall implement multi-layered access control, ensuring that users can access only the data necessary for their role.
-  - 17.4.3: The system shall enforce strong authentication mechanisms (e.g., multi-factor authentication).
-  - 17.4.4: The system shall delete location data upon the user's request.
-  - 17.4.5: Regular security audits and penetration tests shall be conducted to assess and enhance the robustness of the platform’s security posture.
-  - 17.4.6: Latest available versions of development tools (frameworks, libraries etc.) shall be used.
-  - 17.4.7: _PoLP (Principle of Least Privilege)_ shall be enforced.
+- 17.2.1: The system shall make data flows and system decisions transparent and explainable to users.
+- 17.2.2: The system shall maintain logs of all significant automated actions to ensure auditability.
+- 17.2.3: The system shall document the assumptions, limitations, and potential biases of algorithms used.
+
+#### **17.3 Fairness & Non-Discrimination**
+
+- 17.3.1: The system shall be designed and tested to avoid reinforcing social, cultural, or demographic biases in datasets or user interactions.
+- 17.3.2: The system shall ensure equitable access and experience for users across diverse demographics, languages, and abilities.
+- 17.3.3: The system shall be periodically audited for fairness and unintended harms.
+- 17.3.4: All public contributions and user recognition features (e.g., badges, achievements) shall be awarded based on transparent, merit-based criteria.
+
+#### **17.4 Security & Protection**
+
+- 17.4.1: All communication shall be encrypted via HTTPS/TLS.
+- 17.4.2: Confidential data (e.g. passwords) shall not be stored as plain-text, strong encryption/hashing algorithms shall be used (e.g. SHA-256).
+- 17.4.2: The system shall implement multi-layered access control, ensuring that users can access only the data necessary for their role.
+- 17.4.3: The system shall enforce strong authentication mechanisms (e.g., multi-factor authentication).
+- 17.4.4: The system shall delete location data upon the user's request.
+- 17.4.5: Regular security audits and penetration tests shall be conducted to assess and enhance the robustness of the platform’s security posture.
+- 17.4.6: Latest available versions of development tools (frameworks, libraries etc.) shall be used.
+- 17.4.7: _PoLP (Principle of Least Privilege)_ shall be enforced.
 
 ## Appendix
 
