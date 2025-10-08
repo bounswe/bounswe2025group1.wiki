@@ -1,7 +1,7 @@
 # Lab 3 Report
 
 ## Süleyman Tolga Acar
-
+- Contributed to Ethics and Data Protection part of SRS.
 
 ## Ahmet Ayberk Durak
 
