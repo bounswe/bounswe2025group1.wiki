@@ -14,6 +14,9 @@
 
 ## Bahadır Kuşcan
 
+- Prepared and documented [Ethics and Data Protection part of SRS](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements#17-ethics--data-protection).
+- Helped fixing the formatting of the [SRS](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements) document.
+
 ## Daghan Erdonmez
 
 ## Basak Tepe
