@@ -23,8 +23,8 @@
 ## Eymen Celikturk
 
 ## Ceylanberk Tola
--Contributed to the revision of SRS with enhancements.
--Contributed to creating requirements about garden events, and garden chats.
+- Contributed to the revision of SRS with enhancements.
+- Contributed to creating requirements about garden events, and garden chats.
 
 
 ## Şimal Güven
