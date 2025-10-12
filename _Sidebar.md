@@ -82,6 +82,7 @@
 
 - [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/9%E2%80%9022%E2%80%90Eymen%E2%80%90Celikturk)
 - [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk%E2%80%902nd-week)
+- [Week 3 (6 October - 12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%90EymenCelikturk)
 
 
 </details>
