@@ -1,0 +1,4 @@
+- Prepared and documented Ethics and Data Protection part of SRS in the lab
+- Helped fixing the formatting of the SRS document in the lab
+- Removed captcha from frontend, backend and mobile [Issue #276](https://github.com/bounswe/bounswe2025group1/issues/276)
+- Progressed in image uploading and displaying features in the backend [Issue #257](https://github.com/bounswe/bounswe2025group1/issues/257)
