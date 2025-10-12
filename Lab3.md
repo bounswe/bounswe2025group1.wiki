@@ -18,6 +18,9 @@
 - Helped fixing the formatting of the [SRS](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements) document.
 
 ## Daghan Erdonmez
+- Contributed the discussion for the SRS updates.
+- Created issues for the frontend team that covers the project until the Infrastructure Milestone. [#248](https://github.com/bounswe/bounswe2025group1/issues/248)
+- Contributed to general Project Planning tasks.
 
 ## Basak Tepe
 
