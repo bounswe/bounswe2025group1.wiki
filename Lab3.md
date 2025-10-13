@@ -36,6 +36,9 @@
 
 
 ## Şimal Güven
+- Contributed the discussion for the SRS updates.
+- Created issues for the mobile team that covers the project until the Infrastructure Milestone. 
+
 
 ## Bora Depecik
 - Contributed to the discussion of back-end related issues for the current milestone.
