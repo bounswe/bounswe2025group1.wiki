@@ -1,0 +1,2 @@
+- Contributed to the update of SRS with enhancements from the October 7 class discussions.
+- Started implementing [keyboard navigation](https://github.com/bounswe/bounswe2025group1/issues/256). (Unfortunately this will be continued after our [Cleanup PR](https://github.com/bounswe/bounswe2025group1/pull/286))
