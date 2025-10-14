@@ -1,0 +1,4 @@
+- Contributed to the update of SRS with enhancements from the October 7 class discussions.
+- Started implementing [accessibility and responsivity design enhancements](https://github.com/bounswe/bounswe2025group1/issues/263). 
+- Opened mobile implementation issues to have a project plan until infrastructure milestone: [245](https://github.com/bounswe/bounswe2025group1/pull/275) ,[263](https://github.com/bounswe/bounswe2025group1/pull/275) ,[265](https://github.com/bounswe/bounswe2025group1/pull/275) ,[266](https://github.com/bounswe/bounswe2025group1/pull/275)
+- Reviewed PR [notifications backend](https://github.com/bounswe/bounswe2025group1/pull/275).
