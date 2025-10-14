@@ -123,6 +123,7 @@
 - [Lab 1 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab1)
 - [Lab 2 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab2)
 - [Lab 3 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab3)
+- [Lab 4 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-4)
 
 ## 📁 Project
 
