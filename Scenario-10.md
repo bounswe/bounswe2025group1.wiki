@@ -4,7 +4,7 @@
 
 ## User Persona
 
-**Mestan Arabacı (58)** is a retired school teacher and gardening enthusiast from Eskişehir, Yenikent. She decided to use her retirement pension to buy a hobby garden. However, she does not feel she can do enough for the garden, and she thinks she could use some help and some company in the garden. Therefore, she decided to use the Community Garden Planner app to find new people to join her in garden tasks.
+- **Mestan Arabacı (58)** is a retired school teacher and gardening enthusiast from Eskişehir, Yenikent. She decided to use her retirement pension to buy a hobby garden. However, she does not feel she can do enough for the garden, and she thinks she could use some help and some company in the garden. Therefore, she decided to use the Community Garden Planner app to find new people to join her in garden tasks.
 ---
 
 ## Pre-Conditions
@@ -35,10 +35,11 @@
 ## Dependencies
 
 - User Management (FR 1.2 – 1.4)
-- Role-Based Access Control – Member & Manager Roles (FR 7.1.4.4, 7.2.1.1 – 7.2.1.3) 
-- Community Forum Module (FR 5.1 – 5.2, 5.6)
-- Task Assignment Module (FR 2.1 – 2.8)
-
+- Role-Based Access Control – Garden Member & Manager Roles (FR 7.1.4.2, 7.1.4.4, 7.2.1.1 – 7.2.1.3) 
+- Community Forum Module (FR 5.1)
+- Task Assignment & Tracking (FR 2.1 – 2.8)
+- Notification System (FR 6.1 , 7.1.4.9)
+- Accessibility & Inclusive Design (FR 13.5, 14.2 – 14.5)
 
 ---
 
