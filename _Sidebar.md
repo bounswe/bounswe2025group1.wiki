@@ -143,6 +143,7 @@
 - [Scenario 8](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-8)
 - [Scenario 9](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-9)
 - [Scenario 10](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-10)
+- [Scenario 11](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-11)
 
 ### Design
 - [Class Diagram](https://github.com/bounswe/bounswe2025group1/wiki/Class-Diagram)
