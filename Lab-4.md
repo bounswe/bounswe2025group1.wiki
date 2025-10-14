@@ -5,6 +5,8 @@
 ## Ahmet Ayberk Durak
 
 ## Fatih Demir
+- Contributed to demo planning.
+- Merged and reviewed open PR's about back-end.
 
 ## Bahadır Kuşcan
 - Looked for deployment solutions for the project
