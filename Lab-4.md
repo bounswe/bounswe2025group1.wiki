@@ -7,6 +7,9 @@
 ## Fatih Demir
 
 ## Bahadır Kuşcan
+- Looked for deployment solutions for the project
+- Set up the environment and tested the deployment of the project on GCP
+- Set up a domain for the project
 
 ## Daghan Erdonmez
 - Took [meeting notes](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-Notes-7).
