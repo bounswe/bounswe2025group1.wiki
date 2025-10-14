@@ -2,6 +2,9 @@
 
 ## Süleyman Tolga Acar
 
+- Contributed to deployment of the project on GCP.
+- Contributed to demo planning.
+
 ## Ahmet Ayberk Durak
 
 ## Fatih Demir

@@ -24,3 +24,6 @@ Spring Boot, React, Node.js, Material-UI, Pandas, NumPy, Matplotlib, Scikit-lear
 ## **Weekly Effort Report**  
 
 - [Week 1 (09/22 - 09/28)](https://github.com/bounswe/bounswe2025group1/wiki/09-22-SuleymanTolgaAcar)
+- [Week 2 (09/29 - 10/05)](https://github.com/bounswe/bounswe2025group1/wiki/09-29-SuleymanTolgaAcar)
+- [Week 3 (10/06 - 10/12)](https://github.com/bounswe/bounswe2025group1/wiki/10-06-SuleymanTolgaAcar)
+- [Week 4 (10/13 - 10/19)](https://github.com/bounswe/bounswe2025group1/wiki/10-13-SuleymanTolgaAcar)
