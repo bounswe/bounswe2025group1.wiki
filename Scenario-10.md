@@ -1,91 +1,44 @@
-## Scenario: Personalized Notifications for Gardening Tasks, Weather Alerts, and Community Interactions
+## Scenario: Garden Creation, Gardening Tasks, and Garden Interactions
 
 ---
 
 ## User Persona
 
-**Emma Davis (28)** is a school teacher and community gardening enthusiast from Portland, Oregon. She volunteers at a local urban garden. With her limited free time, Emma relies on the platform to stay informed about urgent gardening matters and prefers minimal, high-priority notifications.
-
+**Mestan Arabacı (58)** is a retired school teacher and gardening enthusiast from Eskişehir, Yenikent. She decided to use her retirement pension to buy a hobby garden. However, she does not feel she can do enough for the garden, and she thinks she could use some help and some company in the garden. Therefore, she decided to use the Community Garden Planner app to find new people to join her in garden tasks.
 ---
 
 ## Pre-Conditions
 
-- Emma is a registered **Member** of the platform.
-- She has access to the **Settings** section and **Notification Preferences**.
-- The system is integrated with a real-time weather API.
-- Forum and task assignment features are enabled.
-
+- Mestan is a registered **Member** of the platform.
+- Mestan is logged in. 
 ---
 
 ## Scenario Steps
 
-1. Emma logs into the **Community Garden Planner** platform.
-2. She navigates to the **Settings** section and selects **Notification Preferences**.
-3. She customizes her notification preferences as follows (FR 6.2):
-
-   **Email Notifications**:
-   - ✅ Urgent Gardening Tasks  
-   - ✅ Severe Weather Alerts  
-   - ❌ General Gardening Updates  
-   - ✅ Replies to Forum Discussions  
-
-   **In-App Notifications**:
-   - ✅ All Gardening Task Updates  
-   - ✅ Weather Alerts  
-   - ✅ Forum Activity  
-
-4. Emma saves her preferences.
+1. Mestan logs into the **Community Garden Planner** platform.
+2. She navigates to the **Gardens** section and clicks **Add Garden**.
+3. She enters her garden information (name, description, location) and uploads a picture.
+4. She navigates to the **Forum** section and creates a post about her new garden.
+5. After a while, a few people see the post about the garden and join.
+6. Then, she decides to create a watering task for one of the workers.
 
 ---
-
-### Notification Triggers & Actions
-
-5. **Extreme Weather Alert**  
-   Three days later, a frost warning is issued in Portland. The system detects the weather condition via the integrated weather API (FR 4.2, FR 6.1).  
-   - Emma receives an **email notification**:  
-     > *"Frost Alert! Temperature is expected to drop below freezing tonight. Protect your plants with covers."*  
-   - She logs into the platform and creates a new **task** to cover the plants in the garden.
-
-6. **Urgent Gardening Task**  
-   The next morning, a garden administrator assigns a **pest control** task requiring immediate attention (FR 2.1, FR 6.1).  
-   - Emma receives an **email notification**:  
-     > *"Urgent Gardening Task: Pest infestation detected in the vegetable bed. Please check and take necessary actions."*  
-   - She goes to the garden and helps other volunteers address the issue.
-
-7. **Forum Discussion Update**  
-   Later that day, Emma receives a **reply to her forum post** titled *"Best organic pesticides for community gardens"* (FR 5.2).  
-   - She receives an **email notification**:  
-     > *"You have a new reply on your forum post: 'Best organic pesticides for community gardens'"*  
-   - Emma logs in to review the advice and engages with the commenter.
-
-8. **Adjusting Notification Preferences**  
-   A week later, Emma decides that she no longer wants **email notifications** for forum replies but wants to keep receiving them **in-app**.  
-   - She updates her notification preferences accordingly (FR 6.2).
-
----
-
 ## Post-Conditions
 
-- Emma successfully received only the alerts most relevant to her.
-- She was able to act quickly on frost and pest alerts.
-- Her participation in the community remained strong via the forum.
-- She customized her preferences to better suit her schedule.
+- Mestan’s new garden has been created and is visible in the Gardens section.
+- The forum post about her garden is visible.
+- New members who saw the post have joined the garden and appear under Garden Members.
+- Mestan has created a watering task and assigned it to a worker, which is now listed under the garden’s Tasks tab.
+- System reflects correct ownership and permissions, ensuring Mestan can manage tasks and members for her garden.
 
----
-
-## Alternate Flows
-
-- If Emma forgets to save her notification preferences, the system retains the previous settings and notifies her.
-- If email delivery fails, in-app notifications still appear in her dashboard.
-
----
 
 ## Dependencies
 
-- Notification System (FR 6.1, FR 6.2)  
-- Weather-Based Reminder System (FR 4.2)  
-- Forum Module (FR 5.1 – 5.2)  
+- User Management (FR 1.2 – 1.4)
+- Role-Based Access Control – Member & Manager Roles (FR 7.1.4.4, 7.2.1.1 – 7.2.1.3) 
+- Community Forum Module (FR 5.1 – 5.2, 5.6)
 - Task Assignment Module (FR 2.1 – 2.8)
+
 
 ---
 
@@ -93,3 +46,5 @@
 |---------|------------------|-------------|------------------|--------------|
 | 1.0     | Burak Altunay  | 05.03.2025  | Ceylanberk Tola | 06.03.2025   |
 | 2.0     | Ceylanberk Tola  | 27.03.2025  | Burak Altunay  | 03.04.2025   |
+| 3.0     | Başak Tepe | 14.10.2025  | Ceylanberk Tola  | 14.10.2025  |
+
