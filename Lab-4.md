@@ -20,5 +20,7 @@
 ## Ceylanberk Tola
 
 ## Şimal Güven
-
+- Created [Scenario 11](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-11)
+- Reviewed [meeting notes](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-Notes-7).
+- Discussed further mobile team implementation steps until milestone 1 demo. 
 ## Bora Depecik
