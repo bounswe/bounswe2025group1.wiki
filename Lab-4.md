@@ -22,6 +22,8 @@
 - Contributed to the scenario updates.
 
 ## Basak Tepe
+- Contributed to demo planning.
+- Rewrote [Scenario 10](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-10)
 
 ## Eymen Celikturk
 
