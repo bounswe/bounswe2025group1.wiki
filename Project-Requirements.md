@@ -238,7 +238,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 ### 14. Inclusive Design
 
 - **14.1**: The system shall support a broad range of assistive technologies, including but not limited to screen readers, voice control interfaces, and full keyboard-only navigation, to ensure accessibility for users with diverse abilities.  
-- **14.2**: The system shall implement **location picker components** for address inputs to enhance user experience and improve accessibility for users with motor or cognitive impairments.  
+- **14.2**: T The system shall support a map for addresses to enhance user experience and improve accessibility.
 - **14.3**: The system shall provide configurable **user accessibility preferences**, including options to adjust font size, color contrast, and interface language.  
 - **14.4**: The system shall offer multiple **theme options** (light mode, dark mode, and a high-contrast accessibility mode), allowing users to select a display that best suits their visual needs.  
 - **14.5**: The system shall support the inclusion and display of images within garden pages and forum posts to facilitate problem-solving, improve content discoverability, and reduce language barriers.  
