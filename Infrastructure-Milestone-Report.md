@@ -1,17 +1,49 @@
-(Following is the last years template)
+# Group 1 - Customer Milestone 1 Report
 
-# Group 1 - Milestone Report
 ## 1. Executive Summary
-###  1.1. Summary of project and overall status
-###  1.2. List of the status of deliverables
-###  1.3. Decisions and choices 
-###  1.4. Challenges
+### 1.1. Summary of Project and Current Status
+### 1.2. Planned Changes and Next Steps
+### 1.3. Summary of Customer Feedback and Reflections
+### 1.4. List and Status of All Project Deliverables
+### 1.5. Evaluation of Deliverables and Impact on Project Plan
+### 1.6. Key Decisions and Design Choices
+### 1.7. Challenges Encountered
 
-## 2. Project Plan 
+## 2. Project Plan
+### 2.1. Overview of Current Project Plan
+### 2.2. Adjustments Made After Feedback
+### 2.3. Upcoming Milestone Goals
 
-## 3. Implementation Details + Contribution Table
-### Frontend Implementation
-### Backend Implementation
-### Mobile Implementation
+## 3. Evaluation of Tools and Processes
+### 3.1. Development Process and Workflow
+### 3.2. Communication Plan
+### 3.3. Git Policies and Branching Strategy
+### 3.4. Issue Tracking and Documentation Practices
+### 3.5. Reflections on Team Collaboration and Management
 
-## 4. Evaluation of Tools and Processes
+## 4. Implementation Details
+### 4.1. Overview of Implemented Requirements
+### 4.2. Frontend Implementation
+### 4.3. Backend Implementation
+### 4.4. Mobile Implementation
+### 4.5. Deployment and Containerization
+### 4.6. Testing and Quality Assurance
+
+## 5. Requirements Covered in This Milestone
+### 5.1. Functional Requirements Addressed
+### 5.2. Non-Functional Requirements Addressed
+### 5.3. Pending Requirements and Planned Coverage
+
+## 6. Individual Contributions
+
+## 8. Pre-Release Version Information
+### 8.1. Release Details
+
+### 8.2. Deployment and Build Instructions
+
+### 8.3. Links
+- [Revised SRS](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements)  
+- Revised Design (UML)  
+- [Project Plan](https://github.com/orgs/bounswe/projects/119/views/6)  
+- [Weekly Reports and Meeting Notes](https://github.com/bounswe/bounswe2025group1/wiki#-meeting-reports)  
+- Source Code Repository  
