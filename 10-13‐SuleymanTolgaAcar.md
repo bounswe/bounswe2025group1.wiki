@@ -1,0 +1,6 @@
+- Improved frontend error handling by displaying user-friendly messages for failed API requests #297, #300
+- Fixed backend database migration issue #296, #299
+- Fixed HTTPS configuration bug when running the application in local environment #325
+- Fixed image count issue in PR #322, [commit](https://github.com/bounswe/bounswe2025group1/pull/322/commits/3ae2a56bc05f5e42b776acb87de757bb8e0780ab)
+- Reviewed and merged PR related to uploading images for gardens and forum #322
+- Reviewed and merged PR related to frontend forum visibility for guests #323
