@@ -1,7 +1,7 @@
 ### Work Done:
 
 - Implement mobile tasks  [PR #273](https://github.com/bounswe/bounswe2025group1/pull/273) , [PR #272](https://github.com/bounswe/bounswe2025group1/pull/272), [PR #266](https://github.com/bounswe/bounswe2025group1/pulls?q=is%3Apr+is%3Aclosed)
-- Implemented language selection option for web app (tr/en). [Related PR](https://github.com/bounswe/bounswe2025group1/pull/274)
+- Implemented language selection option for mobile app (tr/en). [Related PR](https://github.com/bounswe/bounswe2025group1/pull/274)
 - Mobile Team meeting [Issue](https://github.com/bounswe/bounswe2025group1/issues/288)
 
 
