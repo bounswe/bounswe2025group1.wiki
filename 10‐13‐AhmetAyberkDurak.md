@@ -1,0 +1,1 @@
+- Implemented image uploading for gardens (garden gallery and garden cover image). [#263](https://github.com/bounswe/bounswe2025group1/issues/263)
