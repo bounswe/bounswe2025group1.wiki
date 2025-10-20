@@ -6,6 +6,8 @@
 - Contributed to demo planning.
 
 ## Ahmet Ayberk Durak
+- Contributed to [Scenario 11](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-11)
+- Discussed further mobile team implementation steps until milestone 1 demo. 
 
 ## Fatih Demir
 - Contributed to demo planning.
