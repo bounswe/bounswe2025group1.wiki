@@ -28,6 +28,8 @@
 ## Eymen Celikturk
 
 ## Ceylanberk Tola
+- Contributed to plan demo session.
+- Contributed to the updated scenarios
 
 ## Şimal Güven
 - Created [Scenario 11](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-11)
