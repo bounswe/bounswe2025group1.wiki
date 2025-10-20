@@ -1,1 +1,1 @@
-- Contributed to the planning of mobile side of the application, and creation of the mobile related issues. [#263](https://github.com/bounswe/bounswe2025group1/issues/263)
+- Contributed to the planning of mobile side of the application, and creation of the mobile related issues. [#265](https://github.com/bounswe/bounswe2025group1/issues/265)
