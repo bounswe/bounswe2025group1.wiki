@@ -1,0 +1,11 @@
+- Looked for deployment solutions for the project in the lab
+- Set up the environment and tested the deployment of the project on GCP in the lab
+- Set up a domain for the project in the lab
+- Finalized backend side of the image uploading/retrieval features in gardens, posts and comments [Issue #257](https://github.com/bounswe/bounswe2025group1/issues/257), [PR #303](https://github.com/bounswe/bounswe2025group1/pull/303)
+- Prepared the app for HTTPS connection and issued an SSL certificate for the app, which included debugging [Issue #298](https://github.com/bounswe/bounswe2025group1/issues/298), [PR #306](https://github.com/bounswe/bounswe2025group1/pull/306)
+- Configured the environment in GCP and successfully deployed the app, which included debugging and finding solutions like reverse proxying for backend [Issue #264](https://github.com/bounswe/bounswe2025group1/issues/264)
+- Performed a comprehensive manual test for detecting any bugs on the web application, reported 12 bugs and created issues (Issues #309 to #320) for them [Issue #301](https://github.com/bounswe/bounswe2025group1/issues/301)
+- Fixed a backend bug which allowed multiple users to register with the same email [Issue #311](https://github.com/bounswe/bounswe2025group1/issues/311), [PR #324](https://github.com/bounswe/bounswe2025group1/pull/324)
+- Fixed a backend and frontend bug which caused reset password functionality to fail [Issue #320](https://github.com/bounswe/bounswe2025group1/issues/320), [PR #324](https://github.com/bounswe/bounswe2025group1/pull/324)
+- Reviewed and tested [PR #322](https://github.com/bounswe/bounswe2025group1/pull/322), gave feedback on bugs and ensured correct implementation
+- Updated the deployed project to include newly implemented features/bug fixes multiple times
