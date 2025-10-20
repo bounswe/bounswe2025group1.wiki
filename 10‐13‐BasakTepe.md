@@ -1,1 +1,3 @@
-Contributions here
+- Implemented location picker components. ( issue #295, PR )
+- Implemented keyboard navigability of the website. ( issue 256, PR )
+- Helped Dağhan with the implementation of dark & high contrast themes. ( issue 255, PR )
