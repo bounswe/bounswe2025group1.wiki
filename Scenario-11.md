@@ -22,9 +22,9 @@
 1.	Elif opens the Community Garden Planner mobile application on her phone.
 2.	On the homepage, she notices that some buttons and text are hard to distinguish due to low color contrast.
 3.	She enables High Contrast Mode.
-4.	Elif rotates her phone to landscape mode while still in the Forum section.
+4.	Elif navigates to the garden page and uploads an image to her garden.
 5.	Elif navigates to the Forum feed to find gardening advice but wants to filter the posts.
-6.	She taps the Filter option and selects “Show only posts from gardens in which I am a member of”.
+6.	She taps the Filter option and selects “Show only posts from gardens in which I am a member of.
 7.	Now the forum shows only posts from people Elif shares gardens with.
 8. 	She writes a forum reply thanking another user for sharing a composting guide she found useful.
 
@@ -43,6 +43,7 @@
 
 - Accessibility Module (FR 13.3, 13.4, 13.8)
 - Forum Feed Filtering (FR 1.6)
+- Inclusive Design (FR 14.5)
 - Internationalization & Localization (FR 16.1.1)
 
 ---
@@ -50,4 +51,4 @@
 | Version | Created By       | Create Date | Reviewer         | Review Date  |
 |---------|------------------|-------------|------------------|--------------|
 | 1.0     | Simal Guven  | 14.10.2025  |  |    |
-
+| 2.0     | Simal Guven  | 20.10.2025  |  |    |
