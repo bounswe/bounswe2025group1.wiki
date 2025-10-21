@@ -4,37 +4,36 @@
 
 ## User Persona
 
-- **Mestan Arabacı (58)** is a retired school teacher and gardening enthusiast from Eskişehir, Yenikent. She decided to use her retirement pension to buy a hobby garden. However, she does not feel she can do enough for the garden, and she thinks she could use some help and some company in the garden. Therefore, she decided to use the Community Garden Planner app to find new people to join her in garden tasks. She only speaks Turkish and has a laptop with a small screen, and she sometimes experiences migraines.
+- **Tansel Arabacı (58)** is a retired school teacher and gardening enthusiast from Eskişehir, Yenikent. She decided to use her retirement pension to buy a hobby garden. However, she does not feel she can do enough for the garden, and she thinks she could use some help and some company in the garden. Therefore, she decided to use the Community Garden Planner app to find new people to join her in garden tasks. She only speaks Turkish and has a laptop with a small screen, and she sometimes experiences migraines.
 ---
 
 ## Pre-Conditions
 
-- Mestan is a registered **Member** of the platform.
-- Mestan is logged in. 
+- Tansel is a registered **Member** of the platform.
+- Tansel is logged in. 
 ---
 
 ## Scenario Steps
 
-1. Mestan changes the default language to Turkish.
-2. Mestan logs into the **Community Garden Planner** platform.
-3. Mestan changes the application theme to dark.
-2. She navigates to the **Gardens** section and clicks **Add Garden**.
-3. She enters her garden information (name, description, location) and uploads a picture.
-4. She navigates to the **Forum** section and creates a post about her new garden.
+1. Tansel changes the default language to Turkish.
+2. Tansel logs into the **Community Garden Planner** platform.
+3. Tansel changes the application theme to dark.
+2. He navigates to the **Gardens** section and clicks **Add Garden**.
+3. He enters her garden information (name, description, location) and uploads a picture.
+4. He navigates to the **Forum** section and creates a post about his new garden.
 5. After a while, a few people see the post about the garden and join.
-6. Then, she decides to create a watering task for one of the workers.
+6. Then, he decides to create a watering task for one of the workers.
 
 ---
 ## Post-Conditions
 
 - The application language is Turkish.
-- Mestan’s new garden has been created and is visible in the Gardens section.
+- Tansel’s new garden has been created and is visible in the Gardens section.
 - The website theme is switched to dark. 
-- The forum post about her garden is visible.
+- The forum post about his garden is visible.
 - New members who saw the post have joined the garden and appear under Garden Members.
-- Mestan has created a watering task and assigned it to a worker, which is now listed under the garden’s Tasks tab.
-- System reflects correct ownership and permissions, ensuring Mestan can manage tasks and members for her garden.
-- Badges are granted (welcome, first garden, first forum post) to Mestan after her use case of the app. 
+- Tansel has created a watering task and assigned it to a worker, which is now listed under the garden’s Tasks tab.
+- System reflects correct ownership and permissions, ensuring Tansel can manage tasks and members for his garden.
 
 ## Dependencies
 
