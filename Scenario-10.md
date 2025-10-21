@@ -4,7 +4,7 @@
 
 ## User Persona
 
-- **Tansel Arabacı (58)** is a retired school teacher and gardening enthusiast from Eskişehir, Yenikent. He decided to use his retirement pension to buy a hobby garden. However, he does not feel he can do enough for the garden, and he thinks he could use some help and some company in the garden. Therefore, he decided to use the Community Garden Planner app to find new people to join his in garden tasks. He only speaks Turkish and has a laptop with a small screen, and he sometimes experiences migraines.
+- **Tansel Arabacı (58)** is a retired school teacher and gardening enthusiast from İstanbul / Kadıköy. He decided to use his retirement pension to buy a hobby garden. However, he does not feel he can do enough for the garden, and he thinks he could use some help and some company in the garden. Therefore, he decided to use the Community Garden Planner app to find new people to join his in garden tasks. He only speaks Turkish and has a laptop with a small screen, and he sometimes experiences migraines.
 ---
 
 ## Pre-Conditions
