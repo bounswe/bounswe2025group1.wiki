@@ -87,6 +87,16 @@ Overall, customers expressed satisfaction with the initial version of the projec
 
 ### 4.2. Frontend Implementation
 ### 4.3. Backend Implementation
+The backend was built using Django Rest Framework (DRF), providing a robust API with a clear Model-View-Serializer architecture. The Django ORM abstracts all interactions with our PostgreSQL database, improving maintainability and security by removing raw SQL.
+
+#### Key Architectural Features
+
+* **Serializers and Migrations:** We used DRF Serializers for secure data validation and conversion between model instances and JSON. Django's built-in Migration system was used to safely manage all database schema changes.
+
+* **Query Performance and Scalability:** To ensure high performance and prevent server overload, the backend was built around key Django principles.
+    1.  **Lazy QuerySet Evaluation:** Queries are only executed when data is required, allowing us to build complex, filtered queries efficiently.
+
+* **Tooling:** The combination of DRF, PostgreSQL, and the Django ORM proved highly effective, providing rapid development, built-in security, and the relational data integrity required for the application.
 ### 4.4. Mobile Implementation
 ### 4.5. Deployment and Containerization
 ### 4.6. Testing and Quality Assurance
