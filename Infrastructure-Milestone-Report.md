@@ -59,6 +59,15 @@ Community Garden Planner is an inclusive and accessible mobile and web platform 
 
 ## 4. Implementation Details
 ### 4.1. Overview of Implemented Requirements
+
+**Core Features Covered:**
+- **User Management**: Registration, authentication, profile management, user following
+- **Garden Management**: Garden creation, membership management, role-based access
+- **Task Management**: Task creation, assignment, tracking, and status updates
+- **Forum System**: Community discussions, post creation, commenting, moderation
+- **Weather Integration**: Location-based weather data
+- **Accessibility Features**: WCAG 2.1 AA compliance, theme support, keyboard navigation
+
 ### 4.2. Frontend Implementation
 ### 4.3. Backend Implementation
 ### 4.4. Mobile Implementation
