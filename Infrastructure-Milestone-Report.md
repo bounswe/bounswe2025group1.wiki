@@ -41,6 +41,21 @@ Community Garden Planner is an inclusive and accessible mobile and web platform 
 ### 3.4. Issue Tracking and Documentation Practices
 
 ### 3.5. Reflections on Team Collaboration and Management
+**Strengths:**
+- Clearer role distribution compared to CMPE352; responsibilities are better defined.
+- Regular communication through weekly Tuesday lab meetings.
+- Improved quality focus — less reliance on LLM-generated content.
+- Supportive and approachable team environment.
+
+**Areas for Improvement:**
+- Cross-platform coordination between web and mobile needs more alignment.
+- Progress tracking is limited; it’s hard to see who’s stuck or advancing.
+- Team members should internalize the project more and show ownership.
+
+**Suggestions:**
+- Schedule short syncs between web and mobile teams to ensure consistent design and logic.
+- Use issues, the roadmap and the kanban board effectively.
+- Genuinely discuss motivations, how invested we are, and the amount of work we can individually put into shared direction. Expecting the same level of work from everyone is unrealistic, but transparency can make collaboration fairer and smoother.
 
 ## 4. Implementation Details
 ### 4.1. Overview of Implemented Requirements
