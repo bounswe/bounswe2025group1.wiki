@@ -2,9 +2,14 @@
 
 ## 1. Executive Summary
 ### 1.1. Summary of Project and Current Status
+Community Garden Planner is an inclusive and accessible mobile and web platform that helps communities to coordinate the care of shared gardens. The project has completed its first milestone with progress across three platforms: web frontend, backend API, and mobile application.
+
 ### 1.2. Planned Changes and Next Steps
+
 ### 1.3. Summary of Customer Feedback and Reflections
+
 ### 1.4. List and Status of All Project Deliverables
+
 ### 1.5. Evaluation of Deliverables and Impact on Project Plan
 ### 1.6. Key Decisions and Design Choices
 ### 1.7. Challenges Encountered
