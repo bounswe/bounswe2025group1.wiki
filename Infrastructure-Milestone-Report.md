@@ -22,8 +22,24 @@ Community Garden Planner is an inclusive and accessible mobile and web platform 
 ## 3. Evaluation of Tools and Processes
 ### 3.1. Development Process and Workflow
 ### 3.2. Communication Plan
+**Regular Meetings:**
+- **Weekly Team Meetings**: Tuesday lab sessions for planning
+- **Additional Online Meetings**: Thursday Google Meet sessions
+- **Platform-Specific Meetings**: Backend, frontend, and mobile team meetings
+
+**Communication Channels:**
+- **GitHub Issues**: Primary task and bug tracking
+- **WhatsApp**: Real-time communication and quick questions
+
 ### 3.3. Git Policies and Branching Strategy
+**Branching Strategy:**
+- **Main Branch**: Stable production code, milestone-only merges
+- **Dev Branch**: Integration branch for feature development
+- **Feature Branches**: `feature/<feature-description>` for new features
+- **Bugfix Branches**: `bugfix/<issue-description>` for bug fixes
+
 ### 3.4. Issue Tracking and Documentation Practices
+
 ### 3.5. Reflections on Team Collaboration and Management
 
 ## 4. Implementation Details
