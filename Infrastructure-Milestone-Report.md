@@ -7,6 +7,12 @@ Community Garden Planner is an inclusive and accessible mobile and web platform 
 ### 1.2. Planned Changes and Next Steps
 
 ### 1.3. Summary of Customer Feedback and Reflections
+Overall, customers expressed satisfaction with the initial version of the project. Their main suggestions for improvement include:
+
+* Introducing a notification system, particularly for urgent garden tasks.
+* Enabling users to discuss the timing of tasks within the app.
+* Adding a geolocation feature.
+* Implementing a “Gardens Near Me” feature to help users discover nearby community gardens.
 
 ### 1.4. List and Status of All Project Deliverables
 
