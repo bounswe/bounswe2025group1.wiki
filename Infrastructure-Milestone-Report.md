@@ -15,7 +15,6 @@ Overall, customers expressed satisfaction with the initial version of the projec
 * Implementing a “Gardens Near Me” feature to help users discover nearby community gardens.
 
 ### 1.4. List and Status of All Project Deliverables
-### 1.4. List and Status of All Project Deliverables
 
 | Deliverable | Description / Link |
 |--------------|--------------------|
