@@ -15,6 +15,18 @@ Overall, customers expressed satisfaction with the initial version of the projec
 * Implementing a “Gardens Near Me” feature to help users discover nearby community gardens.
 
 ### 1.4. List and Status of All Project Deliverables
+### 1.4. List and Status of All Project Deliverables
+
+| Deliverable | Description / Link |
+|--------------|--------------------|
+| **Revised Software Requirements Specification (SRS)** | [SRS](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements) |
+| **Revised Software Design (UML Diagrams)** | [UML Diagram](https://github.com/bounswe/bounswe2025group1/wiki/Class-Diagram) |
+| **Team Development Policies** | Communication plan, Git development policies (e.g., branching, committing): [Communication Plan](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report#32-communication-plan) |
+| **Project Plan** | [Project Plan](https://github.com/orgs/bounswe/projects/119) |
+| **Weekly Reports and Meeting Notes** | [Meeting Reports](https://github.com/bounswe/bounswe2025group1/wiki#-meeting-reports) |
+| **Milestone Review** | [Infrastructure Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report) |
+| **Individual Contributions** | [Individual Contributions](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report#6-individual-contributions) |
+| **Pre-release Version of Software** | [Release Tag](https://github.com/bounswe/bounswe2025group1/releases/tag/customer-milestone-1_cmpe451-fall2025) |
 
 ### 1.5. Evaluation of Deliverables and Impact on Project Plan
 ### 1.6. Key Decisions and Design Choices
