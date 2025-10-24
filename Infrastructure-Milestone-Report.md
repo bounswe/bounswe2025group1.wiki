@@ -5,6 +5,9 @@
 Community Garden Planner is an inclusive and accessible mobile and web platform that helps communities to coordinate the care of shared gardens. The project has completed its first milestone with progress across three platforms: web frontend, backend API, and mobile application.
 
 ### 1.2. Planned Changes and Next Steps
+- Implementing a notification system
+- Implementing a reporting system
+- Introducing badges to support community interactions
 
 ### 1.3. Summary of Customer Feedback and Reflections
 Overall, customers expressed satisfaction with the initial version of the project. Their main suggestions for improvement include:
