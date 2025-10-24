@@ -31,6 +31,11 @@ Overall, customers expressed satisfaction with the initial version of the projec
 | **Pre-release Version of Software** | [Release Tag](https://github.com/bounswe/bounswe2025group1/releases/tag/customer-milestone-1_cmpe451-fall2025) |
 
 ### 1.5. Evaluation of Deliverables and Impact on Project Plan
+
+All major deliverables for this milestone have been successfully completed and reviewed, meeting the expected functionality and quality standards. The **backend API, web frontend, and mobile application** have reached a stable and functional stage, allowing for integrated testing across all platforms. Documentation deliverables, such as the **SRS, UML diagrams**, and **team policies**, have been revised to reflect the current implementation details and workflow practices.
+
+The documentation deliverables will be reviewed and updated if necessary based on the feedback from customers
+
 ### 1.6. Key Decisions and Design Choices
 ### 1.7. Challenges Encountered
 
