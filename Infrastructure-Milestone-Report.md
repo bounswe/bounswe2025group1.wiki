@@ -307,30 +307,31 @@ All major deliverables for this milestone have been successfully completed and r
 
 - Main contributions: My contributions to Customer Milestone 1 included implementing critical profile and task management features in both frontend and backend, fixing numerous bugs affecting user experience and functionality, improving error handling across the application, setting up code quality tools (ESLint and Prettier), and contributing to project documentation including the SRS Ethics & Data Protection section and milestone report. I also performed comprehensive testing, generated test data for production, and participated in milestone presentation preparation and delivery.
 
-- Code-related significant issues:
-  - Profile Feature Enhancement (#284): Improved profile feature in backend by adding user gardens, followers, following and is following endpoints. PR #285
-  - Task Management Features (#286): Added endpoints to fetch user's tasks or gardens, and to update an existing task in backend; implemented drag and drop functionality to update task status in frontend. PR #286
-  - Profile Page Bug Fixes (#278): Fixed follow feature and gardens list bugs in profile page. PR #286
-  - Task Status Display Fix (#279): Fixed incorrect display and functionality of task status in frontend. PR #286
-  - Tasks Page Bug Fix (#280): Fixed the overlapping display of tasks bug in tasks page. PR #286
-  - Task Acceptance Feature (#281): Added functionality to accept or decline a task in frontend. PR #286
-  - Homepage Tasks Widget Fix (#282): Fixed the incorrect display of tasks widget in homepage. PR #286
-  - Error Handling Improvements (#297): Improved frontend error handling by displaying user-friendly messages for failed API requests. PR #300
-  - Database Migration Fix (#296): Fixed backend database migration issue. PR #299
-  - HTTPS Configuration Fix (#325): Fixed HTTPS configuration bug when running the application in local environment. PR #325
-  - Image Count Bug Fix (#322): Fixed image count issue. [commit](https://github.com/bounswe/bounswe2025group1/pull/322/commits/3ae2a56bc05f5e42b776acb87de757bb8e0780ab)
-  - Code Quality Setup (#283): Updated frontend dependencies, setup and ran ESLint and Prettier, cleaned up unnecessary config files, implemented a better looking scrollbar. PR #286
+- **Code-related significant issues:**
+  - **Profile Feature Enhancement** ([#284](https://github.com/bounswe/bounswe2025group1/issues/284)): Improved profile feature in backend by adding user gardens, followers, following and is following endpoints. [PR #285](https://github.com/bounswe/bounswe2025group1/pull/285)
+  - **Task Management Features** ([#286](https://github.com/bounswe/bounswe2025group1/issues/286)): Added endpoints to fetch user's tasks or gardens, and to update an existing task in backend; implemented drag and drop functionality to update task status in frontend. [PR #286](https://github.com/bounswe/bounswe2025group1/pull/286)
+  - **Profile Page Bug Fixes** ([#278](https://github.com/bounswe/bounswe2025group1/issues/278)): Fixed follow feature and gardens list bugs in profile page. [PR #286](https://github.com/bounswe/bounswe2025group1/pull/286)
+  - **Task Status Display Fix** ([#279](https://github.com/bounswe/bounswe2025group1/issues/279)): Fixed incorrect display and functionality of task status in frontend. [PR #286](https://github.com/bounswe/bounswe2025group1/pull/286)
+  - **Tasks Page Bug Fix** ([#280](https://github.com/bounswe/bounswe2025group1/issues/280)): Fixed the overlapping display of tasks bug in tasks page. [PR #286](https://github.com/bounswe/bounswe2025group1/pull/286)
+  - **Task Acceptance Feature** ([#281](https://github.com/bounswe/bounswe2025group1/issues/281)): Added functionality to accept or decline a task in frontend. [PR #286](https://github.com/bounswe/bounswe2025group1/pull/286)
+  - **Homepage Tasks Widget Fix** ([#282](https://github.com/bounswe/bounswe2025group1/issues/282)): Fixed the incorrect display of tasks widget in homepage. [PR #286](https://github.com/bounswe/bounswe2025group1/pull/286)
+  - **Error Handling Improvements** ([#297](https://github.com/bounswe/bounswe2025group1/issues/297)): Improved frontend error handling by displaying user-friendly messages for failed API requests. [PR #300](https://github.com/bounswe/bounswe2025group1/pull/300)
+  - **Database Migration Fix** ([#296](https://github.com/bounswe/bounswe2025group1/issues/296)): Fixed backend database migration issue. [PR #299](https://github.com/bounswe/bounswe2025group1/pull/299)
+  - **HTTPS Configuration Fix** ([#325](https://github.com/bounswe/bounswe2025group1/issues/325)): Fixed HTTPS configuration bug when running the application in local environment. [PR #325](https://github.com/bounswe/bounswe2025group1/pull/325)
+  - **Image Count Bug Fix** ([#322](https://github.com/bounswe/bounswe2025group1/issues/322)): Fixed image count issue. [Commit](https://github.com/bounswe/bounswe2025group1/pull/322/commits/3ae2a56bc05f5e42b776acb87de757bb8e0780ab)
+  - **Code Quality Setup** ([#283](https://github.com/bounswe/bounswe2025group1/issues/283)): Updated frontend dependencies, setup and ran ESLint and Prettier, cleaned up unnecessary config files, implemented a better looking scrollbar. [PR #286](https://github.com/bounswe/bounswe2025group1/pull/286)
 
-- Non-code-related significant issues:
-  - Wiki Organization (#209): Moved CMPE 352 wiki pages to archive and organized wiki home page and sidebar to improve documentation accessibility and maintain project history.
-  - Contribution Guidelines (#210): Contributed to the creation of contribution guidelines document to establish clear development practices for the team.
-  - SRS Documentation: Contributed to the [Ethics and Data Protection section of the Software Requirements Specification document](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements#17-ethics--data-protection), ensuring compliance and ethical considerations are properly documented.
-  - Milestone Activities: Participated in [milestone 1](https://github.com/bounswe/bounswe2025group1/milestone/1) presentation preparation and delivery, and contributed to the Infrastructure Milestone Report.
+- **Non-code-related significant issues:**
+  - **Wiki Organization** ([#209](https://github.com/bounswe/bounswe2025group1/issues/209)): Moved CMPE 352 wiki pages to archive and organized wiki home page and sidebar to improve documentation accessibility and maintain project history.
+  - **Contribution Guidelines** ([#210](https://github.com/bounswe/bounswe2025group1/issues/210)): Contributed to the creation of contribution guidelines document to establish clear development practices for the team.
+  - **SRS Documentation:** Contributed to the [Ethics and Data Protection section of the Software Requirements Specification document](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements#17-ethics--data-protection), ensuring compliance and ethical considerations are properly documented.
+  - **Milestone Activities:** Participated in [Milestone 1](https://github.com/bounswe/bounswe2025group1/milestone/1) presentation preparation and delivery, and contributed to the Infrastructure Milestone Report.
 
-- Pull requests that you have created, merged, and reviewed:
-  - Created: #278, #279, #280, #281, #282, #283, #285, #286, #297, #299, #300, #325
-  - Reviewed and merged: #322 (Image upload for gardens and forum), #323 (Forum visibility for guests), #345 (Orphan branch fix)
-  - Conflicts: We encountered a challenging conflict during the orphan branch fix PR #345 due to an unintended push to the dev branch. This required careful analysis of the commit tree and manual resolution to ensure no critical changes were lost.
+- **Pull requests that I have created, merged, and reviewed:**
+  - **Created:** [#278](https://github.com/bounswe/bounswe2025group1/pull/278), [#279](https://github.com/bounswe/bounswe2025group1/pull/279), [#280](https://github.com/bounswe/bounswe2025group1/pull/280), [#281](https://github.com/bounswe/bounswe2025group1/pull/281), [#282](https://github.com/bounswe/bounswe2025group1/pull/282), [#283](https://github.com/bounswe/bounswe2025group1/pull/283), [#285](https://github.com/bounswe/bounswe2025group1/pull/285), [#286](https://github.com/bounswe/bounswe2025group1/pull/286), [#297](https://github.com/bounswe/bounswe2025group1/pull/297), [#299](https://github.com/bounswe/bounswe2025group1/pull/299), [#300](https://github.com/bounswe/bounswe2025group1/pull/300), [#325](https://github.com/bounswe/bounswe2025group1/pull/325)
+  - **Reviewed and merged:** [#322](https://github.com/bounswe/bounswe2025group1/pull/322) (Image upload for gardens and forum), [#323](https://github.com/bounswe/bounswe2025group1/pull/323) (Forum visibility for guests), [#345](https://github.com/bounswe/bounswe2025group1/pull/345) (Orphan branch fix)
+  - **Conflicts:** Encountered a challenging conflict during the orphan branch fix [PR #345](https://github.com/bounswe/bounswe2025group1/pull/345) due to an unintended push to the dev branch. This required careful analysis of the commit tree and manual resolution to ensure no critical changes were lost.
+
 
 - Additional information:
   - Performed comprehensive manual testing for the frontend application to ensure quality and user experience
