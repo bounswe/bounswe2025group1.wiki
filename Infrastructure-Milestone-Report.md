@@ -347,53 +347,56 @@ All major deliverables for this milestone have been successfully completed and r
 
 - Code-related significant issues: 
 
-| Issue Name | Issue Link  |
+| Issue Name | Issue Link |
 |---------------------------------|-------------------|
-| Implement high contrast, dark, light modes. | #255 | 
-| Implement / Check color contrast ratios. | #254 | 
-| Implement language and translation options. | #261 |
-| Implement multilingual accesibility | #262 |
-| [BUG] - Create Garden Screen Overflow | #310 |
-| [BUG] - Task Creation Screen Overflow | #315 |
-| [BUG] - Indefinite Loading Screens For Guests | #313 |
-| [BUG] - User's Gardens Not Displayed in Home Page | #318 |
-| [BUG] - Password Reset Not Working | #320 |
-| [BUG] - Forum Widget Content Overflow | #339 |
-| [BUG] - Profiles Are Not Reachable Through the Forum | #340 |
+| Implement high contrast, dark, light modes. | [#255](https://github.com/bounswe/bounswe2025group1/issues/255) |
+| Implement / Check color contrast ratios. | [#254](https://github.com/bounswe/bounswe2025group1/issues/254) |
+| Implement language and translation options. | [#261](https://github.com/bounswe/bounswe2025group1/issues/261) |
+| Implement multilingual accessibility | [#262](https://github.com/bounswe/bounswe2025group1/issues/262) |
+| [BUG] - Create Garden Screen Overflow | [#310](https://github.com/bounswe/bounswe2025group1/issues/310) |
+| [BUG] - Task Creation Screen Overflow | [#315](https://github.com/bounswe/bounswe2025group1/issues/315) |
+| [BUG] - Indefinite Loading Screens For Guests | [#313](https://github.com/bounswe/bounswe2025group1/issues/313) |
+| [BUG] - User's Gardens Not Displayed in Home Page | [#318](https://github.com/bounswe/bounswe2025group1/issues/318) |
+| [BUG] - Password Reset Not Working | [#320](https://github.com/bounswe/bounswe2025group1/issues/320) |
+| [BUG] - Forum Widget Content Overflow | [#339](https://github.com/bounswe/bounswe2025group1/issues/339) |
+| [BUG] - Profiles Are Not Reachable Through the Forum | [#340](https://github.com/bounswe/bounswe2025group1/issues/340) |
+
 
 
 - Non-code-related significant issues:
 
-| Issue Name / Explanation if Name is not Self Explanatory | Issue Link  |
+| Issue Name / Explanation if Name is not Self Explanatory | Issue Link |
 |---------------------------------|-------------------|
-| [DOCS] - Update the Communication Plan Wiki Page | #202 | 
-| [DOCS] - Meeting Notes 1 | #205 |
-| [DOCS] - Meeting Notes 2 | #213 |
-| [DOCS] - Write a Report on New Frontend Expectations | #215 |
-| [DOCS] - Organize weekly reports page on wiki | #216 |
-| [DOCS] - Update the requirements according to the new expectations. | #231|
-| [DOCS] - Add WoT Applicability Report to Wiki | #240 |
-| Open issues related to frontend for project planning until the first milestone. | #248 |
-| [DOCS] - Create Infrastructure Milestone Report | #291 |
+| [DOCS] - Update the Communication Plan Wiki Page | [#202](https://github.com/bounswe/bounswe2025group1/issues/202) |
+| [DOCS] - Meeting Notes 1 | [#205](https://github.com/bounswe/bounswe2025group1/issues/205) |
+| [DOCS] - Meeting Notes 2 | [#213](https://github.com/bounswe/bounswe2025group1/issues/213) |
+| [DOCS] - Write a Report on New Frontend Expectations | [#215](https://github.com/bounswe/bounswe2025group1/issues/215) |
+| [DOCS] - Organize weekly reports page on wiki | [#216](https://github.com/bounswe/bounswe2025group1/issues/216) |
+| [DOCS] - Update the requirements according to the new expectations. | [#231](https://github.com/bounswe/bounswe2025group1/issues/231) |
+| [DOCS] - Add WoT Applicability Report to Wiki | [#240](https://github.com/bounswe/bounswe2025group1/issues/240) |
+| Open issues related to frontend for project planning until the first milestone. | [#248](https://github.com/bounswe/bounswe2025group1/issues/248) |
+| [DOCS] - Create Infrastructure Milestone Report | [#291](https://github.com/bounswe/bounswe2025group1/issues/291) |
+
 
 
 - Pull requests that I have created, merged, or reviewed:
 
-| PR Name | PR Link  |
+| PR Name | PR Link |
 |---------------------------------|-------------------|
-| Simplify issue templates (bug, docs, feature) | #208 |
-| Frontend Cleanup | #286 |
-| Backend Migration Conflict Bug  | #299 |
-| Feature/keyboard navigation | #302 |
-| Feature/location picker | #304 |
-| Feature/298-https-configuration | #306 |
-| Feature/color themes  | #307 |
-| HTTPS Config Local Environment Bugfix | #325 |
-| Feature/language selection  | #326 |
-| Profile Photo Update/Delete Endpoints & UI Bug fixes | #328 |
-| Frontend/bugfix | #330 |
-| Frontend/new bugfix | #332 |
-| Forum Post Edit & Delete with Image Management | #334 |
+| Simplify issue templates (bug, docs, feature) | [#208](https://github.com/bounswe/bounswe2025group1/pull/208) |
+| Frontend Cleanup | [#286](https://github.com/bounswe/bounswe2025group1/pull/286) |
+| Backend Migration Conflict Bug | [#299](https://github.com/bounswe/bounswe2025group1/pull/299) |
+| Feature/keyboard navigation | [#302](https://github.com/bounswe/bounswe2025group1/pull/302) |
+| Feature/location picker | [#304](https://github.com/bounswe/bounswe2025group1/pull/304) |
+| Feature/298-https-configuration | [#306](https://github.com/bounswe/bounswe2025group1/pull/306) |
+| Feature/color themes | [#307](https://github.com/bounswe/bounswe2025group1/pull/307) |
+| HTTPS Config Local Environment Bugfix | [#325](https://github.com/bounswe/bounswe2025group1/pull/325) |
+| Feature/language selection | [#326](https://github.com/bounswe/bounswe2025group1/pull/326) |
+| Profile Photo Update/Delete Endpoints & UI Bug fixes | [#328](https://github.com/bounswe/bounswe2025group1/pull/328) |
+| Frontend/bugfix | [#330](https://github.com/bounswe/bounswe2025group1/pull/330) |
+| Frontend/new bugfix | [#332](https://github.com/bounswe/bounswe2025group1/pull/332) |
+| Forum Post Edit & Delete with Image Management | [#334](https://github.com/bounswe/bounswe2025group1/pull/334) |
+
 
 #### Merge Conflicts
 
@@ -510,35 +513,38 @@ I have encountered many conflicts during creating or reviewing pull requests. In
 
 | Issue Name | Issue Link |
 |------------|------------|
-| Garden and Forum Image Management  | #289, #259 |
-| Profile Photo Bug Fixes  | #328 |
-| Forum Post Edit/Delete Logic | #334 |
-| Settings Page Bug Fix | #287 |
-| Urgent Garden Image Fix | #335 |
-| Backend Profile Endpoints | #144 |
-| Forum Post Visibility Bug | #331 |
+| Garden and Forum Image Management | [#289](https://github.com/bounswe/bounswe2025group1/issues/289), [#259](https://github.com/bounswe/bounswe2025group1/issues/259) |
+| Profile Photo Bug Fixes | [#328](https://github.com/bounswe/bounswe2025group1/issues/328) |
+| Forum Post Edit/Delete Logic | [#334](https://github.com/bounswe/bounswe2025group1/issues/334) |
+| Settings Page Bug Fix | [#287](https://github.com/bounswe/bounswe2025group1/issues/287) |
+| Urgent Garden Image Fix | [#335](https://github.com/bounswe/bounswe2025group1/issues/335) |
+| Backend Profile Endpoints | [#144](https://github.com/bounswe/bounswe2025group1/issues/144) |
+| Forum Post Visibility Bug | [#331](https://github.com/bounswe/bounswe2025group1/issues/331) |
+
 
 - Non-code-related significant issues:
 
 | Issue Name | Issue Link |
 |------------|------------|
-| Issue Template Simplification | #207 |
-| Requirements and Scenario Updates | #292 |
-| Branch Structure Maintenance | #214 |
+| Issue Template Simplification | [#207](https://github.com/bounswe/bounswe2025group1/issues/207) |
+| Requirements and Scenario Updates | [#292](https://github.com/bounswe/bounswe2025group1/issues/292) |
+| Branch Structure Maintenance | [#214](https://github.com/bounswe/bounswe2025group1/issues/214) |
+
 
 - Pull requests that I have created, merged, or reviewed:
 
 | PR Name | PR Link |
 |---------|---------|
-| Issue Template Simplification | #208 |
-| Settings Page Bug Fix | #305 |
-| Garden and Forum Image Management | #322 |
-| Profile Photo Update/Delete Endpoints & UI Bug fixes | #328 |
-| Forum Post Edit & Delete with Image Management | #334 |
-| Urgent Garden Image Fix | #335 |
-| Orphan Branch Fix | #345 |
-| **Reviewed:** Location Picker | #303 |
-| **Reviewed:** Frontend Bugfix | #332 |
+| Issue Template Simplification | [#208](https://github.com/bounswe/bounswe2025group1/pull/208) |
+| Settings Page Bug Fix | [#305](https://github.com/bounswe/bounswe2025group1/pull/305) |
+| Garden and Forum Image Management | [#322](https://github.com/bounswe/bounswe2025group1/pull/322) |
+| Profile Photo Update/Delete Endpoints & UI Bug fixes | [#328](https://github.com/bounswe/bounswe2025group1/pull/328) |
+| Forum Post Edit & Delete with Image Management | [#334](https://github.com/bounswe/bounswe2025group1/pull/334) |
+| Urgent Garden Image Fix | [#335](https://github.com/bounswe/bounswe2025group1/pull/335) |
+| Orphan Branch Fix | [#345](https://github.com/bounswe/bounswe2025group1/pull/345) |
+| **Reviewed:** Location Picker | [#303](https://github.com/bounswe/bounswe2025group1/pull/303) |
+| **Reviewed:** Frontend Bugfix | [#332](https://github.com/bounswe/bounswe2025group1/pull/332) |
+
 
 - Conflicts
 
@@ -726,3 +732,55 @@ We faced a significant challenge when a push --force was incorrectly applied to 
   * Participated in **testing and debugging sessions** to validate functionality across devices.
 
 - Conflicts: I have communicated with the authors of the code when I had conflicts merging to drive a healthy merging. Then resolved the conlflicts.
+
+### Bahadır Kuşcan
+
+- Responsibilities: I was responsible for backend development, manual web application testing, bug fixing and deployment.
+
+- Main contributions: I implemented new features in the backend, tested the whole web application and reported back various bugs, leaded the team to fix these bugs together, contributed to documentation and handled all tasks related to deployment (creating a GCP VM, domain, DNS records etc.).
+
+- Code-related significant issues:
+
+| Issue Name | Issue Link  | PR Link |
+|---------------------------------|-------------------| ---- |
+| Archived CMPE352 Code | - | [#201](https://github.com/bounswe/bounswe2025group1/pull/201) |
+| Remove captcha | [#276](https://github.com/bounswe/bounswe2025group1/issues/275) | [#277](https://github.com/bounswe/bounswe2025group1/pull/277) |
+| Implement image uploading/displaying in backend | [#257](https://github.com/bounswe/bounswe2025group1/issues/257) | [#303](https://github.com/bounswe/bounswe2025group1/pull/303) |
+| HTTPS Configuration | [#298](https://github.com/bounswe/bounswe2025group1/issues/298) | [#306](https://github.com/bounswe/bounswe2025group1/pull/306) |
+| Multiple User With Same E-Mail Bugfix | [#311](https://github.com/bounswe/bounswe2025group1/issues/311) | [#324](https://github.com/bounswe/bounswe2025group1/pull/324) |
+| Password Reset Bugfix | [#320](https://github.com/bounswe/bounswe2025group1/issues/320) | [#324](https://github.com/bounswe/bounswe2025group1/pull/324) |
+
+
+- Non-code-related significant issues:
+
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+| Helped reorganization of the wiki pages | [#209](https://github.com/bounswe/bounswe2025group1/issues/209) |
+| Contributed to project requirements update according to 1st and 2nd subsections of "W3C standards" and all subsections of "smart environments" | [#231](https://github.com/bounswe/bounswe2025group1/issues/231) |
+| Took Meeting Notes 3 | [#232](https://github.com/bounswe/bounswe2025group1/issues/232) |
+| Helped prepare elicitation questions for the customer meeting | [#218](https://github.com/bounswe/bounswe2025group1/issues/218) |
+| Helped prepare elicitation questions for the customer meeting | [#218](https://github.com/bounswe/bounswe2025group1/issues/218) |
+| Prepared and documented Ethics and Data Protection part of SRS | - |
+| Configured the environment in GCP and  deployed the app | [#264](https://github.com/bounswe/bounswe2025group1/issues/264) |
+| Performed a comprehensive manual test for detecting any bugs on the web application, reported 12 bugs and created issues (Issues #309 to #320) for them | [#301](https://github.com/bounswe/bounswe2025group1/issues/301) |
+| Updated the deployed app (multiple times) | [#337](https://github.com/bounswe/bounswe2025group1/issues/337) |
+| Populated the deployed web app with data | [#338](https://github.com/bounswe/bounswe2025group1/issues/338) |
+
+- Pull requests that you have created, merged, and reviewed:
+  - Created: 
+      
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Archive CMPE352 Code | [#201](https://github.com/bounswe/bounswe2025group1/pull/201) |
+      | Remove Captcha | [#277](https://github.com/bounswe/bounswe2025group1/pull/277) |
+      | Implement image uploading/displaying in backend | [#303](https://github.com/bounswe/bounswe2025group1/pull/303) |
+      | HTTPS Configuration |  [#306](https://github.com/bounswe/bounswe2025group1/pull/306) |
+      | Frontend Bugfix (contributed not created) | [#324](https://github.com/bounswe/bounswe2025group1/pull/324) |
+      
+
+  
+  - Reviewed and merged: 
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | BUGFIX-URGENT | [#335](https://github.com/bounswe/bounswe2025group1/pull/335) |
+      | Feature/289 garden forum images | [#322](https://github.com/bounswe/bounswe2025group1/pull/322) |
