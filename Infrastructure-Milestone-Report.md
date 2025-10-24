@@ -8,14 +8,18 @@ Community Garden Planner is an inclusive and accessible mobile and web platform 
 
 ### 1.2. Planned Changes and Next Steps
 
+- Implementing a notification system
+- Implementing a reporting system
+- Introducing badges to support community interactions
+
 ### 1.3. Summary of Customer Feedback and Reflections
 
 Overall, customers expressed satisfaction with the initial version of the project. Their main suggestions for improvement include:
 
-* Introducing a notification system, particularly for urgent garden tasks.
-* Enabling users to discuss the timing of tasks within the app.
-* Adding a geolocation feature.
-* Implementing a “Gardens Near Me” feature to help users discover nearby community gardens.
+- Introducing a notification system, particularly for urgent garden tasks.
+- Enabling users to discuss the timing of tasks within the app.
+- Adding a geolocation feature.
+- Implementing a “Gardens Near Me” feature to help users discover nearby community gardens.
 
 ### 1.4. List and Status of All Project Deliverables
 
@@ -31,6 +35,10 @@ Overall, customers expressed satisfaction with the initial version of the projec
 | **Pre-release Version of Software** | [Release Tag](https://github.com/bounswe/bounswe2025group1/releases/tag/customer-milestone-1_cmpe451-fall2025) |
 
 ### 1.5. Evaluation of Deliverables and Impact on Project Plan
+
+All major deliverables for this milestone have been successfully completed and reviewed, meeting the expected functionality and quality standards. The **backend API, web frontend, and mobile application** have reached a stable and functional stage, allowing for integrated testing across all platforms. Documentation deliverables, such as the **SRS, UML diagrams**, and **team policies**, have been revised to reflect the current implementation details and workflow practices.
+
+The documentation deliverables will be reviewed and updated if necessary based on the feedback from customers
 
 ### 1.6. Key Decisions and Design Choices
 
@@ -114,12 +122,12 @@ The backend was built using Django Rest Framework (DRF), providing a robust API 
 
 #### Key Architectural Features
 
-* **Serializers and Migrations:** We used DRF Serializers for secure data validation and conversion between model instances and JSON. Django's built-in Migration system was used to safely manage all database schema changes.
+- **Serializers and Migrations:** We used DRF Serializers for secure data validation and conversion between model instances and JSON. Django's built-in Migration system was used to safely manage all database schema changes.
 
-* **Query Performance and Scalability:** To ensure high performance and prevent server overload, the backend was built around key Django principles.
+- **Query Performance and Scalability:** To ensure high performance and prevent server overload, the backend was built around key Django principles.
     1. **Lazy QuerySet Evaluation:** Queries are only executed when data is required, allowing us to build complex, filtered queries efficiently.
 
-* **Tooling:** The combination of DRF, PostgreSQL, and the Django ORM proved highly effective, providing rapid development, built-in security, and the relational data integrity required for the application.
+- **Tooling:** The combination of DRF, PostgreSQL, and the Django ORM proved highly effective, providing rapid development, built-in security, and the relational data integrity required for the application.
 
 ### 4.4. Mobile Implementation
 
@@ -139,40 +147,40 @@ The backend was built using Django Rest Framework (DRF), providing a robust API 
 
 ### Süleyman Tolga Acar
 
-* Responsibilities: I was responsible for full-stack development, focusing on both frontend and backend improvements, bug fixes, code quality maintenance, and documentation. My role included implementing new features, improving user experience, ensuring code quality through linting and formatting, and participating in project planning and milestone activities.
+- Responsibilities: I was responsible for full-stack development, focusing on both frontend and backend improvements, bug fixes, code quality maintenance, and documentation. My role included implementing new features, improving user experience, ensuring code quality through linting and formatting, and participating in project planning and milestone activities.
 
-* Main contributions: My contributions to Customer Milestone 1 included implementing critical profile and task management features in both frontend and backend, fixing numerous bugs affecting user experience and functionality, improving error handling across the application, setting up code quality tools (ESLint and Prettier), and contributing to project documentation including the SRS Ethics & Data Protection section and milestone report. I also performed comprehensive testing, generated test data for production, and participated in milestone presentation preparation and delivery.
+- Main contributions: My contributions to Customer Milestone 1 included implementing critical profile and task management features in both frontend and backend, fixing numerous bugs affecting user experience and functionality, improving error handling across the application, setting up code quality tools (ESLint and Prettier), and contributing to project documentation including the SRS Ethics & Data Protection section and milestone report. I also performed comprehensive testing, generated test data for production, and participated in milestone presentation preparation and delivery.
 
-* Code-related significant issues:
-  * Profile Feature Enhancement (#284): Improved profile feature in backend by adding user gardens, followers, following and is following endpoints. PR #285
-  * Task Management Features (#286): Added endpoints to fetch user's tasks or gardens, and to update an existing task in backend; implemented drag and drop functionality to update task status in frontend. PR #286
-  * Profile Page Bug Fixes (#278): Fixed follow feature and gardens list bugs in profile page. PR #286
-  * Task Status Display Fix (#279): Fixed incorrect display and functionality of task status in frontend. PR #286
-  * Tasks Page Bug Fix (#280): Fixed the overlapping display of tasks bug in tasks page. PR #286
-  * Task Acceptance Feature (#281): Added functionality to accept or decline a task in frontend. PR #286
-  * Homepage Tasks Widget Fix (#282): Fixed the incorrect display of tasks widget in homepage. PR #286
-  * Error Handling Improvements (#297): Improved frontend error handling by displaying user-friendly messages for failed API requests. PR #300
-  * Database Migration Fix (#296): Fixed backend database migration issue. PR #299
-  * HTTPS Configuration Fix (#325): Fixed HTTPS configuration bug when running the application in local environment. PR #325
-  * Image Count Bug Fix (#322): Fixed image count issue. [commit](https://github.com/bounswe/bounswe2025group1/pull/322/commits/3ae2a56bc05f5e42b776acb87de757bb8e0780ab)
-  * Code Quality Setup (#283): Updated frontend dependencies, setup and ran ESLint and Prettier, cleaned up unnecessary config files, implemented a better looking scrollbar. PR #286
+- Code-related significant issues:
+  - Profile Feature Enhancement (#284): Improved profile feature in backend by adding user gardens, followers, following and is following endpoints. PR #285
+  - Task Management Features (#286): Added endpoints to fetch user's tasks or gardens, and to update an existing task in backend; implemented drag and drop functionality to update task status in frontend. PR #286
+  - Profile Page Bug Fixes (#278): Fixed follow feature and gardens list bugs in profile page. PR #286
+  - Task Status Display Fix (#279): Fixed incorrect display and functionality of task status in frontend. PR #286
+  - Tasks Page Bug Fix (#280): Fixed the overlapping display of tasks bug in tasks page. PR #286
+  - Task Acceptance Feature (#281): Added functionality to accept or decline a task in frontend. PR #286
+  - Homepage Tasks Widget Fix (#282): Fixed the incorrect display of tasks widget in homepage. PR #286
+  - Error Handling Improvements (#297): Improved frontend error handling by displaying user-friendly messages for failed API requests. PR #300
+  - Database Migration Fix (#296): Fixed backend database migration issue. PR #299
+  - HTTPS Configuration Fix (#325): Fixed HTTPS configuration bug when running the application in local environment. PR #325
+  - Image Count Bug Fix (#322): Fixed image count issue. [commit](https://github.com/bounswe/bounswe2025group1/pull/322/commits/3ae2a56bc05f5e42b776acb87de757bb8e0780ab)
+  - Code Quality Setup (#283): Updated frontend dependencies, setup and ran ESLint and Prettier, cleaned up unnecessary config files, implemented a better looking scrollbar. PR #286
 
-* Non-code-related significant issues:
-  * Wiki Organization (#209): Moved CMPE 352 wiki pages to archive and organized wiki home page and sidebar to improve documentation accessibility and maintain project history.
-  * Contribution Guidelines (#210): Contributed to the creation of contribution guidelines document to establish clear development practices for the team.
-  * SRS Documentation: Contributed to the [Ethics and Data Protection section of the Software Requirements Specification document](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements#17-ethics--data-protection), ensuring compliance and ethical considerations are properly documented.
-  * Milestone Activities: Participated in [milestone 1](https://github.com/bounswe/bounswe2025group1/milestone/1) presentation preparation and delivery, and contributed to the Infrastructure Milestone Report.
+- Non-code-related significant issues:
+  - Wiki Organization (#209): Moved CMPE 352 wiki pages to archive and organized wiki home page and sidebar to improve documentation accessibility and maintain project history.
+  - Contribution Guidelines (#210): Contributed to the creation of contribution guidelines document to establish clear development practices for the team.
+  - SRS Documentation: Contributed to the [Ethics and Data Protection section of the Software Requirements Specification document](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements#17-ethics--data-protection), ensuring compliance and ethical considerations are properly documented.
+  - Milestone Activities: Participated in [milestone 1](https://github.com/bounswe/bounswe2025group1/milestone/1) presentation preparation and delivery, and contributed to the Infrastructure Milestone Report.
 
-* Pull requests that you have created, merged, and reviewed:
-  * Created: #278, #279, #280, #281, #282, #283, #285, #286, #297, #299, #300, #325
-  * Reviewed and merged: #322 (Image upload for gardens and forum), #323 (Forum visibility for guests), #345 (Orphan branch fix)
-  * Conflicts: We encountered a challenging conflict during the orphan branch fix PR #345 due to an unintended push to the dev branch. This required careful analysis of the commit tree and manual resolution to ensure no critical changes were lost.
+- Pull requests that you have created, merged, and reviewed:
+  - Created: #278, #279, #280, #281, #282, #283, #285, #286, #297, #299, #300, #325
+  - Reviewed and merged: #322 (Image upload for gardens and forum), #323 (Forum visibility for guests), #345 (Orphan branch fix)
+  - Conflicts: We encountered a challenging conflict during the orphan branch fix PR #345 due to an unintended push to the dev branch. This required careful analysis of the commit tree and manual resolution to ensure no critical changes were lost.
 
-* Additional information:
-  * Performed comprehensive manual testing for the frontend application to ensure quality and user experience
-  * Generated and injected test data to the production environment to facilitate testing and demonstration
-  * Participated in lab activities including project planning using the GitHub Projects board
-  * Actively contributed to team discussions and code reviews to maintain code quality and project standards
+- Additional information:
+  - Performed comprehensive manual testing for the frontend application to ensure quality and user experience
+  - Generated and injected test data to the production environment to facilitate testing and demonstration
+  - Participated in lab activities including project planning using the GitHub Projects board
+  - Actively contributed to team discussions and code reviews to maintain code quality and project standards
 
 ## 8. Pre-Release Version Information
 
