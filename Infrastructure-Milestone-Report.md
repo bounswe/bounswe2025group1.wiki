@@ -44,6 +44,10 @@ The documentation deliverables will be reviewed and updated if necessary based o
 
 ### 1.7. Challenges Encountered
 
+During this milestone, the team faced several challenges, particularly in integrating the backend API with both the web and mobile applications. Differences in data handling and authentication between platforms required additional debugging and coordination.
+
+Another challenge was managing concurrent feature development among multiple team members, which occasionally led to merge conflicts and required refinement of our Git branching strategy. Despite these difficulties, the team resolved the issues through effective communication, documentation, and iterative testing.
+
 ## 2. Project Plan
 
 ### 2.1. Overview of Current Project Plan
