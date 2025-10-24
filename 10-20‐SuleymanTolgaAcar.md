@@ -1,0 +1,5 @@
+- Reviewed and merged orphan branch fix PR #345
+- Performed comprhensive manual testing for frontend
+- Generated and injected test data to the production environment
+- Participated in milestone 1 presentation preparation and delivery
+- Contributed to [milestone 1 report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report)
