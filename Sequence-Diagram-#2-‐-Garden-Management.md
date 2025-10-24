@@ -1,7 +1,6 @@
 # Garden Management - Sequence Diagram
 
-
-![SEQ2](https://github.com/user-attachments/assets/357e2d73-f595-467e-afda-6c7882b80e60)
+![final](https://github.com/user-attachments/assets/2bc77965-a3cf-4004-a5c1-60d1d2c6bfc5)
 
 
 
