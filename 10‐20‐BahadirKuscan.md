@@ -1,0 +1,5 @@
+- Updated the deployed application to include recent features/fixes [Issue #337](https://github.com/bounswe/bounswe2025group1/issues/337)
+- Populated the deployed application with realistic data for demo [Issue #338](https://github.com/bounswe/bounswe2025group1/issues/338)
+- Gathered with the team before demo, helped teammates prepare with their roles and technical setup
+- Participated in the demo as 3rd party user and note taker
+- Authored [requirements addressed section](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report#6-requirements-addressed-in-this-milestone) of the infrastructure milestone report [Issue #346](https://github.com/bounswe/bounswe2025group1/issues/346)
