@@ -71,8 +71,8 @@
 - [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9022%E2%80%90SimalGuven)
 - [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9022%E2%80%90SimalGuven)
 - [Week 3 (6 October - 12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%SimalGuven)
-- [Week 4 (13 October - 19 October](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90SimalGuven)
-
+- [Week 4 (13 October - 19 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90SimalGuven)
+- [Week 5 (20 October - 26 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9020%E2%80%90SimalGuven)
 </details>
 
 <details>
