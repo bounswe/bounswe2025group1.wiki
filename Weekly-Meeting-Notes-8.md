@@ -49,13 +49,13 @@
 
 | #  | Details                                            | Assignee(s) | Deadline |
 |----|----------------------------------------------------|--------------|-----------|
-| 1  | Begin development of GardenChat feature             |              |           |
-| 2  | Design and plan the badge system  |              |           |
-| 3  | Design and plan the notification system  |              |           |
-| 4  | Design and plan the event feature  |              |           |
-| 5  | Draft the moderation page structure                 |              |           |
+| 1  | Begin development of GardenChat feature | @SuleymanTolgaAcar            | 04.11.2025          |
+| 2  | Design and plan the badge system  | @basak-tepe             | 04.11.2025          |
+| 3  | Design and plan the notification system  | @fatih260             | 04.11.2025          |
+| 4  | Design and plan the event feature  | @cberko             | 04.11.2025          |
+| 5  | Draft the moderation page structure | @daghanerdonmez             | 04.11.2025          |
 
 ## 📌 Reviewer  
 
-- **Reviewer:** [Name]  
-- **Review Date:** [DD/MM/YYYY]  
+- **Reviewer:** Süleyman Tolga Acar  
+- **Review Date:** 29.10.2025  
