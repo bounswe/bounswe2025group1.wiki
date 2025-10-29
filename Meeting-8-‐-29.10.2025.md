@@ -52,7 +52,8 @@
 | 1  | Begin development of GardenChat feature             |              |           |
 | 2  | Design and plan the badge system  |              |           |
 | 3  | Design and plan the notification system  |              |           |
-| 4  | Draft the moderation page structure                 |              |           |
+| 4  | Design and plan the event feature  |              |           |
+| 5  | Draft the moderation page structure                 |              |           |
 
 ## 📌 Reviewer  
 
