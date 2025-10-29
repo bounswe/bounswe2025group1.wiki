@@ -11,6 +11,8 @@
 - [Fatih Demir](https://github.com/bounswe/bounswe2025group1/wiki/Fatih-Demir)
 - [Dağhan Erdönmez](https://github.com/bounswe/bounswe2025group1/wiki/Daghan-Erdonmez)
 - [Bora Depecik](https://github.com/bounswe/bounswe2025group1/wiki/Bora-Depecik)
+## 🛠️ Milestone Reports
+- [Infrastructure Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report)
 
 ## 📄 Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
