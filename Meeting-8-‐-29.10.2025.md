@@ -23,8 +23,6 @@
 - Planning the next steps following the Infrastructure Milestone
 - Discussing possible design choices on features to be implemented (e.g. badges, moderation)
 
----
-
 ## 💬 Discussion Topics
 - **ForumPost Requirements:**  
   Each *ForumPost* must include headers. [#350](https://github.com/bounswe/bounswe2025group1/issues/350)
