@@ -35,16 +35,9 @@
     - [13. Accessibility and WCAG 2.1 AA Compliance](#13-accessibility-and-wcag-21-aa-compliance)
     - [14. Inclusive Design](#14-inclusive-design)
     - [15. Valuing Contributions and Encouraging Participation](#15-valuing-contributions-and-encouraging-participation)
-  - 16 [Internationalization and Localization](#16-internationalization-and-localization)
-    - 16.1 [Language and Translation](#161-language-and-translation)
-    - 16.2 [Right-to-Left (RTL) Support](#162-right-to-left-rtl-support)
-    - 16.3 [Locale-Aware Formatting](#163-locale-aware-formatting)
-    - 16.4 [Multilingual Accessibility](#164-multilingual-accessibility)
-  - 17 [Ethics & Data Protection](#17-ethics--data-protection)
-    - 17.1 [Privacy by Design](#171-privacy-by-design)
-    - 17.2 [Transparency & Accountability](#172-transparency--accountability)
-    - 17.3 [Fairness & Non-Discrimination](#173-fairness--non-discrimination)
-    - 17.4 [Security & Protection](#174-security--protection)
+    - [16. Internationalization and Localization](#16-internationalization-and-localization)
+    - [17. Ethics & Data Protection](#17-ethics--data-protection)
+
   - [Appendix](#appendix)
 
 ## Revision History

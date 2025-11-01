@@ -33,6 +33,9 @@ Meet our team members and explore their contributions:
 - [Bora Depecik](https://github.com/bounswe/bounswe2025group1/wiki/Bora-Depecik)
 - [Fatih Demir](https://github.com/bounswe/bounswe2025group1/wiki/Fatih-Demir)
 
+## 📅🌳🌱 Milestone Reports
+- [Infrastructure Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report)
+
 ## 📅🌲🪵 Meeting Reports  
 - [Meeting Note Taking Table](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Note-Taking-Table)
 - [Meeting 1 - 23.09.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-1-Notes)
@@ -42,6 +45,7 @@ Meet our team members and explore their contributions:
 - [Meeting 5 (Customer Meeting) - 02.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-5-Notes)
 - [Meeting 6 - 07.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-6-Notes)
 - [Meeting 7- 14.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-Notes-7)
+- [Meeting 8- 29.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-Notes-8)
 
 ## 📁🌱🪴 Project
 ### 🌿 Requirements 

@@ -1,0 +1,3 @@
+- Gathered with the mobile team before demo.
+- Presented mobile team's demo Scenario.
+- Updated Sequence Diagrams [related issue](https://github.com/bounswe/bounswe2025group1/issues/251)

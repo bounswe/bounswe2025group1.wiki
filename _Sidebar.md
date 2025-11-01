@@ -11,6 +11,8 @@
 - [Fatih Demir](https://github.com/bounswe/bounswe2025group1/wiki/Fatih-Demir)
 - [Dağhan Erdönmez](https://github.com/bounswe/bounswe2025group1/wiki/Daghan-Erdonmez)
 - [Bora Depecik](https://github.com/bounswe/bounswe2025group1/wiki/Bora-Depecik)
+## 🛠️ Milestone Reports
+- [Infrastructure Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report)
 
 ## 📄 Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
@@ -26,6 +28,7 @@
 - [Meeting 5 (Customer Meeting) - 02.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-5-Notes)
 - [Meeting 6 - 07.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-6-Notes)
 - [Meeting 7 - 14.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-Notes-7)
+- [Meeting 8 - 29.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-Notes-8)
 
 ## 👩🏻‍💻👨🏻‍💻 Weekly Contribution Reports
 
@@ -52,6 +55,8 @@
 - [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9029%E2%80%90BasakTepe)
 - [Week 3 (6 October - 12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%90BasakTepe)
 - [Week 4 (13 October - 19 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90BasakTepe)
+- [Week 5 (20 October - 26 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9020%E2%80%90BasakTepe)
+
 </details>
 
 <details>
@@ -61,6 +66,7 @@
 - [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9029%E2%80%90BahadirKuscan)
 - [Week 3 (6 October - 12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%90BahadirKuscan)
 - [Week 4 (13 October - 19 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90BahadirKuscan)
+- [Week 5 (20 October - 26 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9020%E2%80%90BahadirKuscan)
 
 </details>
 
@@ -70,8 +76,8 @@
 - [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9022%E2%80%90SimalGuven)
 - [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9022%E2%80%90SimalGuven)
 - [Week 3 (6 October - 12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%SimalGuven)
-- [Week 4 (13 October - 19 October](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90SimalGuven)
-
+- [Week 4 (13 October - 19 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90SimalGuven)
+- [Week 5 (20 October - 26 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9020%E2%80%90SimalGuven)
 </details>
 
 <details>
@@ -91,7 +97,8 @@
 - [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/9%E2%80%9022%E2%80%90Eymen%E2%80%90Celikturk)
 - [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/Eymen-Celikturk%E2%80%902nd-week)
 - [Week 3 (6 October - 12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%90EymenCelikturk)
-
+- [Week 4 (13 October - 19 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90EymenCelikturk)
+- [Week 5 (20 October - 26 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9020%E2%80%90Eymen-Celikturk)
 
 </details>
 
@@ -102,6 +109,7 @@
 - [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9029%E2%80%90DaghanErdonmez)
 - [Week 3 (6-12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%90DaghanErdonmez)
 - [Week 4 (13-19 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90DaghanErdonmez)
+- [Week 5 (20-26 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9020%E2%80%90DaghanErdonmez) 
 
 </details>
 
@@ -122,6 +130,7 @@
 - [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9029%E2%80%90FatihDemir)
 - [Week 3 (6 October - 12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%90FatihDemir)
 - [Week 4 (13-19 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90FatihDemir)
+- [Week 5 (20-26 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9020%E2%80%90FatihDemir)
 
 </details>
 
