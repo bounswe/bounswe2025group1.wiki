@@ -1,0 +1,5 @@
+- Implemented chat feature for frontend, mobile and backend [#357](https://github.com/bounswe/bounswe2025group1/issues/357), [PR #356](https://github.com/bounswe/bounswe2025group1/pull/356)
+- Added button to filter posts by followed users on the forum page in frontend [#250](https://github.com/bounswe/bounswe2025group1/issues/250), [PR #353](https://github.com/bounswe/bounswe2025group1/pull/353)
+- Fixed the "add task" button bug, now only accepted members can see the button [#314](https://github.com/bounswe/bounswe2025group1/issues/314), [PR #352](https://github.com/bounswe/bounswe2025group1/pull/352)
+- Fixed the task board task update bug, now the task status is updated correctly on drag and drop [#316](https://github.com/bounswe/bounswe2025group1/issues/316), [PR #351](https://github.com/bounswe/bounswe2025group1/pull/351)
+- Attended Meeting 8 with the team [#354](https://github.com/bounswe/bounswe2025group1/issues/354), and reviewed the meeting notes [PR #355](https://github.com/bounswe/bounswe2025group1/pull/355)

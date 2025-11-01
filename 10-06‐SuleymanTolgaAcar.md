@@ -1,13 +1,13 @@
 - Contributed to [Ethics and Data Protection part of SRS](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements#17-ethics--data-protection).
-- Improved profile feature in backend by adding user gardens, followers, following and is following endpoints #285
-- Added endpoints to fetch some user's tasks or gardens, and to update an existing task in backend #286
-- Fixed follow feature and gardens list bugs in profile page in frontend #278
-- Fixed incorrect display and functionality of task status in frontend #279
-- Fixed the overlapping display of tasks bug in tasks page in frontend #280
-- Added functionality accept or decline a task in frontend #281
-- Added functionality to drag and drop tasks to update their status in frontend #286
-- Fixed the incorrect display of tasks widget in homepage in frontend #282
-- Updated the frontend dependencies #283
-- Setup and ran ESlint and Prettier in the frontend #286
-- Cleaned up unnecessary config files in the main directory #286
-- Implemented a better looking scrollbar in frontend #286
+- Improved profile feature in backend by adding user gardens, followers, following and is following endpoints [#285](https://github.com/bounswe/bounswe2025group1/issues/285)
+- Added endpoints to fetch some user's tasks or gardens, and to update an existing task in backend [#286](https://github.com/bounswe/bounswe2025group1/issues/286)
+- Fixed follow feature and gardens list bugs in profile page in frontend [#278](https://github.com/bounswe/bounswe2025group1/issues/278)
+- Fixed incorrect display and functionality of task status in frontend [#279](https://github.com/bounswe/bounswe2025group1/issues/279)
+- Fixed the overlapping display of tasks bug in tasks page in frontend [#280](https://github.com/bounswe/bounswe2025group1/issues/280)
+- Added functionality accept or decline a task in frontend [#281](https://github.com/bounswe/bounswe2025group1/issues/281)
+- Added functionality to drag and drop tasks to update their status in frontend [#286](https://github.com/bounswe/bounswe2025group1/issues/286)
+- Fixed the incorrect display of tasks widget in homepage in frontend [#282](https://github.com/bounswe/bounswe2025group1/issues/282)
+- Updated the frontend dependencies [#283](https://github.com/bounswe/bounswe2025group1/issues/283)
+- Setup and ran ESlint and Prettier in the frontend [#286](https://github.com/bounswe/bounswe2025group1/issues/286)
+- Cleaned up unnecessary config files in the main directory [#286](https://github.com/bounswe/bounswe2025group1/issues/286)
+- Implemented a better looking scrollbar in frontend [#286](https://github.com/bounswe/bounswe2025group1/issues/286)
