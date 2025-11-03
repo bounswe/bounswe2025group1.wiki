@@ -1,0 +1,2 @@
+-  Reviewed chat feature for mobile [PR #356](https://github.com/bounswe/bounswe2025group1/pull/356)
+- Attended Meeting 8 with the team [#354](https://github.com/bounswe/bounswe2025group1/issues/354)
