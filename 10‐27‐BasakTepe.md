@@ -1,3 +1,3 @@
-- Started implementing badges for user engagement. [(Issue 359)](https://github.com/bounswe/bounswe2025group1/issues/359)
+- Started implementing badges for user engagement. ([Issue #359](https://github.com/bounswe/bounswe2025group1/issues/359))
 - Designed badge actions and names. (Can be found under issue above)
 - Research on backend implementation for badges (polling vs after each action)
