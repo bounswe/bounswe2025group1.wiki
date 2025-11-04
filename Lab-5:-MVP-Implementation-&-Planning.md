@@ -111,7 +111,7 @@ Acceptance of an implemented feature should indicate that all required tests, in
 *   **Events**
     *   Pass: Create a workshop/event within a garden on a specific date; RSVP statuses update.
 *   **Badges**
-    *   Pass: User receives badges on badge-earnable activities mentioned in https://github.com/bounswe/bounswe2025group1/issues/359
+    *   Pass: User receives badges on badge-earnable activities mentioned in [Implement badges](https://github.com/bounswe/bounswe2025group1/issues/359).
 
 **What criteria will you use to determine if your MVP is acceptable from a stakeholder/user perspective?**
 
