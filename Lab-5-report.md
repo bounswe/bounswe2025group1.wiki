@@ -21,3 +21,6 @@
 ## Şimal Güven
  
 ## Bora Depecik
+Contributed to filling out the lab 5 MVP implementation report.
+
+Contributed to discussion about new back end features.
