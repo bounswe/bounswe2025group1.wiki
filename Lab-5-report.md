@@ -2,6 +2,10 @@
 
 ## Süleyman Tolga Acar
 
+- Analysed the existing tests and reported current coverages.
+- Planned how to improve unittest coverage.
+- Contributed to the MVP Implementation & Planning report.
+
 
 ## Ahmet Ayberk Durak
 
