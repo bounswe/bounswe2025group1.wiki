@@ -10,6 +10,8 @@
 ## Bahadır Kuşcan
 
 ## Daghan Erdonmez
+- Created new issues for MVP goals and objectives.
+- Contributed to a small part of the Implementation Plan on [Lab 5: MVP Implementation & Planning]()
 
 ## Basak Tepe
 
