@@ -38,3 +38,6 @@
 - Reviewed [meeting notes](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-Notes-7).
 - Discussed further mobile team implementation steps until milestone 1 demo. 
 ## Bora Depecik
+contributed to demo.
+contributed to scenarios.
+contributed to discussion about further features.
