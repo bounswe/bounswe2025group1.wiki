@@ -11,7 +11,8 @@
 
 ## Daghan Erdonmez
 - Created new issues for MVP goals and objectives.
-- Contributed to a small part of the Implementation Plan on [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning)
+- Contributed to a small part of the Implementation Plan on [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning).
+- Contributed to the discussion about the details of new features for MVP Milestone.
 
 ## Basak Tepe
 
