@@ -21,9 +21,10 @@
 ## Ceylanberk Tola
 
 
-## Şimal Güven
- 
-## Bora Depecik
-Contributed to filling out the lab 5 MVP implementation report.
 
-Contributed to discussion about new back end features.
+## Şimal Güven
+ - In the MVP report we have collaboratively written , I wrote Critical Points, Issue Tracking, Execution Practice and Progress Tracking under the Implementation Plan.
+
+## Bora Depecik
+- Contributed to filling out the lab 5 MVP implementation report.
+- Contributed to discussion about new back end features.
