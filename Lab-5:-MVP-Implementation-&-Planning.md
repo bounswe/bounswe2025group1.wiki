@@ -92,7 +92,7 @@ We improved our process by setting clearer priorities, communicating more effect
 *   **Quantity:** How many tests do you have? What percentage of your codebase is covered?
 *   **Quality:** Are your tests meaningful? Do they catch real issues?
 
-We employ both unit tests and scenario tests to ensure comprehensive coverage of potential issues in our project. While some legacy code remains uncovered, we have consistently added tests for all new features implemented throughout the semester. Currently, over 75% of our codebase is covered by automated tests. We plan to increase this number to >95% as we get closer to the next milestone.
+We employ both unit tests and scenario tests to ensure comprehensive coverage of potential issues in our project. While some legacy code remains uncovered, we have consistently added tests for all new features implemented throughout the semester. Currently, over 76% of our  back-end codebase is covered by automated tests. We plan to increase this number to >95% as we get closer to the next milestone. Currently, frontend and backend are not in the same coverage, but this is also something that we are focusing on to improve.
 Our testing approach focuses on real-world scenarios, designed to detect issues that may occur in production. In addition to automated unit tests, we also perform manual testing to catch any edge cases that might slip through automation
 
 ## 5. Acceptance Test Plan
