@@ -33,6 +33,9 @@ Meet our team members and explore their contributions:
 - [Bora Depecik](https://github.com/bounswe/bounswe2025group1/wiki/Bora-Depecik)
 - [Fatih Demir](https://github.com/bounswe/bounswe2025group1/wiki/Fatih-Demir)
 
+## 📅🌳🌱 Reports
+[Lab-5: MVP Implementation and Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning)
+
 ## 📅🌳🌱 Milestone Reports
 - [Infrastructure Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report)
 
