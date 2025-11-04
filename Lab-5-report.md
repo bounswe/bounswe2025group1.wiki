@@ -31,8 +31,8 @@
 
 
 ## Şimal Güven
- - In the MVP report we have collaboratively written , I wrote Critical Points, Issue Tracking, Execution Practice and Progress Tracking under the Implementation Plan.
+ - In the MVP report we have collaboratively written , I wrote Critical Points, Issue Tracking, Execution Practice and Progress Tracking under the Implementation Plan on [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning).
 
 ## Bora Depecik
-- Contributed to filling out the lab 5 MVP implementation report.
+- Contributed to filling out the [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning).
 - Contributed to discussion about new back end features.
