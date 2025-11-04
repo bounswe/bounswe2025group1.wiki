@@ -14,6 +14,8 @@
 - Reviewed some issues and the assignees.
 
 ## Bahadır Kuşcan
+- Analysed backend unit tests and reported coverage.
+- Contributed to MVP planning, issues to be created and implementation decisions.
 
 ## Daghan Erdonmez
 - Created new issues for MVP goals and objectives.
