@@ -16,7 +16,7 @@
 - Contributed to a small part of the Implementation Plan on [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning)
 
 ## Basak Tepe
-- Contributed to the Implementation Plan on for sections 1 & 5 [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning)
+- Contributed to the Implementation Plan on sections 1 & 5 [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning)
 
 ## Eymen Celikturk
 - Contributed to the MVP Implementation & Planning report, especially 3rd section.
