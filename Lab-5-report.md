@@ -29,6 +29,8 @@
 - Took notes.
 
 ## Ceylanberk Tola
+- Contributed to the MVP Implementation & Planning report, mainly 2nd section.
+- Contributed to discussion about badging and events usage and workflow.
 
 
 
