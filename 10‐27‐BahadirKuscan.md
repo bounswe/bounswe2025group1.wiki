@@ -1,0 +1,1 @@
+- Scheduled and attended Meeting 8, planned future work and design choices on moderation, badges, events etc. [Issue #354](https://github.com/bounswe/bounswe2025group1/issues/354)
