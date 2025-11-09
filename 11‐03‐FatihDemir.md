@@ -1,0 +1,4 @@
+- Implemented notifications for web, opened a [notifications PR](https://github.com/bounswe/bounswe2025group1/pull/376).
+- Solved a bug on [new follower notification](https://github.com/bounswe/bounswe2025group1/issues/371).
+- Reviewed PRs: [#356](https://github.com/bounswe/bounswe2025group1/pull/356), [#370](https://github.com/bounswe/bounswe2025group1/pull/370), [#366](https://github.com/bounswe/bounswe2025group1/pull/366), [#367](https://github.com/bounswe/bounswe2025group1/pull/367).
+- Contributed to the Implementation Plan.
