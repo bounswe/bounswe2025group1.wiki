@@ -159,6 +159,7 @@
 - [Lab 3 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab3)
 - [Lab 4 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-4)
 - [Lab 5 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5-report)
+- [Lab 5 MVP Implementation and Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5-MVP-Implementation-and-Planning)
 
 ## 📁 Project
 
