@@ -1,0 +1,6 @@
+- Configured vitest for frontend, reported and analysed coverage of the unittests [PR #372](https://github.com/bounswe/bounswe2025group1/pull/372)
+- Fixed unittests failing due to i18n, and fixed ForgotPassword page unittest [issue](https://github.com/bounswe/bounswe2025group1/issues/365) [PR #372](https://github.com/bounswe/bounswe2025group1/pull/372)
+- Fixed frontend chat user cache issue on logout, now the chat is correctly updated for the new user [PR #375](https://github.com/bounswe/bounswe2025group1/pull/375)
+- Fixed backend bug to enable all members of the garden to see all tasks and made task type required on frontend [PR #351](https://github.com/bounswe/bounswe2025group1/pull/351)
+- Changed backend to include user's own posts when filtering posts by followed users [PR #353](https://github.com/bounswe/bounswe2025group1/pull/353)
+- Fixed import issue in chat backend due to file restructuring from another branch [PR #374](https://github.com/bounswe/bounswe2025group1/pull/374)
