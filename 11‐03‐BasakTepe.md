@@ -1,0 +1,3 @@
+- Implemented badges on the frontend. Coordinated with @boradepecik to do backend-frontend integration together. [Issue #359](https://github.com/bounswe/bounswe2025group1/issues/359), [Branch feature/badges](https://github.com/bounswe/bounswe2025group1/tree/feature/badges)
+- Designed badge SVGs with Figma Make. GardenBadges.jsx in [Branch feature/badges](https://github.com/bounswe/bounswe2025group1/tree/feature/badges)
+- Contributed to the Implementation Plan on sections 1 & 5 in [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning)
