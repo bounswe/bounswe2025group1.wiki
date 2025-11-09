@@ -1,5 +1,7 @@
 # Lab 5: MVP Implementation & Planning
 
+IMPORTANT NOTE: At first the file was created with an invalid name and caused problems. We changed the file name to fix it, so that's why the file appears as new. We did not made any content changes except fixing the file name. The last change made to the original file is in commit "c63f9b271a6f9be8db304bd28c039a213eb24326". Please consider that while assessing the report's version history.
+
 ## Objectives
 
 | Objective | Status |
