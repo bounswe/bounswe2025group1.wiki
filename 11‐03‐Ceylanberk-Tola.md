@@ -1,0 +1,2 @@
+- Started moderation system implementation [#364](https://github.com/bounswe/bounswe2025group1/issues/364)
+- Contributed  MVP Milestone implementation plan. Mainly, created the section 2 contents.
