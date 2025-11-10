@@ -1,3 +1,2 @@
 - Researching about the best practices of moderation system.
-- Contributed  MVP Milestone implementation plan.
 - Attended weekly meeting and lab sessions.
