@@ -39,6 +39,13 @@
 
 - [Week 1 (22-28 September)](https://github.com/bounswe/bounswe2025group1/wiki/09-22-CeylanberkTola)
 - [Week 2 (29 September - 5 October)](https://github.com/bounswe/bounswe2025group1/wiki/09%E2%80%9029%E2%80%90CeylanberkTola)
+- [Week 3 (6 October- 12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%90Ceylanberk-Tola)
+- [Week 4 (13 October- 19 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90Ceylanberk-Tola)
+- [Week 5 (20 October - 26 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9020%E2%80%90Ceylanberk-Tola)
+- [Week 6 (27 October - 2 November)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9027%E2%80%90Ceylanberk-Tola)
+- [Week 7 (3 November - 9 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9003%E2%80%90Ceylanberk-Tola)
+
+
 
 </details>
 
