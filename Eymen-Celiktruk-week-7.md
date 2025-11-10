@@ -1,0 +1,3 @@
+- Helped close a pr that is old 
+- Discussed badge imlementation with mobile. (https://github.com/bounswe/bounswe2025group1/tree/feature/badges)
+- Contributed to the Implementation Plan 3-4 in [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5:-MVP-Implementation-&-Planning)
