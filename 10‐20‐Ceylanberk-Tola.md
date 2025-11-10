@@ -1,0 +1,4 @@
+- Helped populate realistic data in order to prepare project to milestone presentation.[#338](https://github.com/bounswe/bounswe2025group1/issues/338)
+- Helped in writing milestone report.
+- Solved the branch-tree problem causing from unknown force push [#345](https://github.com/bounswe/bounswe2025group1/pull/345)
+- Owned Pr's [#335](https://github.com/bounswe/bounswe2025group1/pull/335) , [#328](https://github.com/bounswe/bounswe2025group1/pull/328)
