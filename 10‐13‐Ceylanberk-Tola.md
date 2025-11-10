@@ -1,0 +1,2 @@
+- Reviewed Frontend Cleanup Pull-Request[#286](https://github.com/bounswe/bounswe2025group1/pull/286)
+- Finalized image posting to forum, and image adding to garden features and opened its PR[#334](https://github.com/bounswe/bounswe2025group1/pull/334)
