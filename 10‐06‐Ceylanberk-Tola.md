@@ -1,2 +1,3 @@
 - Contributed to the update of SRS with enhancements from the October 7 class discussions.
 - Implemented image posting [#259](https://github.com/bounswe/bounswe2025group1/issues/259)
+- Fixed a bug related to react router [#305](https://github.com/bounswe/bounswe2025group1/pull/305)
