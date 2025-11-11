@@ -42,4 +42,5 @@
 [PR](https://github.com/bounswe/bounswe2025group1/pull/383).
 
 ## Bora Depecik
-
+- Discussed the implementation of badges with @basak-tepe who is responsible for the front-end part of the implementation.
+- Worked on fixing a case-sensitive branch name issue within Git/GitHub.
