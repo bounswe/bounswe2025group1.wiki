@@ -1,4 +1,4 @@
-# Lab x Report
+# Lab 6 Report
 
 ## Süleyman Tolga Acar
 
