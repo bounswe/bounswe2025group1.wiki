@@ -1,0 +1,2 @@
+- Attended weekly meetings and lab sessions to discuss the implementation of new features.
+- Researched the best practice of implementing a badge system.
