@@ -38,7 +38,8 @@
 
 
 ## Şimal Güven
-
+- Worked on unit tests for forum tab in the mobile application [Issue](https://github.com/bounswe/bounswe2025group1/issues/382),
+[PR](https://github.com/bounswe/bounswe2025group1/pull/383).
 
 ## Bora Depecik
 
