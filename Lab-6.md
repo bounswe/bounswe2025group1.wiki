@@ -25,6 +25,10 @@
 
 
 ## Basak Tepe
+- Discussed implementation of badges with @boradepecik.
+- Research on resolving an issue where branch names are case sensitive and duplicated in Windows systems.
+- Worked on improving unit test coverage for the frontend.
+
 
 ## Eymen Celikturk
 
