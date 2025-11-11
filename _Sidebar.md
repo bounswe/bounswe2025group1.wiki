@@ -145,6 +145,8 @@
 - [Week 3 (6 October - 12 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9006%E2%80%90BoraDepecik)
 - [Week 4 (13 October - 19 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9013%E2%80%90BoraDepecik)
 - [Week 5 (20-26 October)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9020%E2%80%90BoraDepecik)
+- [Week 6 (27 October - 2 November)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9027%E2%80%90BoraDepecik)
+- [Week 7 (3 November - 9 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9003%E2%80%90BoraDepecik)
 
 </details>
 
