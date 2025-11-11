@@ -12,7 +12,7 @@
 
 
 ## Fatih Demir
-
+- Implemented some improvements in backend and frontend regarding notifications, [commit](https://github.com/bounswe/bounswe2025group1/pull/376/commits/5b2d7916e52f8daa44582b2ffa09ae871f50940e).
 
 
 ## Bahadır Kuşcan
