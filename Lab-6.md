@@ -32,7 +32,7 @@
 
 
 ## Eymen Celikturk
-
+Worked on unit tests for task related stuff in the mobile application [Issue](https://github.com/bounswe/bounswe2025group1/issues/380)
 
 ## Ceylanberk Tola
 
