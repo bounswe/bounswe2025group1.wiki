@@ -37,7 +37,6 @@ Worked on unit tests for task related stuff in the mobile application [Issue](ht
 ## Ceylanberk Tola
 - Worked on moderation features on frontend
 - Worked on fixing a case-sensitive branch name issue within Git/GitHub with @bora
--
 
 ## Şimal Güven
 - Worked on unit tests for forum tab in the mobile application [Issue](https://github.com/bounswe/bounswe2025group1/issues/382),
