@@ -1,0 +1,15 @@
+- Created frontend unittests for the following components/pages [PR #372](https://github.com/bounswe/bounswe2025group1/pull/372):
+    - GardenCard
+    - GardenModal
+    - ImageGallery
+    - ImageUpload
+    - InlineImageUpload
+    - LanguageToggle
+    - PostCard
+    - PostComposer
+    - TaskBoard
+    - TaskWidget
+- Fixed frontend unittests for the following components/page [PR #372](https://github.com/bounswe/bounswe2025group1/pull/372):
+    - Navbar
+    - ThemeToggle
+- Performed manual frontend testing and contributed to the analysis of a few bugs [issue #378](https://github.com/bounswe/bounswe2025group1/issues/378), [issue #379](https://github.com/bounswe/bounswe2025group1/issues/379)
