@@ -1,0 +1,2 @@
+- Manually tested the web application, reported back bugs and created issues [#378](https://github.com/bounswe/bounswe2025group1/issues/378) and [#379](https://github.com/bounswe/bounswe2025group1/issues/379) for them.
+- Reviewed PR [#375](https://github.com/bounswe/bounswe2025group1/pull/375)
