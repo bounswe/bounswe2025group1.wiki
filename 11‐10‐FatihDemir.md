@@ -1,0 +1,1 @@
+- Continued implementing notification system, with the new commits in [PR](https://github.com/bounswe/bounswe2025group1/pull/376).
