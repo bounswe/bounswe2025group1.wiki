@@ -29,5 +29,5 @@ Contributed to [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/
 
 
 ## Bora Depecik
-- Contributed to Milestone 2 Demo Planning Report (https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- Contributed to [Milestone 2 Demo Planning Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - Discussed the back-end requirements for Milestone 2
