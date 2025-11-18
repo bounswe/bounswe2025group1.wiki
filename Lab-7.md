@@ -9,3 +9,34 @@ Requirements
 [ ] Develop a strategy for test/demo data
 [ ] Create/improve compelling demo cases with realistic, well-populated content
 [ ] Review and accommodate requirements from 'The Software' section of [Customer Milestone 2 Deliverables](https://moodle.bogazici.edu.tr/mod/page/view.php?id=1019983)
+
+# Lab 6 Report
+
+## Süleyman Tolga Acar
+
+
+## Ahmet Ayberk Durak
+
+
+## Fatih Demir
+
+
+## Bahadır Kuşcan
+
+
+## Daghan Erdonmez
+
+
+## Basak Tepe
+
+
+## Eymen Celikturk
+
+
+## Ceylanberk Tola
+
+
+## Şimal Güven
+
+
+## Bora Depecik
