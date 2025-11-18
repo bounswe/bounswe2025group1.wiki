@@ -8,6 +8,8 @@
 
 
 ## Fatih Demir
+* Contributed to the "Status of software requirements compliance" of [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation).
+* Reviewed notification feature in backend, which is a feature we are planning to show in the milestone.
 
 
 ## Bahadır Kuşcan
