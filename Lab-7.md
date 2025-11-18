@@ -22,14 +22,14 @@ Contributed to [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/
 
 
 ## Eymen Celikturk
-Wrote Mobile demo scenario for [Milestone 2 Demo Planning Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+As mobile team we wrote Mobile demo scenario for [Milestone 2 Demo Planning Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation) .
 
 ## Ceylanberk Tola
 Discussed and determined the web demo case, documented to [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation), especially on Demo Cases
 
 
 ## Şimal Güven
-Wrote Mobile demo scenario for [Milestone 2 Demo Planning Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+As mobile team we wrote Mobile demo scenario for [Milestone 2 Demo Planning Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation) .
 
 
 ## Bora Depecik
