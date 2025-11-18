@@ -1,8 +1,7 @@
 # Lab 7 Report
 
 ## Süleyman Tolga Acar
-* Contributed to "2. Demo Cases" and "3. Status of software requirements compliance" parts of [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation).
-* Reported issue about storing locations as geolocation [issue #391](https://github.com/bounswe/bounswe2025group1/issues/391).
+
 
 ## Ahmet Ayberk Durak
 
@@ -14,7 +13,7 @@
 
 
 ## Daghan Erdonmez
-
+Contributed to [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation), especially on Scenario and Demo Cases part. 
 
 ## Basak Tepe
 Contributed to [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation), especially on Demo Data Strategy part. 
