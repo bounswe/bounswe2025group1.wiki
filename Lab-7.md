@@ -25,6 +25,7 @@ Contributed to [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/
 
 
 ## Ceylanberk Tola
+Discussed and determined the web demo case, documented to [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation), especially on Demo Cases
 
 
 ## Şimal Güven
