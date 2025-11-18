@@ -16,7 +16,7 @@
 
 
 ## Basak Tepe
-Contributed to [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation), especially on Demo Data Strategy part. 
+Contributed to [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation), especially on section 1.Demo Data Strategy and website user scenario.
 
 
 ## Eymen Celikturk
