@@ -1,0 +1,5 @@
+* Implemented Frontend infohub page with localization and unit tests [issue #400](https://github.com/bounswe/bounswe2025group1/issues/400), [PR #399](https://github.com/bounswe/bounswe2025group1/pull/399)
+* Implemented terms and conditions popup for registration page in Frontend [issue #398](https://github.com/bounswe/bounswe2025group1/issues/398), [PR #402](https://github.com/bounswe/bounswe2025group1/pull/402)
+* Reviewed existing changes in [issue #390](https://github.com/bounswe/bounswe2025group1/issues/390), [PR #376](https://github.com/bounswe/bounswe2025group1/pull/376) and improved by adding localization support, small UI improvements and unit tests for the new components (both in Frontend and Backend)
+* Fixed Frontend register not setting user information in auth context [issue #379](https://github.com/bounswe/bounswe2025group1/issues/379), [PR #375](https://github.com/bounswe/bounswe2025group1/pull/375)
+* Created a seperate Firebase project for development and updated Frontend and Backend configurations accordingly [issue #401](https://github.com/bounswe/bounswe2025group1/issues/401)
