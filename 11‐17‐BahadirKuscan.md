@@ -1,0 +1,6 @@
+- Added categories to garden events in backend [Issue #406](https://github.com/bounswe/bounswe2025group1/issues/406), [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410)
+- Setup swagger for API documentation [Issue #407](https://github.com/bounswe/bounswe2025group1/issues/407), [PR #409](https://github.com/bounswe/bounswe2025group1/pull/409)
+- Re-reviewed [PR #376](https://github.com/bounswe/bounswe2025group1/pull/376), pointed out necessary improvements
+- Re-reviewed [PR #375](https://github.com/bounswe/bounswe2025group1/pull/375), tested and confirmed bug fix
+- Discussed and determined the web demo case, documented the [demo scenario](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation#21-web-demo-scenario--garden-discovery--membership--event-participation--badge-unlock) in the lab
+- Discussed and determined the [mobile demo case](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation#22-mobile-demo-scenario--garden-discovery--task-rejection--infection-alert--event--badges) in the lab
