@@ -1,0 +1,1 @@
+* Completed moderation implementation on branch [features/364-moderation-system](https://github.com/bounswe/bounswe2025group1/tree/feature/364-moderation-system)
