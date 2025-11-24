@@ -1,0 +1,2 @@
+- Implemented some additional features in [#notification pr](https://github.com/bounswe/bounswe2025group1/pull/376), which is now merged.
+- Issues : [#390](https://github.com/bounswe/bounswe2025group1/issues/390) and [#404](https://github.com/bounswe/bounswe2025group1/issues/404)
