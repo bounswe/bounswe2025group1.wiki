@@ -1,0 +1,2 @@
+- Merged the PRs about Badges to finalize everything for the Demo  [#badge pr](https://github.com/bounswe/bounswe2025group1/pull/416).
+- Adjusted the Event badges according to the new garden events feature : [#422](https://github.com/bounswe/bounswe2025group1/issues/422) 
