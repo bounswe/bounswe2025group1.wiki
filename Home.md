@@ -79,6 +79,9 @@ Meet our team members and explore their contributions:
 - [Sequence Diagram #3 - Forum Management](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram-%233-%E2%80%90-Forum-Management)
 - [Sequence Diagram #4 - User Profile Management](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram-%234-%E2%80%90-User-Profile-Management)
 
+### UI/UX Tests
+- [UI/UX Tests](https://github.com/bounswe/bounswe2025group1/wiki/ui-ux-tests)
+
 ## 🧑‍🌾📬🌾 Communication Plan  
 Starting from 23.09.2025,  first meetings of each week will be held on Tuesdays face to face.
 Also each week on Thursdays there will be additional online meeting on google meet.
