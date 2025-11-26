@@ -11,7 +11,7 @@
   - [Functional Requirements](#functional-requirements)
     - [1. User Management](#1-user-management)
     - [2. Task Assignments \& Tracking](#2-task-assignments--tracking)
-    - [3. Harvest \& Maintenance Scheduling](#3-harvest--maintenance-scheduling)
+    - [3. Task Scheduling](#3-task-scheduling)
     - [4. Weather-Based Gardening Reminders](#4-weather-based-gardening-reminders)
     - [5. Community Forum](#5-community-forum)
     - [6. Notifications](#6-notifications)
@@ -77,7 +77,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 - **2.1**: The system shall allow users to create, assign, update, and delete gardening tasks.  
 - **2.2**: Users shall be able to track task progress with status updates (e.g., "Pending," "In Progress," "Completed").  
-- **2.3**: The system shall provide a set of predefined task types (system-defined): harvest and maintanence schedules, and users shall have the option to create custom (user-defined) task types.
+- **2.3**: The system shall provide a set of predefined task types (system-defined) and users shall have the option to create custom (user-defined) task types.
 - **2.4**: The system shall have tasks with a title, description, and optional deadline.  
 - **2.5**: The system shall allow users to assign multiple assignees to tasks.
 - **2.6**: The system shall support tasks without assignees, allowing users to self-assign on a voluntary basis.  
@@ -85,12 +85,10 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **2.8**: The system shall send task notifications to assigned users.  
 - **2.9**: The system shall send notifications to task assigners about acceptance or decline of the task.
 
-### **3. Harvest & Maintenance Scheduling**
+### **3. Task Scheduling**
 
-- **3.1**: Users shall be able to log and track harvest data (e.g., plant type, quantity, date).  
-- **3.2**: The system shall allow users to schedule maintenance tasks.  
-- **3.3**: The system shall send automated maintenance reminders to users based on scheduled maintenance tasks.
-- **3.4**: The system shall support a calendar structure for scheduling tasks and maintenance based on specific dates.  
+- **3.1**: The system shall allow users to schedule periodical tasks with a period of choice.
+- **3.2**: The system shall support a calendar structure for periodic and aperiodic tasks based on periods and deadlines.
 
 ### **4. Weather-Based Gardening Reminders**
 
@@ -102,16 +100,17 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **5.1**: Users shall be able to create, edit, and delete discussion posts.  
 - **5.2**: Users shall be able to comment on forum posts.  
 - **5.3**: The system shall provide system administrators and moderators with moderation rights, including the ability to delete inappropriate content.  
-- **5.4**: The system shall provide moderators with authorization to delete inappropriate content, manage user reports and alter forum posts.  
+- **5.4**: The system shall provide moderators with authorization to delete inappropriate content and manage user reports.  
 - **5.5**: The system shall provide read-only access to public forum posts for guests.  
-- **5.6**: Members shall be able to report inappropriate posts and users to moderators.  
-- **5.6**: The system shall provide garden-spesific communication spaces to facilitate communication and coordination within a garden.
+- **5.6**: Members shall be able to report inappropriate posts and users to moderators.
 
 ### **6. Notifications**
 
-- **6.1**: The system shall in-app notifications for task updates, weather alerts, and forum activity.  
-- **6.2**: Users shall have the option to enable or disable specific notifications individually.  
-- **6.3**: The system shall **send** notifications for tasks nearing their deadlines.  
+- **6.1**: The system shall in-app notifications for task updates, weather alerts, receiving followers and forum activity.  
+- **6.2**: Users shall have the option to enable or disable notifications.  
+- **6.3**: The system shall **send** notifications for tasks nearing their deadlines.
+- **6.4**: The system shall **send** notifications to garden managers upon a member requests to join their garden.
+- **6.5**: The system shall **send** notifications to garden members upon being accepted to the garden.
 
 ### **7. Role-Based Access Control**
 
@@ -130,8 +129,8 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 #### **7.1.3 Moderator Role**
 
 - **7.1.3.1**: The system shall support a variable number of **Moderators**.  
-- **7.1.3.2**: The system shall let **Moderators** manage forum content, including deleting inappropriate posts and alter posts.  
-- **7.1.3.3**: The system shall let **Moderators** receive user reports and take appropriate actions.  
+- **7.1.3.2**: The system shall let **Moderators** manage forum content, including deleting inappropriate posts and comments.  
+- **7.1.3.3**: The system shall let **Moderators** receive user reports and take appropriate actions.
 - **7.1.3.4**: The system shall let **Moderators** remove gardens based on user reports or observed violations.  
 - **7.1.3.5**: The system shall let **Moderators** ban users who abuse the system.  
 
@@ -143,19 +142,15 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **7.1.4.4**: The system shall let **Members** create a garden.  
 - **7.1.4.5**: The system shall let **Members** create, assign, and track tasks within the gardens they manage.  
 - **7.1.4.6**: The system shall let **Members** create and comment on forum posts.  
-- **7.1.4.7**: The system shall let **Members** edit only their own profile information.  
-- **7.1.4.8**: The system shall let **Members** log, view, and update harvest and maintenance schedules within the gardens they belong to.  
-- **7.1.4.9**: The system shall let **Members** receive relevant notifications about tasks, posts, and garden activities.  
-- **7.1.4.10**: The system shall let **Members** accept or decline tasks assigned to them.  
+- **7.1.4.7**: The system shall let **Members** edit only their own profile information.
+- **7.1.4.8**: The system shall let **Members** accept or decline tasks assigned to them.
 
 #### **7.1.5 Guest Role**
 
 - **7.1.5.1**: The system shall let **Guests** (users without an account) have read-only access to public forum posts.  
 - **7.1.5.2**: The system shall let **Guests** have read-only access to basic garden information (garden name, location etc.).  
-- **7.1.5.3**: The system shall not let **Guests** create or edit tasks; they may only view task summaries if publicly accessible.  
-- **7.1.5.4**: The system shall not let **Guests** post or comment on the forum.  
-- **7.1.5.5**: The system shall not let **Guests** view harvest or maintenance scheduling information.  
-- **7.1.5.6**: The system shall let **Guests** upgrade to **Member** status via the registration process.  
+- **7.1.5.3**: The system shall not let **Guests** create or edit tasks.
+- **7.1.5.4**: The system shall let **Guests** upgrade to **Member** status via the registration process.  
 
 #### **7.2 Garden Management**
 
@@ -165,18 +160,15 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - **7.2.1.2**: The system shall let **Managers** assign tasks to members of the garden.
 - **7.2.1.3**: The system shall let **Managers** accept or remove members from their garden.  
 - **7.2.1.4**: The system shall let **Managers** appoint other **Members** as additional **Managers** of the garden.  
-- **7.2.1.5**: The system shall let **Managers** access to create, modify, and delete tasks.  
-- **7.2.1.6**: The system shall let **Managers** view, edit, and delete any harvest or maintenance schedules for their garden.
-- **7.2.1.7**: The system shall let **Managers** create custom task types.  
-- **7.2.1.8**: The system shall allow Managers to edit or delete any event within their garden. Event Managers shall be able to edit or delete only the events they created.
+- **7.2.1.5**: The system shall let **Managers** access to create, modify, and delete tasks.
+- **7.2.1.6**: The system shall let **Managers** create custom task types.  
 
 #### **7.2.2 Worker Role**
 
 - **7.2.2.1**: The system shall let **Members** who are accepted into a garden shall become **Workers** in that garden.  
 - **7.2.2.2**: The system shall let **Workers** accept or decline tasks assigned by a **Manager**.  
-- **7.2.2.3**: The system shall let **Workers** update the status of tasks assigned to them.  
-- **7.2.2.4**: The system shall let **Workers** log, view, and update harvest and maintenance schedules for tasks assigned to them.  
-- **7.2.2.5**: The system shall let **Workers** post and comment on forum posts within the gardens they belong to.
+- **7.2.2.3**: The system shall let **Workers** update the status of tasks assigned to them.
+- **7.2.2.4**: The system shall allow **Workers** to create events within their garden.
 
 ### **8.Garden Features**
 
@@ -208,7 +200,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 ### 11. Availability
 
 - **11.1**: The system shall have an uptime of 99.9%.
-- **11.2**: Data backups shall be performed daily.
+- **11.2**: Data backups shall be performed periodically.
 - **11.3**: The system shall process synchronized data and provide updated information to the user.
 
 ### 12. Maintainability
@@ -232,7 +224,7 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 - **14.1**: The system shall support a broad range of assistive technologies, including but not limited to screen readers, voice control interfaces, and full keyboard-only navigation, to ensure accessibility for users with diverse abilities.  
 - **14.2**: T The system shall support a map for addresses to enhance user experience and improve accessibility.
-- **14.3**: The system shall provide configurable **user accessibility preferences**, including options to adjust font size, color contrast, and interface language.  
+- **14.3**: The system shall provide configurable **user accessibility preferences**, including options to adjust font size, color contrast, and interface language.
 - **14.4**: The system shall offer multiple **theme options** (light mode, dark mode, and a high-contrast accessibility mode), allowing users to select a display that best suits their visual needs.  
 - **14.5**: The system shall support the inclusion and display of images within garden pages and forum posts to facilitate problem-solving, improve content discoverability, and reduce language barriers.  
 
@@ -241,11 +233,11 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 ### 15. Valuing Contributions and Encouraging Participation
 
 - **15.1**: The system shall implement a recognition mechanism that awards badges, achievements, or “Top Contributor” labels to users based on their activity, attended events and engagement within the platform.  
-- **15.2**: The system shall support user engagement features such as likes, reactions, and upvotes for forum posts and comments to promote community interaction.  
+- **15.2**: The system shall support user engagement features such as likes, reactions, and upvotes for forum posts and comments to promote community interaction.
 - **15.3**: The system shall provide a “best answer” selection feature for forum questions to highlight high-quality contributions.  
 - **15.4**: The system shall deliver in-app notifications to users when their contributions receive engagement (e.g., likes, replies, upvotes) or when activity-based milestones are achieved.  
-- **15.5**: The system shall display personalized feedback indicating the impact of a user’s contributions on garden progress (e.g., “Your completed task increased the harvest yield by 20%”).  
-- **15.6**: The system shall include impact summaries on user profile pages that visualize cumulative contributions and achievements to encourage ongoing participation.  
+- **15.5**: The system shall display personalized feedback indicating the impact of a user’s contributions on garden progress (e.g., “Your completed task increased the harvest yield by 20%”).
+- **15.6**: The system shall include impact summaries on user profile pages that visualize cumulative contributions and achievements to encourage ongoing participation.
 
 ### 16. Internationalization and Localization
 
@@ -275,10 +267,9 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 - 17.1.1: The system shall collect only the minimum personal data necessary for functionality (e.g., username, email, location if provided voluntarily).
 - 17.1.2: The system shall apply anonymization or pseudonymization techniques to protect personally identifiable information (PII) wherever feasible (e.g., analytics, reporting).
 - 17.1.3: The system shall obtain explicit user consent before collecting or processing personal data.
-- 17.1.4: The system shall allow users to view, download, and delete their data in compliance with privacy regulations such as the GDPR and CCPA.
-- 17.1.5: The system shall clearly communicate how user data is collected, used, and shared through a transparent Privacy Policy.
-- 17.1.6: The system shall provide user-controlled privacy settings (e.g., controlling profile visibility, data sharing preferences).
-- 17.1.7: The system shall employ masking the exact location of a garden and only support neighboring information in order to avoid exposing a user's exactlocation.
+- 17.1.4: The system shall clearly communicate how user data is collected, used, and shared through a transparent Privacy Policy.
+- 17.1.5: The system shall provide user-controlled privacy settings (e.g., controlling profile visibility, data sharing preferences).
+- 17.1.6: The system shall employ masking the exact location of a user and only support neighboring information in order to avoid exposing a user's exact location.
 
 #### **17.2 Transparency & Accountability**
 
