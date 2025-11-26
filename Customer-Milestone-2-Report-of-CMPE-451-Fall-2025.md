@@ -187,6 +187,43 @@ I took the initiative to set up complete Firebase infrastructure for both develo
 
 ### Fatih Demir
 
+- **Responsibilities**: My main responsibilities centered on full-stack development across the frontend and backend. I contributed to feature development on both sides of the stack and actively participated in labs. I also helped diagnose and resolve critical issues in the general flows. In addition, I supported the improvement of test coverage by contributing to unit testing and related test implementations.
+
+- **Main Contributions**: I implemented the full notification system, including both push notifications and in-app delivery. I reviewed and provided feedback on key backend pull requests, ensuring consistency and reliability across the codebase. I contributed to test quality by adding unit tests and scenario tests, and I supported the team by helping diagnose and resolve several critical bugs affecting core functionality.
+
+
+- **Code-related significant issues**:
+ 
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+
+
+- **Non-code-related significant issues**:
+
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+
+
+- **Pull requests that you have created, merged, and reviewed**:
+  - **Created**:
+      
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+  
+  - **Reviewed and merged**: 
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      
+  - **Conflicts**: Whenever I encountered a conflict in a PR, I requested changes from the assignee, asking them to merge the develop branch into their branch to resolve the conflicts.
+
+- **Additional information**:
+    - Participated in lectures and lab sessions, contributing to project planning and task management through the GitHub Projects board.
+    - Actively engaged in team discussions to maintain consistent project planning.
+    - Updated and refined some necessary wiki documents in order to ensure documentation alignment with the current development status.
+    - I always added tests/unit tests to my PRs.
+
+
+
 ### Bora Depecik
 
 ### Ahmet Ayberk Durak
