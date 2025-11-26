@@ -136,7 +136,6 @@ We have UI/UX tests for the frontend and mobile written [here](https://github.co
 * They ensure that the application is not only functional but also usable and enjoyable, which is critical for user retention and satisfaction.
 
 ## 10. Individual Contributions
-
 ### Süleyman Tolga Acar
 
 **Responsibilities:**  
@@ -183,3 +182,21 @@ I encountered a minor conflict in the chat backend due to file restructuring in 
 
 **Additional information:**  
 I took the initiative to set up complete Firebase infrastructure for both development and production environments, including Firestore rules and deployment configurations, to prevent data conflicts and ensure a stable testing environment for the team.
+
+### Eymen Celikturk
+
+### Fatih Demir
+
+### Bora Depecik
+
+### Ahmet Ayberk Durak
+
+### Dağhan Erdönmez
+
+### Şimal Güven
+
+### Bahadır Kuşcan
+
+### Basak Tepe
+
+### Ceylanberk Tola
