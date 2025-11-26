@@ -105,7 +105,7 @@ We have end-to-end tests for the frontend. We use `selenium` for testing.
 
 ### 9.4 UI/UX Tests
 
-We have UI/UX tests for the frontend and mobile written [here]() as manual tests.
+We have UI/UX tests for the frontend and mobile written [here](https://github.com/bounswe/bounswe2025group1/wiki/UI-UX-Tests) as manual tests.
 
 **Why did you choose these specific test cases?**
 
@@ -113,7 +113,7 @@ We have UI/UX tests for the frontend and mobile written [here]() as manual tests
 
 **What user scenarios or potential failure points are they validating?**
 
-* Validating the look and feel, responsiveness on different devices, intuitive navigation, and accessibility. Failure points include confusing UI elements, layout shifts, poor color contrast, and "janky" animations.
+* Validating the look and feel, responsiveness on different devices, intuitive navigation, and accessibility. Failure points include confusing UI elements, layout shifts, poor color contrast, and janky animations.
 
 **How do your tests collectively ensure the core functionality of your application?**
 
