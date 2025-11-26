@@ -50,6 +50,7 @@
 | 1.3     | Başak | 19/03/2025 | Bahadır | Employ changes from moodle feedback |
 | 1.4     | Bahadır | 19/03/2025 | - | Revision After Review: Elaborations and Fixes |
 | 1.5     | Tolga | 08/10/2025 | - | Collaborative updates to requirements of 451 |
+| 1.6     | Bahadır | 26/11/2025 | - | MVP Milestone Update |
 
 ## Introduction
 
