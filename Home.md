@@ -51,6 +51,8 @@ Meet our team members and explore their contributions:
 - [Meeting 6 - 07.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-6-Notes)
 - [Meeting 7- 14.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-Notes-7)
 - [Meeting 8- 29.10.2025](https://github.com/bounswe/bounswe2025group1/wiki/Weekly-Meeting-Notes-8)
+- [Meeting 9 - 04.11.2025](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-9)
+
 
 ## 📁🌱🪴 Project
 ### 🌿 Requirements 
