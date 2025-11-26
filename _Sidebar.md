@@ -14,7 +14,7 @@
 
 ## 🛠️ Milestone Reports
 - [Infrastructure Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report)
-- [Customer Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-2-Report)
+- [Customer Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
 
 ## 📄 Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
