@@ -11,8 +11,10 @@
 - [Fatih Demir](https://github.com/bounswe/bounswe2025group1/wiki/Fatih-Demir)
 - [Dağhan Erdönmez](https://github.com/bounswe/bounswe2025group1/wiki/Daghan-Erdonmez)
 - [Bora Depecik](https://github.com/bounswe/bounswe2025group1/wiki/Bora-Depecik)
+
 ## 🛠️ Milestone Reports
 - [Infrastructure Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report)
+- [Customer Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-2-Report)
 
 ## 📄 Templates
 - [Team Members Template](https://github.com/bounswe/bounswe2025group1/wiki/Team-Members-Template)
@@ -63,6 +65,10 @@
 - [Week 7 (3 November - 9 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9003%E2%80%90SuleymanTolgaAcar)
 - [Week 8 (10 November - 16 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9010%E2%80%90SuleymanTolgaAcar)
 - [Week 9 (17 November - 23 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9017%E2%80%90SuleymanTolgaAcar)
+- [Week 10 (24 November - 30 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9024%E2%80%90SuleymanTolgaAcar)
+- [Week 11 (30 November - 6 December)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9030%E2%80%90SuleymanTolgaAcar)
+- [Week 12 (7 December - 13 December)](https://github.com/bounswe/bounswe2025group1/wiki/12%E2%80%9007%E2%80%90SuleymanTolgaAcar)
+- [Week 13 (14 December - 20 December)](https://github.com/bounswe/bounswe2025group1/wiki/12%E2%80%9014%E2%80%90SuleymanTolgaAcar)
 
 </details>
 
