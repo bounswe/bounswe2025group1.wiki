@@ -1,4 +1,4 @@
-# Milestone Review
+# Customer Milestone 2 Review
 
 ## 1. Summary of Customer Feedback and Reflections
 
@@ -44,7 +44,7 @@
 
 We have unit tests for each component and page in the frontend named `<component_name>.test.jsx` located next to the component. We use `vitest` with `react-testing-library` for testing and [`istanbul`](https://istanbul.js.org/) for coverage report.
 
-**Unit Test Coverage:** 93.58%
+**Unit Test Coverage:** 68.82%
 
 #### 9.1.2 Backend Unit Tests
 
@@ -69,7 +69,7 @@ We have unit tests for components and pages in the mobile app named `<component_
 
 **How do your tests collectively ensure the core functionality of your application?**
 
-* By covering a high percentage of statements (93-95%), unit tests ensure that the building blocks of the application are robust. This minimizes the risk of bugs in individual functions and classes, providing a solid foundation for higher-level features.
+* By covering a high percentage of statements, unit tests ensure that the building blocks of the application are robust. This minimizes the risk of bugs in individual functions and classes, providing a solid foundation for higher-level features.
 
 ### 9.2 Integration Tests
 
@@ -120,3 +120,50 @@ We have UI/UX tests for the frontend and mobile written [here]() as manual tests
 * They ensure that the application is not only functional but also usable and enjoyable, which is critical for user retention and satisfaction.
 
 ## 10. Individual Contributions
+
+### Süleyman Tolga Acar
+
+**Responsibilities:**  
+My primary responsibilities included full-stack development with a focus on Frontend and Backend integration. I took ownership of implementing the real-time Chat feature across web, backend, and mobile platforms. I implemented user-facing features such as the Infohub page and Terms & Conditions popup, enhanced the notification system with Firebase deeplinks, and participated in code reviews and debugging critical issues in the Task Board and Authentication flows. I was also responsible for establishing the Frontend testing infrastructure by configuring Vitest and implementing comprehensive unit tests.
+
+**Main contributions:**  
+My main contributions centered around three key areas: feature development, infrastructure setup, and quality assurance. I implemented the end-to-end Chat feature using real-time messaging with Firestore database from Firebase and an intuitive chat interface on the frontend. I also implemented the Infohub page with full localization support, added a Terms and Conditions popup to the registration flow, and enhanced user engagement by implementing deeplinks in Firebase notifications. Additionally, I resolved several critical bugs including the Task Board drag-and-drop update issue, the "add task" button visibility bug, and authentication context issues on registration. I significantly improved code quality by configuring Vitest for the frontend and writing comprehensive unit tests for over 10 critical components including `GardenCard`, `GardenModal`, `ImageGallery`, `PostCard`, `PostComposer`, `TaskBoard`, and `TaskWidget`.
+
+**Significant issues:**  
+
+**Code-related:**
+1.  **Chat Feature Implementation ([Issue #357](https://github.com/bounswe/bounswe2025group1/issues/357), [PR #356](https://github.com/bounswe/bounswe2025group1/pull/356)):** I designed and implemented a complete real-time chat system using Firestore database from Firebase. On the frontend, I built a responsive chat interface with real-time message updates. I coordinated with the mobile team to ensure the chat feature works seamlessly across platforms.
+
+2.  **Notification Deeplinks ([Issue #419](https://github.com/bounswe/bounswe2025group1/issues/419), [PR #420](https://github.com/bounswe/bounswe2025group1/pull/420)):** I implemented a deeplink system for Firebase notifications that improved user experience significantly. On the backend, I modified notification creation to include deeplink URLs with different patterns for different notification types (e.g., `/garden/{id}` for invitations, `/forum/{id}` for comments). On the frontend, I implemented a notification handler that parses deeplink URLs and navigates users to the appropriate page with correct context loaded, transforming notifications into actionable navigation tools.
+
+3.  **Frontend Testing Infrastructure & Coverage ([Issue #365](https://github.com/bounswe/bounswe2025group1/issues/365), [PR #372](https://github.com/bounswe/bounswe2025group1/pull/372)):** I established a robust testing infrastructure by configuring Vitest with React Testing Library and Istanbul for coverage reporting. I resolved critical i18n integration issues causing test failures and systematically wrote comprehensive unit tests for 10+ components covering rendering, user interactions, loading/error states, and edge cases. I analyzed coverage reports to identify untested code paths and increased the code coverage.
+
+**Non-code-related:**
+1.  **Manual Testing & Bug Analysis:** I conducted extensive manual testing of the frontend application, leading to the discovery and documentation of several critical bugs. Most notably, I identified and analyzed the registration auth context issue ([Issue #379](https://github.com/bounswe/bounswe2025group1/issues/379)), where newly registered users weren't being properly logged in. I documented the bug with reproduction steps and proposed solutions.
+
+2.  **API Documentation Review:** I performed a comprehensive review of the Swagger API documentation ([PR #409](https://github.com/bounswe/bounswe2025group1/pull/409)) to ensure accuracy and completeness. I verified that all endpoints were properly documented with correct request/response schemas, authentication requirements, and error responses, ensuring consistency between the backend implementation and the API contract for frontend and mobile teams.
+
+3.  **Firebase Infrastructure Setup:** I set up both development and production Firebase projects ([Issue #401](https://github.com/bounswe/bounswe2025group1/issues/401)), configuring Firestore database rules, and deployment settings for both environments. I also configured Firebase project settings across all three platforms (frontend, backend, and mobile) to use environment-specific credentials. This complete infrastructure setup enabled real-time chat functionality, push notifications, and provided a safer development environment that prevented accidental data pollution in production.
+
+**Pull requests that you have created, merged, or reviewed:**
+-   **Created:**
+    -   [PR #356](https://github.com/bounswe/bounswe2025group1/pull/356): Implemented chat feature for frontend, mobile and backend.
+    -   [PR #353](https://github.com/bounswe/bounswe2025group1/pull/353): Added button to filter posts by followed users and backend support.
+    -   [PR #352](https://github.com/bounswe/bounswe2025group1/pull/352): Fixed "add task" button visibility logic.
+    -   [PR #351](https://github.com/bounswe/bounswe2025group1/pull/351): Fixed task board update bug and backend visibility logic.
+    -   [PR #372](https://github.com/bounswe/bounswe2025group1/pull/372): Configured Vitest and added unit tests for multiple components.
+    -   [PR #375](https://github.com/bounswe/bounswe2025group1/pull/375): Fixed chat user cache on logout and register auth context.
+    -   [PR #374](https://github.com/bounswe/bounswe2025group1/pull/374): Fixed import issue in chat backend.
+    -   [PR #399](https://github.com/bounswe/bounswe2025group1/pull/399): Implemented Frontend infohub page with localization.
+    -   [PR #420](https://github.com/bounswe/bounswe2025group1/pull/420): Implemented deeplinks for Firebase notifications.
+    -   [PR #402](https://github.com/bounswe/bounswe2025group1/pull/402): Implemented terms and conditions popup.
+-   **Reviewed:**
+    -   [PR #376](https://github.com/bounswe/bounswe2025group1/pull/376): Reviewed and improved changes for Issue #390 (localization/UI).
+    -   [PR #409](https://github.com/bounswe/bounswe2025group1/pull/409): Reviewed Swagger API documentation.
+    -   [PR #397](https://github.com/bounswe/bounswe2025group1/pull/397): Reviewed frontend unit test improvements.
+
+**If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.**  
+I encountered a minor conflict in the chat backend due to file restructuring in another branch (addressed in [PR #374](https://github.com/bounswe/bounswe2025group1/pull/374)). I resolved this by updating the import paths to match the new structure. Generally, conflicts were resolved by communicating with backend team and merging carefully.
+
+**Additional information:**  
+I took the initiative to set up complete Firebase infrastructure for both development and production environments, including Firestore rules and deployment configurations, to prevent data conflicts and ensure a stable testing environment for the team.
