@@ -3,6 +3,18 @@
 ## 1. Summary of Customer Feedback and Reflections
 
 ## 2. List and Status of Project Deliverables
+| Deliverable | Description / Link | Status |
+|--------------|--------------------|-------|
+| **Revised Software Requirements Specification (SRS)** | [SRS](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements) | Done | 
+| **Revised Software Design (UML Diagrams)** | [Software Design](https://github.com/bounswe/bounswe2025group1/wiki#-design) |Done | 
+| **Communication Plan** | [Communication Plan](https://github.com/bounswe/bounswe2025group1/wiki#%E2%80%8D-communication-plan) |Done | 
+|**Contribution Guidelines**| [Contribution Guidelines](https://github.com/bounswe/bounswe2025group1/wiki/Contribution-Guidelines)|Done | 
+| **Project Plan** | [Project Plan](https://github.com/orgs/bounswe/projects/119) |Done | 
+| **Weekly Reports and Meeting Notes** | [Meeting Reports](https://github.com/bounswe/bounswe2025group1/wiki#-meeting-reports) |Done | 
+| **Milestone Review** | [MVP Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025) |Done | 
+| **Individual Contributions** | [Individual Contributions](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#10-individual-contributions) |Done | 
+| **Pre-release Version of Software** | [Release Tag](https://github.com/bounswe/bounswe2025group1/releases/tag/customer-milestone-2_cmpe451-fall2025) |Done | 
+
 
 ## 3. Evaluation of the Status of Deliverables and Impact on Project Plan
 
