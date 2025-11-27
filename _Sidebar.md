@@ -229,8 +229,9 @@
 - [Sequence Diagram #3 - Forum Management](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram-%233-%E2%80%90-Forum-Management)
 - [Sequence Diagram #4 - User Profile Management](https://github.com/bounswe/bounswe2025group1/wiki/Sequence-Diagram-%234-%E2%80%90-User-Profile-Management)
 
-### UI/UX Tests
+### Test Documentations
 - [UI/UX Tests](https://github.com/bounswe/bounswe2025group1/wiki/ui-ux-tests)
+- [E2E Selenium Tests](https://github.com/bounswe/bounswe2025group1/wiki/E2E-tests-with-Selenium)
 
 ## 📚 Resources
 - [Git/Github](https://github.com/bounswe/bounswe2025group1/wiki/Git-Resources)
