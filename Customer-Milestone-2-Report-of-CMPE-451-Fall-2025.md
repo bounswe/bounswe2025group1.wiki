@@ -501,6 +501,8 @@ I took the initiative to set up complete Firebase infrastructure for both develo
       | Frontend Info Hub Page  |[#399](https://github.com/bounswe/bounswe2025group1/pull/399)|
       | Frontend Terms & Conditions Popup |[#402](https://github.com/bounswe/bounswe2025group1/pull/402)|
       | Implement Deeplinks for Push Notifications |[#420](https://github.com/bounswe/bounswe2025group1/pull/420)|
+      | Increase Frontend Unit Test Coverage |[#444](https://github.com/bounswe/bounswe2025group1/pull/444)|
+
 
   - **Conflicts**: In our team the author of the PR solves the conflicts and in the 2 PRs that I've authored in this milestone the only conflicts I had was simple **not actually conflict** conflicts that I've solved by just reading through the code and selecting **something** against **nothing**. As I've just mentioned above, I am not aware of the types of conflicts in the PRs that I've reviewed and merged as they were already handled by the author.
 
