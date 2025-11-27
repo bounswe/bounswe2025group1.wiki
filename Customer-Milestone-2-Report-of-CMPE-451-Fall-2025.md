@@ -255,7 +255,7 @@ I took the initiative to set up complete Firebase infrastructure for both develo
       | Merge Dev Into Main |[#430](https://github.com/bounswe/bounswe2025group1/pull/430)|
 
       
-  - **Conflicts**: Whenever I encountered a conflict in a PR, I requested changes from the assignee, asking them to merge the develop branch into their branch to resolve the conflicts. After that, I test the new version in my local development setup before giving the final approve.
+  - **Conflicts**: Whenever I encountered a conflict in a PR, I requested changes from the assignee, asking them to merge the develop branch into their branch to resolve the conflicts. After that, I tested the new version in my local development setup before giving the final approve.
 
 - **Additional information**:
     - Participated in lectures and lab sessions, contributing to project planning and task management through the GitHub Projects board.
