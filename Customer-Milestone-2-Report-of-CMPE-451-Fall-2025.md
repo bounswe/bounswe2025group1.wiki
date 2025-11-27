@@ -26,6 +26,139 @@ The completion of these deliverables confirms that development progress is align
 
 ## 5. Requirements Addressed in this Milestone
 
+| Requirement Number | Description | Status |
+|-------------------|-------------|---------|
+| **1.1** | Users shall be able to register and create an account using email, username, name, surname, password, and optional location information. | ⏮ COMPLETED PREVIOUSLY |
+| **1.2** | The system shall allow users to log in and log out securely. | ⏮ COMPLETED PREVIOUSLY |
+| **1.3** | Users shall be able to edit all their profile information. | ⏮ COMPLETED PREVIOUSLY |
+| **1.4** | Users shall be able to upload optional profile pictures. | ⏮ COMPLETED PREVIOUSLY |
+| **1.5** | Users shall be able to follow other users. | ⏮ COMPLETED PREVIOUSLY |
+| **1.6** | Users shall be able to filter the forum feed to display only posts from users they follow. | ✅ COMPLETED |
+| **1.7** | The system shall recommend nearby gardens for users who provided their location information. | ✅ COMPLETED |
+| **2.1** | The system shall allow users to create, assign, update, and delete gardening tasks. | ⏮ COMPLETED PREVIOUSLY |
+| **2.2** | Users shall be able to track task progress with status updates (e.g., "Pending," "In Progress," "Completed"). | ⏮ COMPLETED PREVIOUSLY |
+| **2.3** | The system shall provide a set of predefined task types (system-defined) and users shall have the option to create custom (user-defined) task types. | ✅ COMPLETED |
+| **2.4** | The system shall have tasks with a title, description, and optional deadline. | ⏮ COMPLETED PREVIOUSLY |
+| **2.5** | The system shall allow users to assign multiple assignees to tasks. | ❌ NOT STARTED |
+| **2.6** | The system shall support tasks without assignees, allowing users to self-assign on a voluntary basis. | ⏮ COMPLETED PREVIOUSLY |
+| **2.7** | Users shall be able to accept or decline tasks assigned to them. | ⏮ COMPLETED PREVIOUSLY |
+| **2.8** | The system shall send task notifications to assigned users. | ✅ COMPLETED |
+| **2.9** | The system shall send notifications to task assigners about acceptance or decline of the task. | ✅ COMPLETED |
+| **3.1** | The system shall allow users to schedule periodical tasks with a period of choice. | ❌ NOT STARTED |
+| **3.2** | The system shall support a calendar structure for periodic and aperiodic tasks based on periods and deadlines. | ⏮ COMPLETED PREVIOUSLY |
+| **4.1** | The system shall integrate with a weather API to fetch real-time weather data. | ⏮ COMPLETED PREVIOUSLY |
+| **4.2** | Users shall receive automated gardening reminders based on weather conditions from API. | ⏱️ IN PROGRESS |
+| **5.1** | Users shall be able to create, edit, and delete discussion posts. | ⏮ COMPLETED PREVIOUSLY |
+| **5.2** | Users shall be able to comment on forum posts. | ⏮ COMPLETED PREVIOUSLY |
+| **5.3** | The system shall provide system administrators and moderators with moderation rights, including the ability to delete inappropriate content. | ✅ COMPLETED |
+| **5.4** | The system shall provide moderators with authorization to delete inappropriate content and manage user reports. | ✅ COMPLETED |
+| **5.5** | The system shall provide read-only access to public forum posts for guests. | ⏮ COMPLETED PREVIOUSLY |
+| **5.6** | Members shall be able to report inappropriate posts and users to moderators. | ⏱️ IN PROGRESS |
+| **6.1** | The system shall in-app notifications for task updates, weather alerts, receiving followers and forum activity. | ✅ COMPLETED |
+| **6.2** | Users shall have the option to enable or disable notifications. | ✅ COMPLETED |
+| **6.3** | The system shall send notifications for tasks nearing their deadlines. | ✅ COMPLETED |
+| **6.4** | The system shall send notifications to garden managers upon a member requests to join their garden. | ✅ COMPLETED |
+| **6.5** | The system shall send notifications to garden members upon being accepted to the garden. | ✅ COMPLETED |
+| **7.1.1** | The system shall have distinct roles: System Administrator, Moderator, Member, and Guest. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.2.1** | The system shall have a single or a limited number of System Administrator(s) with full control over the platform. | ✅ COMPLETED |
+| **7.1.2.2** | The system shall let System Administrator(s) manage every forum post on the platform. | ✅ COMPLETED |
+| **7.1.2.3** | The system shall let System Administrator(s) manage any title in any garden. | ✅ COMPLETED |
+| **7.1.2.4** | The system shall let System Administrator(s) have the authority to close gardens if abuse of the software is detected. | ✅ COMPLETED |
+| **7.1.2.5** | The system shall let System Administrator(s) manage Moderators and system-related issues exclusively. | ✅ COMPLETED |
+| **7.1.3.1** | The system shall support a variable number of Moderators. | ✅ COMPLETED |
+| **7.1.3.2** | The system shall let Moderators manage forum content, including deleting inappropriate posts and comments. | ✅ COMPLETED |
+| **7.1.3.3** | The system shall let Moderators receive user reports and take appropriate actions. | ✅ COMPLETED |
+| **7.1.3.4** | The system shall let Moderators remove gardens based on user reports or observed violations. | ⏱️ IN PROGRESS |
+| **7.1.3.5** | The system shall let Moderators ban users who abuse the system. | ⏱️ IN PROGRESS |
+| **7.1.4.1** | Users who register to the platform shall automatically become Members. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.4.2** | The system shall let Members request to join a garden. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.4.3** | The system shall let Members leave a garden. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.4.4** | The system shall let Members create a garden. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.4.5** | The system shall let Members create, assign, and track tasks within the gardens they manage. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.4.6** | The system shall let Members create and comment on forum posts. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.4.7** | The system shall let Members edit only their own profile information. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.4.8** | The system shall let Members accept or decline tasks assigned to them. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.5.1** | The system shall let Guests (users without an account) have read-only access to public forum posts. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.5.2** | The system shall let Guests have read-only access to basic garden information (garden name, location etc.). | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.5.3** | The system shall not let Guests create or edit tasks. | ⏮ COMPLETED PREVIOUSLY |
+| **7.1.5.4** | The system shall let Guests upgrade to Member status via the registration process. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.1.1** | The user who creates a garden shall automatically become the Manager of that garden. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.1.2** | The system shall let Managers assign tasks to members of the garden. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.1.3** | The system shall let Managers accept or remove members from their garden. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.1.4** | The system shall let Managers appoint other Members as additional Managers of the garden. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.1.5** | The system shall let Managers access to create, modify, and delete tasks. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.1.6** | The system shall let Managers create custom task types. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.2.1** | The system shall let Members who are accepted into a garden shall become Workers in that garden. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.2.2** | The system shall let Workers accept or decline tasks assigned by a Manager. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.2.3** | The system shall let Workers update the status of tasks assigned to them. | ⏮ COMPLETED PREVIOUSLY |
+| **7.2.2.4** | The system shall allow Workers to create events within their garden. | ✅ COMPLETED |
+| **8.1.1** | The system shall provide a chat section within each garden to support internal communication only among its members. | ✅ COMPLETED |
+| **8.1.2** | The system shall allow Managers to configure chat permissions (e.g., "Manager-only messages" or "All members can write"). | ❌ NOT STARTED |
+| **8.1.3** | The system shall display messages in chronological order, including the sender's name and time. | ✅ COMPLETED |
+| **8.2.1** | The system shall allow garden members to create events within the gardens they belong to. | ✅ COMPLETED |
+| **8.2.2** | The system shall allow event creators to define the event title, description, date, and time. | ✅ COMPLETED |
+| **8.2.3** | The system shall allow event creators to set the visibility level of each event as either Private (visible only to garden members) or Public (visible to all platform users). | ✅ COMPLETED |
+| **8.2.4** | The system shall allow users to vote on their attendance decision (e.g., "Going," "Not Going," "Maybe"). | ✅ COMPLETED |
+| **9.1** | The system shall handle up to 300 concurrent users. | ✅ COMPLETED |
+| **9.2** | The system shall have a response time for critical actions (task creation, forum posting) less than 2 seconds. | ✅ COMPLETED |
+| **10.1** | The UI must be responsive and comply with accessibility standards. | ⏮ COMPLETED PREVIOUSLY |
+| **10.2** | Users shall be able to navigate the system with minimal training. | ⏮ COMPLETED PREVIOUSLY |
+| **11.1** | The system shall have an uptime of 99.9%. | ✅ COMPLETED |
+| **11.2** | Data backups shall be performed periodically. | ⏱️ IN PROGRESS |
+| **11.3** | The system shall process synchronized data and provide updated information to the user. | ⏮ COMPLETED PREVIOUSLY |
+| **12.1** | The system shall follow a modular architecture to facilitate future updates. | ⏮ COMPLETED PREVIOUSLY |
+| **12.2** | Code documentation shall be maintained for all major modules. | ⏮ COMPLETED PREVIOUSLY |
+| **13.1** | The system shall provide descriptive text alternatives for all non-text content (e.g., images, icons, buttons) to ensure compatibility with assistive technologies such as screen readers. | ⏮ COMPLETED PREVIOUSLY |
+| **13.2** | The system shall utilize ARIA attributes (aria-label, aria-describedby, aria-labelledby) where standard HTML semantics are insufficient to provide meaningful descriptions of interactive components. | ⏮ COMPLETED PREVIOUSLY |
+| **13.3** | The system shall ensure a minimum color contrast ratio of 4.5:1 for standard text and 3:1 for large text and graphical elements, in accordance with WCAG 2.1 AA guidelines. | ⏮ COMPLETED PREVIOUSLY |
+| **13.4** | The system shall provide an optional high-contrast mode that can be toggled by the user to improve visibility for users with visual impairments. | ⏮ COMPLETED PREVIOUSLY |
+| **13.5** | The system shall support complete keyboard navigation for all interactive elements, including task management, forum interactions, and profile actions, using standard keyboard keys (Tab, Shift+Tab, Enter, Space). | ⏮ COMPLETED PREVIOUSLY |
+| **13.6** | The system shall use semantic HTML elements (e.g., <main>, <nav>, <header>, <section>, <button>) to enhance compatibility with assistive technologies and improve document structure. | ⏮ COMPLETED PREVIOUSLY |
+| **13.7** | The system shall undergo accessibility testing using major screen readers (e.g., NVDA, VoiceOver) to verify accurate reading order, label associations, and element roles. | ⏱️ IN PROGRESS |
+| **13.8** | The system shall ensure that all user interface components are responsive and adaptable to a variety of screen sizes and device orientations. | ⏮ COMPLETED PREVIOUSLY |
+| **13.9** | The system shall allow text content and images to be resized up to 200% without loss of functionality, truncation, or layout issues. | ❌ NOT STARTED |
+| **14.1** | The system shall support a broad range of assistive technologies, including but not limited to screen readers, voice control interfaces, and full keyboard-only navigation, to ensure accessibility for users with diverse abilities. | ⏮ COMPLETED PREVIOUSLY |
+| **14.2** | The system shall support a map for addresses to enhance user experience and improve accessibility. | ✅ COMPLETED |
+| **14.3** | The system shall provide configurable user accessibility preferences, including options to adjust font size, color contrast, and interface language. | ⏮ COMPLETED PREVIOUSLY |
+| **14.4** | The system shall offer multiple theme options (light mode, dark mode, and a high-contrast accessibility mode), allowing users to select a display that best suits their visual needs. | ⏮ COMPLETED PREVIOUSLY |
+| **14.5** | The system shall support the inclusion and display of images within garden pages and forum posts to facilitate problem-solving, improve content discoverability, and reduce language barriers. | ⏮ COMPLETED PREVIOUSLY |
+| **14.6** | The system shall support display of images with different resolutions to accomodate for different data accesibility and possible connection problems. | ⏮ COMPLETED PREVIOUSLY |
+| **15.1** | The system shall implement a recognition mechanism that awards badges, achievements, or "Top Contributor" labels to users based on their activity, attended events and engagement within the platform. | ✅ COMPLETED |
+| **15.2** | The system shall support user engagement features such as likes, reactions, and upvotes for forum posts and comments to promote community interaction. | ❌ NOT STARTED |
+| **15.3** | The system shall provide a "best answer" selection feature for forum questions to highlight high-quality contributions. | ❌ NOT STARTED |
+| **15.4** | The system shall deliver in-app notifications to users when their contributions receive engagement (e.g., likes, replies, upvotes) or when activity-based milestones are achieved. | ⏱️ IN PROGRESS |
+| **15.5** | The system shall display personalized feedback indicating the impact of a user's contributions on garden progress (e.g., "Your completed task increased the harvest yield by 20%"). | ❌ NOT STARTED |
+| **15.6** | The system shall include impact summaries on user profile pages that visualize cumulative contributions and achievements to encourage ongoing participation. | ❌ NOT STARTED |
+| **16.1.1** | The system shall use a translation framework (e.g., react-i18next) to separate UI text from code and store it in language resource files. | ⏮ COMPLETED PREVIOUSLY |
+| **16.1.2** | The system shall avoid hardcoded text in components; instead, all UI text shall reference translation keys. | ⏮ COMPLETED PREVIOUSLY |
+| **16.2.1** | The system shall support both left-to-right (LTR) and right-to-left (RTL) script layouts. | ✅ COMPLETED |
+| **16.2.2** | The system shall correctly mirror UI layouts for RTL languages such as Arabic or Hebrew. | ✅ COMPLETED |
+| **16.3.1** | The system shall use internationalization APIs (e.g., Intl.DateTimeFormat, Intl.NumberFormat) to display dates, times, numbers, and measurement units according to the user's locale. | ⏮ COMPLETED PREVIOUSLY |
+| **16.3.2** | The system shall store dates and times in a standardized format (e.g., ISO 8601) and convert them to locale-specific formats for display. | ⏮ COMPLETED PREVIOUSLY |
+| **16.4.1** | The system shall include a lang attribute in the root HTML element and dynamically update it based on the selected language. | ⏮ COMPLETED PREVIOUSLY |
+| **17.1.1** | The system shall collect only the minimum personal data necessary for functionality (e.g., username, email, location if provided voluntarily). | ⏮ COMPLETED PREVIOUSLY |
+| **17.1.2** | The system shall apply anonymization or pseudonymization techniques to protect personally identifiable information (PII) wherever feasible (e.g., analytics, reporting). | ⏱️ IN PROGRESS |
+| **17.1.3** | The system shall obtain explicit user consent before collecting or processing personal data. | ✅ COMPLETED |
+| **17.1.4** | The system shall clearly communicate how user data is collected, used, and shared through a transparent Privacy Policy. | ✅ COMPLETED |
+| **17.1.5** | The system shall provide user-controlled privacy settings (e.g., controlling profile visibility, data sharing preferences). | ❌ NOT STARTED |
+| **17.1.6** | The system shall employ masking the exact location of a user and only support neighboring information in order to avoid exposing a user's exact location. | ❌ NOT STARTED |
+| **17.2.1** | The system shall make data flows and system decisions transparent and explainable to users. | ✅ COMPLETED |
+| **17.2.2** | The system shall maintain logs of all significant automated actions to ensure auditability. | ✅ COMPLETED |
+| **17.2.3** | The system shall document the assumptions, limitations, and potential biases of algorithms used. | ✅ COMPLETED |
+| **17.3.1** | The system shall be designed and tested to avoid reinforcing social, cultural, or demographic biases in datasets or user interactions. | ✅ COMPLETED |
+| **17.3.2** | The system shall ensure equitable access and experience for users across diverse demographics, languages, and abilities. | ⏮ COMPLETED PREVIOUSLY |
+| **17.3.3** | The system shall be periodically audited for fairness and unintended harms. | ⏱️ IN PROGRESS |
+| **17.3.4** | All public contributions and user recognition features (e.g., badges, achievements) shall be awarded based on transparent, merit-based criteria. | ✅ COMPLETED |
+| **17.4.1** | All communication shall be encrypted via HTTPS/TLS. | ⏮ COMPLETED PREVIOUSLY |
+| **17.4.2** | Confidential data (e.g. passwords) shall not be stored as plain-text, strong encryption/hashing algorithms shall be used (e.g. SHA-256). | ⏮ COMPLETED PREVIOUSLY |
+| **17.4.3** | The system shall implement multi-layered access control, ensuring that users can access only the data necessary for their role. | ⏱️ IN PROGRESS |
+| **17.4.4** | The system shall enforce strong authentication mechanisms (e.g., multi-factor authentication). | ❌ NOT STARTED |
+| **17.4.5** | The system shall delete location data upon the user's request. | ✅ COMPLETED |
+| **17.4.6** | Regular security audits and penetration tests shall be conducted to assess and enhance the robustness of the platform's security posture. | ❌ NOT STARTED |
+| **17.4.7** | Latest available versions of development tools (frameworks, libraries etc.) shall be used. | ✅ COMPLETED |
+| **17.4.8** | PoLP (Principle of Least Privilege) shall be enforced. | ⏱️ IN PROGRESS |
+
+
 ## 6. Planning and Team Process
 
 ### Changes and Improvements
