@@ -266,7 +266,7 @@ We have integration tests for the API of major features like gardens, tasks and 
 
 ### 9.3 End-to-end (E2E) Tests
 
-We have end-to-end tests for the frontend. We use `selenium` for testing.
+We have end-to-end tests for the frontend, and we use `selenium` for testing. Documentation for our Selenium testing can be found [here](https://github.com/bounswe/bounswe2025group1/wiki/E2E-tests-with-Selenium).
 
 **Why did you choose these specific test cases?**
 
@@ -297,6 +297,7 @@ We have UI/UX tests for the frontend and mobile written [here](https://github.co
 * They ensure that the application is not only functional but also usable and enjoyable, which is critical for user retention and satisfaction.
 
 ## 10. Individual Contributions
+
 ### Süleyman Tolga Acar
 
 **Responsibilities:**  
