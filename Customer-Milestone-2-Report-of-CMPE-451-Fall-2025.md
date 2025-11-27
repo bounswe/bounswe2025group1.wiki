@@ -236,15 +236,26 @@ I took the initiative to set up complete Firebase infrastructure for both develo
 
 - **Pull requests that you have created, merged, and reviewed**:
   - **Created**:
-      
       | PR Name | PR Link  |
       |---------------------------------|-------------------|
+      | Feature/notifications for Web(Frontend) - Comprehensive |[#376](https://github.com/bounswe/bounswe2025group1/pull/376)|
+
   
   - **Reviewed and merged**: 
       | PR Name | PR Link  |
       |---------------------------------|-------------------|
+      | Implement Chat Feature for Frontend, Mobile and Backend |[#356](https://github.com/bounswe/bounswe2025group1/pull/356)|
+      | Fixed Pending Members Creating Tasks Bug in Backend |[#366](https://github.com/bounswe/bounswe2025group1/pull/366)|
+      | Fixed Hanging Gardens With No Members |[#367](https://github.com/bounswe/bounswe2025group1/pull/367)|
+      | Fixed Worker Promotion to Manager |[#368](https://github.com/bounswe/bounswe2025group1/pull/368)|
+      | Added Missing Backend Unit Tests, Fixed Import Paths |[#370](https://github.com/bounswe/bounswe2025group1/pull/370)|
+      | Notification System Fix |[#421](https://github.com/bounswe/bounswe2025group1/pull/421)|
+      | Feature/event badges |[#424](https://github.com/bounswe/bounswe2025group1/pull/424)|
+      | Migration Chain Fix |[#428](https://github.com/bounswe/bounswe2025group1/pull/428)|
+      | Merge Dev Into Main |[#430](https://github.com/bounswe/bounswe2025group1/pull/430)|
+
       
-  - **Conflicts**: Whenever I encountered a conflict in a PR, I requested changes from the assignee, asking them to merge the develop branch into their branch to resolve the conflicts.
+  - **Conflicts**: Whenever I encountered a conflict in a PR, I requested changes from the assignee, asking them to merge the develop branch into their branch to resolve the conflicts. After that, I test the new version in my local development setup before giving the final approve.
 
 - **Additional information**:
     - Participated in lectures and lab sessions, contributing to project planning and task management through the GitHub Projects board.
