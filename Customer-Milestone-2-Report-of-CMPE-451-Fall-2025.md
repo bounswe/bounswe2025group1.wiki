@@ -458,6 +458,51 @@ I took the initiative to set up complete Firebase infrastructure for both develo
 
 ### Dağhan Erdönmez
 
+- Responsibilities: I am a frontend developer. I am responsible for implementing / testing / documenting new features on the web application. I am also responsible of taking part in the organizing / planning phase for the project, keeping track of what needs to be done and how much progress we've done so far.
+
+- Main Contributions: I have implemented the garden events feature (One of my teammates had started implementing it briefly but I took over). Fixed / implemented many unit tests for front end, increased the unit test coverage significantly. Implemented end-to-end tests for frontend using Selenium. Contributed fixing many bugs and quick fixes along the way from the 1st milestone to the 2nd.
+
+- **Code-related significant issues**:
+ 
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+|Garden Events Feature | [#361](https://github.com/bounswe/bounswe2025group1/issues/361)|
+|Fixing Unit Tests|[#405](https://github.com/bounswe/bounswe2025group1/issues/405)|
+|E2E tests using Selenium |[#377](https://github.com/bounswe/bounswe2025group1/issues/377)|
+
+
+- **Non-code-related significant issues**:
+
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+|Organizing Roadmap & Project |[#393](https://github.com/bounswe/bounswe2025group1/issues/393)|
+|MVP Milestone Report - Part 7|[#439](https://github.com/bounswe/bounswe2025group1/issues/439)|
+|Writing Selenium E2E test documentation|[#458](https://github.com/bounswe/bounswe2025group1/issues/458)|
+
+- **Pull requests that you have created, merged, and reviewed**:
+  - **Created**:
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Feature/frontend garden events |[#410](https://github.com/bounswe/bounswe2025group1/pull/410)|
+      | Improve Frontend Unit Tests |[#397](https://github.com/bounswe/bounswe2025group1/pull/397)|
+
+  
+  - **Reviewed and merged**: 
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Fix task board task update bug  |[#351](https://github.com/bounswe/bounswe2025group1/pull/351)|
+      | Show add task button only to accepted members |[#352](https://github.com/bounswe/bounswe2025group1/pull/352)|
+      | Add button to filter posts from followed users |[#353](https://github.com/bounswe/bounswe2025group1/pull/353)|
+      | Feature/gardens near me |[#389](https://github.com/bounswe/bounswe2025group1/pull/389)|
+      | Frontend Info Hub Page  |[#399](https://github.com/bounswe/bounswe2025group1/pull/399)|
+      | Frontend Terms & Conditions Popup |[#402](https://github.com/bounswe/bounswe2025group1/pull/402)|
+      | Implement Deeplinks for Push Notifications |[#420](https://github.com/bounswe/bounswe2025group1/pull/420)|
+
+  - **Conflicts**: In our team the author of the PR solves the conflicts and in the 2 PRs that I've authored in this milestone the only conflicts I had was simple **not actually conflict** conflicts that I've solved by just reading through the code and selecting **something** against **nothing**. As I've just mentioned above, I am not aware of the types of conflicts in the PRs that I've reviewed and merged as they were already handled by the author.
+
+- **Additional Information**: 
+  - I contributed to the preparation stage to the milestone demo. Scenario creation, deciding what and how to present, etc.
+
 ### Şimal Güven
 
 ### Bahadır Kuşcan
