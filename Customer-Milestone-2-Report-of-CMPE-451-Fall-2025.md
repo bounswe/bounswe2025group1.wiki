@@ -341,7 +341,61 @@ I encountered a minor conflict in the chat backend due to file restructuring in 
 **Additional information:**  
 I took the initiative to set up complete Firebase infrastructure for both development and production environments, including Firestore rules and deployment configurations, to prevent data conflicts and ensure a stable testing environment for the team.
 
-### Eymen Celikturk
+### Eymen Çelikturk
+
+- **Responsibilities**: My main responsibilities focused on mobile development and backend code review. I led the implementation of mobile features and actively participated in ensuring code quality through thorough review of backend pull requests. I also contributed to labs and worked closely with team members to maintain development standards across the mobile platform.
+
+- **Main Contributions**: I implemented the overall mobile application, making it fully ready for the MVP milestone. I developed core mobile features, ensured proper integration with the backend, and coordinated with team members to review and refine the mobile implementation. I also provided valuable feedback on backend pull requests to maintain consistency across the full stack.
+
+- **Code-related significant issues**:
+ 
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+| Garden Events Feature | [#361](https://github.com/bounswe/bounswe2025group1/issues/361)|
+| Badge Implementation on Mobile | [#362](https://github.com/bounswe/bounswe2025group1/issues/362)|
+| Notification Mobile | [#395](https://github.com/bounswe/bounswe2025group1/issues/395)|
+
+- **Non-code-related significant issues**:
+
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+| Mobile Team Demo Plan | [#288](https://github.com/bounswe/bounswe2025group1/issues/288)|
+| Mobile APK Creation | [#387](https://github.com/bounswe/bounswe2025group1/issues/387)|
+
+- **Pull requests that you have created, merged, and reviewed**:
+  - **Created**:
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Mobile Task Utilities with Unit Tests | [#381](https://github.com/bounswe/bounswe2025group1/pull/381)|
+      | Feature/387 APK Creation Configuration | [#388](https://github.com/bounswe/bounswe2025group1/pull/388)|
+      | Mobile Geolocation Feature - Store Locations as Geolocation | [#392](https://github.com/bounswe/bounswe2025group1/pull/392)|
+      | Notifications MOBILE | [#396](https://github.com/bounswe/bounswe2025group1/pull/396)|
+      | Mobile Garden Events Feature | [#394](https://github.com/bounswe/bounswe2025group1/pull/394)|
+      | Mobile Badges Feature | [#411](https://github.com/bounswe/bounswe2025group1/pull/411)|
+      | Bug/Mobile Scenario Fixes | [#423](https://github.com/bounswe/bounswe2025group1/pull/423)|
+      | Mobile APK | [#425](https://github.com/bounswe/bounswe2025group1/pull/425)|
+
+  - **Reviewed and merged**: 
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Garden Events Implemented in Backend | [#373](https://github.com/bounswe/bounswe2025group1/pull/373)|
+      | Feature/notifications for Web (Frontend) | [#376](https://github.com/bounswe/bounswe2025group1/pull/376)|
+      | Mobile Forum Utilities with Unit Tests | [#383](https://github.com/bounswe/bounswe2025group1/pull/383)|
+      | Mobile Garden Utilities with Unit Tests | [#385](https://github.com/bounswe/bounswe2025group1/pull/385)|
+      | Moderation System Report-ReportReview | [#413](https://github.com/bounswe/bounswe2025group1/pull/413)|
+      | Badge System | [#416](https://github.com/bounswe/bounswe2025group1/pull/416)|
+      | Feature/create missing mobile unit tests and fix the existing ones | [#417](https://github.com/bounswe/bounswe2025group1/pull/417)|
+      | Feature/nearby gardens mobile | [#418](https://github.com/bounswe/bounswe2025group1/pull/418)|
+      | Merge Dev Into Main | [#430](https://github.com/bounswe/bounswe2025group1/pull/430)|
+
+  - **Conflicts**: When conflicts arose in pull requests, I worked with the PR authors to resolve them by merging the latest develop branch into their feature branches. I verified the resolution by testing the updated code in my local environment before approving.
+
+- **Additional information**:
+    - Participated in all lectures and lab sessions, actively contributing to project discussions and sprint planning.
+    - Led the mobile development effort, ensuring the application was fully functional and ready for the MVP milestone.
+    - Collaborated closely with team members to review the mobile implementation and ensure quality standards.
+    - Coordinated with backend developers through code reviews to maintain consistency across platforms.
+    - Contributed to documentation updates to reflect the current state of mobile development.
 
 ### Fatih Demir
 
