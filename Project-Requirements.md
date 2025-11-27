@@ -289,12 +289,12 @@ The scope of the **Community Garden Planner** extends beyond task management to 
 
 - 17.4.1: All communication shall be encrypted via HTTPS/TLS.
 - 17.4.2: Confidential data (e.g. passwords) shall not be stored as plain-text, strong encryption/hashing algorithms shall be used (e.g. SHA-256).
-- 17.4.2: The system shall implement multi-layered access control, ensuring that users can access only the data necessary for their role.
-- 17.4.3: The system shall enforce strong authentication mechanisms (e.g., multi-factor authentication).
-- 17.4.4: The system shall delete location data upon the user's request.
-- 17.4.5: Regular security audits and penetration tests shall be conducted to assess and enhance the robustness of the platform’s security posture.
-- 17.4.6: Latest available versions of development tools (frameworks, libraries etc.) shall be used.
-- 17.4.7: _PoLP (Principle of Least Privilege)_ shall be enforced.
+- 17.4.3: The system shall implement multi-layered access control, ensuring that users can access only the data necessary for their role.
+- 17.4.4: The system shall enforce strong authentication mechanisms (e.g., multi-factor authentication).
+- 17.4.5: The system shall delete location data upon the user's request.
+- 17.4.6: Regular security audits and penetration tests shall be conducted to assess and enhance the robustness of the platform’s security posture.
+- 17.4.7: Latest available versions of development tools (frameworks, libraries etc.) shall be used.
+- 17.4.8: _PoLP (Principle of Least Privilege)_ shall be enforced.
 
 ## Appendix
 
