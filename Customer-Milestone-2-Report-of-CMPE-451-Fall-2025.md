@@ -36,9 +36,34 @@ The completion of these deliverables confirms that development progress is align
 
 ## 7. Utilized Standards
 
-### Standard 1: [Standard Name]
-*   **Artifact Link:** [Link]
-*   **Reasoning:** [Explanation]
+### WCAG 2.1 AA [#233](https://github.com/bounswe/bounswe2025group1/issues/233)
+* We have implemented 3 different color themes for our app, namely: Light Mode, Dark Mode, High Contrast Mode. These color themes aim to help users with different visual needs use our app smoothly. Light and Dark color modes are generic options for users with different environments, and High Contrast Mode aims to help users with visual impairments. In our scenarios, dark color theme was used by a user with migraine and High Contrast Mode was used by a color blind user. All of the color themes also have unit tests that ensure the color contrast ratios are in accordance with the WCAG 2.1 AA guidelines [Source](https://webaim.org/resources/contrastchecker/).
+
+    - Related Issues: [#254](https://github.com/bounswe/bounswe2025group1/issues/254), [#255](https://github.com/bounswe/bounswe2025group1/issues/255), [#263](https://github.com/bounswe/bounswe2025group1/issues/263)
+    - Related PRs: [#307](https://github.com/bounswe/bounswe2025group1/pull/307), [#321](https://github.com/bounswe/bounswe2025group1/pull/321)
+
+* Our web app is fully keyboard navigable, ensuring that users who cannot or prefer not to use a mouse, such as users with motor impairments, temporary injuries, or power-users relying on keyboard efficiency, can access every interactive element through logical tab order.
+
+    - Related Issues: [#256](https://github.com/bounswe/bounswe2025group1/issues/256)
+    - Related PRs: [#302](https://github.com/bounswe/bounswe2025group1/pull/302)
+
+* We have implemented text alternatives across our application to ensure accessibility for users with visual impairments. All garden images, profile pictures, and user avatars include descriptive alt attributes that provide meaningful context. Interactive elements such as form fields, buttons, and navigation components are equipped with proper aria-label attributes for screen reader compatibility. Modal dialogs and complex UI components use ARIA attributes (aria-labelledby, aria-describedby) for clear relationships between content and labels. Our implementation supports text alternatives in multiple languages through our internationalization system, so accessibility across different languages in compliance with WCAG 2.1 AA guidelines.
+
+* We have implemented responsive design across our application to create optimal user experience on all device types and screen sizes. Our system utilizes Material-UI breakpoints (xs, sm, md, lg, xl) with CSS flexbox and Grid layouts to provide adaptive interfaces that easily adjust from mobile devices (0-599px) to large desktop screens (1200px+). Components like TaskBoard and Calendar automatically switch between vertical stacking on mobile and horizontal layouts on desktop. The application supports text and image resizing up to 200% without functionality loss or layout issues, and includes RTL (Right-to-Left) language support with proper UI mirroring for languages such as Arabic. All responsive features are tested across various screen orientations and device types.
+
+    - Related Issues: [#258](https://github.com/bounswe/bounswe2025group1/issues/258), [#348](https://github.com/bounswe/bounswe2025group1/issues/348)
+    - Related PRs: [#349](https://github.com/bounswe/bounswe2025group1/pull/349)
+
+### Internationalization (i18n) Standards:
+ 
+* We have implemented comprehensive internationalization support using the react-i18next framework with standard BCP 47 language tags for both frontend and mobile applications. Our system supports English, Turkish and Arabic languages on web and English and Turkish on mobile, with complete UI text separation from code through translation resource files, eliminating all hardcoded strings in favor of translation keys. The implementation includes proper RTL (Right-to-Left) script support with UI mirroring for languages such as Arabic, and applies locally appropriate formatting for dates using Intl.DateTimeFormat. Language preferences are automatically detected and persistently stored, with dynamic updates to the HTML lang attribute for accessibility compliance. The system covers over 800+ translation keys across all major components including authentication, navigation, garden management, forum, tasks, and profile sections.
+
+    - Related Issues: [#236](https://github.com/bounswe/bounswe2025group1/issues/236), [#261](https://github.com/bounswe/bounswe2025group1/issues/261), [#262](https://github.com/bounswe/bounswe2025group1/issues/262), [#266](https://github.com/bounswe/bounswe2025group1/issues/266)
+    - Related PRs: [#326](https://github.com/bounswe/bounswe2025group1/pull/326), [#329](https://github.com/bounswe/bounswe2025group1/pull/329), [#349](https://github.com/bounswe/bounswe2025group1/pull/349)
+
+### Web of Things:
+
+We have written a comprehensive [report](https://github.com/bounswe/bounswe2025group1/wiki/Evaluation-of-Web-of-Things-(WoT)-Thing-Description-Relevance) about why WoT requirement is not suitable for our project and why we are not going to implement it. 
 
 ## 8. UX Design
 
