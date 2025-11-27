@@ -196,12 +196,17 @@ I took the initiative to set up complete Firebase infrastructure for both develo
  
 | Issue Name | Issue Link  |
 |---------------------------------|-------------------|
+|Implement Notifications | [#358](https://github.com/bounswe/bounswe2025group1/issues/358)|
+|Notifications for Web Alerts (UI Improvement)|[#390](https://github.com/bounswe/bounswe2025group1/issues/390)|
+|Extend Notification Types |[#404](https://github.com/bounswe/bounswe2025group1/issues/404)|
 
 
 - **Non-code-related significant issues**:
 
 | Issue Name | Issue Link  |
 |---------------------------------|-------------------|
+|Take Meeting 8 Notes |[#355](https://github.com/bounswe/bounswe2025group1/issues/355)|
+|MVP Milestone Report - Parts 2 and 3|[#436](https://github.com/bounswe/bounswe2025group1/issues/436)|
 
 
 - **Pull requests that you have created, merged, and reviewed**:
