@@ -24,6 +24,25 @@ The completion of these deliverables confirms that development progress is align
 
 ## 4. Evaluation of Tools and Processes
 
+**GitHub:** Enabled seamless team collaboration and version control. It was central to managing our codebase, reviewing changes via pull 
+requests, and tracking issues.
+
+**Docker:** By packaging our application into containers, it made running and deploying the app significantly easier using `docker-compose`.
+
+**Google Cloud Platform (GCP):** Provided a reliable and easy-to-use infrastructure for hosting our application's backend, database and frontend.
+
+**Expo:** Dramatically accelerated our mobile app development, allowing us to build and test the mobile app quickly.
+
+**Django DB Migration:** Simplified database schema updates. It let us easily apply, track, and reverse changes to our application's database models in a controlled way.
+
+**Postman:** Was essential for testing and debugging our API. It let us quickly send various requests and inspect the backend's responses to verify all endpoints worked correctly.
+
+**GitHub Copilot:** Sped up our coding process significantly by providing intelligent, context-aware code suggestions, which helped reduce boilerplate and solve problems faster.
+
+**ESLint / Prettier:** Enforced consistent code quality and style in frontend project. These tools automatically formatted our code and caught potential bugs early, improving readability.
+
+**HackMD:** Served as our central hub for collaborative documentation, allowing us to write technical specifications, user stories, and meeting notes together in real-time.
+
 ## 5. Requirements Addressed in this Milestone
 
 | Requirement Number | Description | Status |
