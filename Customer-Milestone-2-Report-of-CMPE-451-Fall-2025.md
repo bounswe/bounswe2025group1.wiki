@@ -195,10 +195,17 @@ requests, and tracking issues.
 ## 6. Planning and Team Process
 
 ### Changes and Improvements
+During the last milestone, we adopted a more departmentalized approach, assigning team members to focus on tasks for one or a few core features. This strategy significantly reduced cross-team (Frontend, Backend, Mobile) communication overhead and allowed developers to concentrate on their own codebases. Consequently, we observed a faster and more stable development process with fewer bugs.
+
+For the upcoming milestone, we are implementing two key process improvements:
+
+**1. Mandatory PR Screenshots:** To address the recent need for late-stage bug fixes—which suggests Pull Requests (PRs) may have been merged without adequate testing—we will make adding screenshots of the tested, locally deployed functionality mandatory for all PR reviews.
+
+**2. Mobile Team Support:** To help the mobile team accelerate their progress, we plan to provide dedicated support. We are currently evaluating the best approach: either assigning a member to the mobile team or offering cross-functional collaborative support.
 
 ### Project Completion Plan
 
-### Detailed Project Plan
+Our strategy for the Final Milestone is to complete all remaining project requirements. We have prioritized core functionality updates and high-effort tasks for the initial phase. As we approach the end of the milestone, we will shift focus to completing minor enhancements and testing-related activities. Further details can be found in our [project plan wiki page](https://github.com/bounswe/bounswe2025group1/wiki/Project-Plan) and [project roadmap.](https://github.com/orgs/bounswe/projects/119/views/2?filterQuery=status%3ATodo&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=225431258)
 
 ## 7. Utilized Standards
 
