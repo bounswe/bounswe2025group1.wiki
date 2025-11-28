@@ -43,6 +43,10 @@ requests, and tracking issues.
 
 **HackMD:** Served as our central hub for collaborative documentation, allowing us to write technical specifications, user stories, and meeting notes together in real-time.
 
+**Firestore:** Allowed us to implement our real time chat system efficiently. Its low latency synchronization and document based model made handling chat messages, conversations, and updates easy.
+
+**Firebase Cloud Messaging:** Used for reliable and scalable push notifications for both mobile and web. FCM was important for delivering real time updates such as feed notifications to users.
+
 ## 5. Requirements Addressed in this Milestone
 
 | Requirement Number | Description | Status |
