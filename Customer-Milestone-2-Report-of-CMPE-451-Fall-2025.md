@@ -603,6 +603,55 @@ I took the initiative to set up complete Firebase infrastructure for both develo
 
 ### Bahadır Kuşcan
 
+**Responsibilities:**
+I was primarily responsible for backend development, specifically focusing on the Garden management logic and the Events feature implementation. Additionally, I took charge of Quality Assurance by significantly expanding the backend unit testing suite, setting up API documentation (Swagger), and managing the deployment of the application for the MVP milestone.
+
+**Main contributions:**
+My main contributions leading up to Customer Milestone 2 involved stabilizing the core backend logic. I resolved critical logic errors regarding garden membership and persistence (e.g., "zombie" gardens). I implemented the backend architecture for Garden Events and their categories. A major part of my contribution was the overhaul of the testing suite, raising coverage from 77% to 96% and fixing existing failing tests. Finally, I standardized our API documentation by integrating Swagger and handled the MVP deployment.
+
+**Significant issues:**
+
+**Code-related:**
+1.  **[Issue #363](https://github.com/bounswe/bounswe2025group1/issues/363) - Backend Unit Test Expansion & Fixes:**
+    I performed a comprehensive overhaul of the backend testing suite. I implemented new tests and fixed existing broken ones, increasing the total test count from 53 to 188 and improving code coverage from 77% to 96%. This ensured the stability of the backend before the milestone.
+2.  **[Issue #361](https://github.com/bounswe/bounswe2025group1/issues/361) - Implementation of Garden Events:**
+    I developed the backend logic for the Garden Events feature. This involved creating the necessary models, views, and serializers to allow users to create and manage events within gardens, a core requirement for the MVP.
+3.  **[Issue #317](https://github.com/bounswe/bounswe2025group1/issues/317) - Resolution of "Zombie" Garden Bug:**
+    I identified and resolved a logic error where gardens were not being deleted after the last member left. This prevented new users from joining or recreating the garden. I patched the logic to ensure proper cleanup of empty garden instances.
+
+**Non-code-related:**
+1.  **[Issue #437](https://github.com/bounswe/bounswe2025group1/issues/437) & [Issue #438](https://github.com/bounswe/bounswe2025group1/issues/438) - MVP Milestone Report Authoring:**
+    I authored parts 5 and 6 of the MVP Milestone report, which included evaluating each project requirement's status, creating issues for the not completed requirements and creating an elaborate project plan.
+2.  **[Issue #378](https://github.com/bounswe/bounswe2025group1/issues/378) - Manual Web Application Testing:**
+    I conducted manual black-box testing of the deployed web application. I identified several functional bugs during this process and reported them with reproduction steps, facilitating fixes before the demo.
+3.  **[Issue #442](https://github.com/bounswe/bounswe2025group1/issues/442) - Project Requirements Revision:**
+    I reviewed and revised the formal project requirements. I updated the documentation to accurately reflect changes in scope, implementation details, and feature refinements that occurred as we approached the MVP milestone.
+
+**Pull requests:**
+
+**Created:**
+* [PR #366](https://github.com/bounswe/bounswe2025group1/pull/366) (Fix: Join request task bug)
+* [PR #367](https://github.com/bounswe/bounswe2025group1/pull/367) (Fix: Zombie garden deletion)
+* [PR #368](https://github.com/bounswe/bounswe2025group1/pull/368) (Fix: Manager promotion logic)
+* [PR #370](https://github.com/bounswe/bounswe2025group1/pull/370) (Test coverage expansion)
+* [PR #373](https://github.com/bounswe/bounswe2025group1/pull/373) (Garden Events feature)
+* [PR #409](https://github.com/bounswe/bounswe2025group1/pull/409) (Swagger setup)
+* [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410) (Event categories)
+* [PR #428](https://github.com/bounswe/bounswe2025group1/pull/428) (Fix: Migration chain)
+
+**Reviewed:**
+* [PR #374](https://github.com/bounswe/bounswe2025group1/pull/374) (Backend import fix)
+* [PR #375](https://github.com/bounswe/bounswe2025group1/pull/375) (General bug fix)
+* [PR #376](https://github.com/bounswe/bounswe2025group1/pull/376) (Frontend notifications)
+
+**Conflicts and Resolution:**
+During the review of **[PR #376](https://github.com/bounswe/bounswe2025group1/pull/376)** (Frontend notifications), I identified that the implementation was inconsistent with our project requirements and customer UX expectations. I requested specific changes to align the notification behavior with our design standards. After the assignee updated the code, I re-reviewed the PR to ensure the conflict was resolved and the user experience was seamless before merging.
+
+**Additional information:**
+* **Deployment:** I managed the update of the deployed application for the MVP milestone ([Issue #403](https://github.com/bounswe/bounswe2025group1/issues/403)).
+* **API Documentation:** I set up Swagger to generate automatic API documentation, facilitating better communication between frontend and backend teams ([Issue #407](https://github.com/bounswe/bounswe2025group1/issues/407)).
+* **Demo Preparation:** I actively participated in defining the scenarios for both the Web and Mobile demos to ensure a smooth presentation flow.
+
 ### Basak Tepe 
 
 - **Responsibilities**: My main responsibilities focused on frontend development and design, and keeping my teammates in sync with what we go over on Tuesday lessons. I led the implementation of badges, gardens near me and garden event features for this milestone. I also implemented RTL UI support.
