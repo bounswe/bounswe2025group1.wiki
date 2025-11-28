@@ -2,6 +2,14 @@
 
 ## 1. Summary of Customer Feedback and Reflections
 
+- In our demo presentation, we have been told that a user joining a garden's event without being a member of the garden doesn't make sense as a user that is not the member of the garden won't be knowing any people from the garden and what is going on there, so why would they join the event? We took this feedback as a sign that we should be making what the gardens are about more explicitly available to non-member users.
+
+- We have been told that the live data population of our app was not realistic enough. Although we had prepared our data carefully and as realistic as possible and we think that this feedback might be given to us by mistake, we took this as an opportunity to create even more realistic data in our app. Our mock users are communicating through forum with nearby users, following them, joining their gardens and events. 
+
+- We have been told that our web app has no instructions and the mobile app could not reach the deployed API. We had all the required instructions on the home page of our repository but we interpreted this feedback as our instructions not being clear enough, so we rewrote the README of our repository in much more detail and explanation so that customers / developers can easily access our project.
+
+- Lastly, we have been told that we were not using GitHub Projects, and again, we were indeed using it. But seeing the dissatisfaction of the customers by the appearance of our workflow, we are planning to improve our formalism by integrating new PR reviewing templates and guidelines for our developers, better tracking of issues, and making use of subissues, etc.
+
 ## 2. List and Status of Project Deliverables
 | Deliverable | Description / Link | Status |
 |--------------|--------------------|-------|
