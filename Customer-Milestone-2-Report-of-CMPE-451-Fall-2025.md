@@ -678,8 +678,9 @@ My main contributions leading up to Customer Milestone 2 involved stabilizing th
 * [PR #370](https://github.com/bounswe/bounswe2025group1/pull/370) (Test coverage expansion)
 * [PR #373](https://github.com/bounswe/bounswe2025group1/pull/373) (Garden Events feature)
 * [PR #409](https://github.com/bounswe/bounswe2025group1/pull/409) (Swagger setup)
-* [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410) (Event categories)
+* [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410) (Event categories) (Participated)
 * [PR #428](https://github.com/bounswe/bounswe2025group1/pull/428) (Fix: Migration chain)
+* [PR #430](https://github.com/bounswe/bounswe2025group1/pull/430) (Merge Dev Into Main)
 
 **Reviewed:**
 * [PR #374](https://github.com/bounswe/bounswe2025group1/pull/374) (Backend import fix)
@@ -687,7 +688,7 @@ My main contributions leading up to Customer Milestone 2 involved stabilizing th
 * [PR #376](https://github.com/bounswe/bounswe2025group1/pull/376) (Frontend notifications)
 
 **Conflicts and Resolution:**
-During the review of **[PR #376](https://github.com/bounswe/bounswe2025group1/pull/376)** (Frontend notifications), I identified that the implementation was inconsistent with our project requirements and customer UX expectations. I requested specific changes to align the notification behavior with our design standards. After the assignee updated the code, I re-reviewed the PR to ensure the conflict was resolved and the user experience was seamless before merging.
+During the review of **[PR #376](https://github.com/bounswe/bounswe2025group1/pull/376)** (Frontend notifications), I identified that the implementation was inconsistent with our project requirements and customer UX expectations. I requested specific changes to align the notification behavior with our design standards. After the assignee updated the code, I re-reviewed the PR to ensure the conflict was resolved and the user experience was seamless before merging. Restructuring the backend caused the chat feature to malfunction. I collaborated with my teammate in frontend team to resolve the conflict in [PR #374.](https://github.com/bounswe/bounswe2025group1/pull/374)
 
 **Additional information:**
 * **Deployment:** I managed the update of the deployed application for the MVP milestone ([Issue #403](https://github.com/bounswe/bounswe2025group1/issues/403)).
