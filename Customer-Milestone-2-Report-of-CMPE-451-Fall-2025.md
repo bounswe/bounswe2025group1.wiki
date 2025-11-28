@@ -733,3 +733,34 @@ During the review of **[PR #376](https://github.com/bounswe/bounswe2025group1/pu
 
 
 ### Ceylanberk Tola
+
+- **Responsibilities**: My primary responsibility this milestone was designing and implementing the Moderation System on the frontend. I was responsible for determining how the moderation workflow should function and translating that design into a working implementation. Additionally, I contributed to creating the implementation plan for the milestone, served as a bridge between the backend and frontend teams to ensure synchronization, and conducted extensive code reviews throughout the milestone. On the non-code side, I created the skeleton structure for the web demo scenario presentation.
+
+- **Main Contributions**: My main contributions centered around the Moderation System implementation and bug fixes that ensured a stable release. For the Moderation System, I designed and implemented the report and report review functionality on the frontend, creating the user interface for submitting reports and the admin interface for reviewing and acting on those reports. I also resolved several bugs across the application: I fixed an issue where flash messages for actions like logging in, posting, and garden creation were not displaying after user actions but instead appeared only after logout on the login screen. I corrected CSS issues causing Forum Post titles to render incorrectly. I fixed a Task Board assignment bug where regular members could not assign unassigned tasks to themselves (while garden owners could assign tasks to anyone, regular members were incorrectly blocked from adopting unassigned tasks). I also fixed Badge visibility issues by correcting API requests that were being sent to incorrect endpoints.
+
+- **Significant Issues**:
+  - **Code-Related**:
+    - **Error/Success Messages Display ([Issue #378](https://github.com/bounswe/bounswe2025group1/issues/378), [PR #386](https://github.com/bounswe/bounswe2025group1/pull/386)):** Fixed a bug where flash messages for user actions (logging in, posting, garden creation, etc.) were not displaying after the action occurred. Instead, these messages would only appear after the user logged out and navigated to the login screen. I corrected the message display timing to show feedback immediately after user actions.
+    - **Moderation System Report-ReportReview ([PR #413](https://github.com/bounswe/bounswe2025group1/pull/413)):** Designed and implemented the complete moderation system frontend, including the report submission interface for users and the report review interface for administrators to manage and act on submitted reports.
+    - **Task Board Assignment Fix ([PR #426](https://github.com/bounswe/bounswe2025group1/pull/426)):** Fixed an issue where regular members could not assign unassigned tasks to themselves. The intended behavior is that anyone should be able to adopt an unassigned task, while only garden owners can reassign tasks that are already assigned to someone else.
+    - **Forum Post Title Issue ([PR #432](https://github.com/bounswe/bounswe2025group1/pull/432)):** Fixed CSS issues that were causing forum post titles to display incorrectly.
+    - **Badge Visibility Fix ([PR #433](https://github.com/bounswe/bounswe2025group1/pull/433)):** Corrected API requests that were being sent to incorrect endpoints, fixing badge visibility issues on the frontend.
+  - **Non-Code-Related**:
+    - **Web Demo Scenario:** Created the skeleton structure for the web demo scenario presentation, establishing the framework that the team used for the demo.
+    - **Implementation Planning:** Contributed to creating the implementation plan for the milestone, helping coordinate work across the team.
+    - **Team Coordination:** Acted as a bridge between backend and frontend teams, ensuring synchronization and smooth communication throughout the milestone.
+
+- **Pull Requests**:
+  - **Created:**
+    - [PR #386](https://github.com/bounswe/bounswe2025group1/pull/386): Fixed error/success message display timing
+    - [PR #413](https://github.com/bounswe/bounswe2025group1/pull/413): Implemented Moderation System Report-ReportReview
+    - [PR #426](https://github.com/bounswe/bounswe2025group1/pull/426): Fixed task board assignment for unassigned tasks
+    - [PR #432](https://github.com/bounswe/bounswe2025group1/pull/432): Fixed forum post title CSS issues
+    - [PR #433](https://github.com/bounswe/bounswe2025group1/pull/433): Fixed badge visibility endpoint issues
+  - **Reviewed:**
+    - [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410): Feature/frontend garden events
+    - [PR #397](https://github.com/bounswe/bounswe2025group1/pull/397): Improve Frontend Unit Tests
+    - [PR #349](https://github.com/bounswe/bounswe2025group1/pull/349): Feature/UI improvements
+  - **Conflicts:** I encountered a minor conflict in the moderation system PR due to concurrent changes in shared components. Before opening the PR, I merged the dev branch into my working branch and resolved the conflicts locally to ensure a clean merge.
+
+- **Additional Information**:  I attended all lab sessions and actively participated in project discussions and sprint planning. I maintained regular communication with team members through WhatsApp to stay aligned on progress and blockers. I worked closely with frontend teammates to review implementations and maintain code quality, and coordinated with backend developers through collaborative development sessions to ensure seamless integration between frontend and backend components.
