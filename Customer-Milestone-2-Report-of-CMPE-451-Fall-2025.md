@@ -546,6 +546,41 @@ I took the initiative to set up complete Firebase infrastructure for both develo
 
 ### Bahadır Kuşcan
 
-### Basak Tepe
+### Basak Tepe 
+
+- **Responsibilities**: My main responsibilities focused on frontend development and design, and keeping my teammates in sync with what we go over on Tuesday lessons. I led the implementation of badges, gardens near me and garden event features for this milestone. I also implemented RTL UI support.
+- **Main Contributions**: I designed the badges and implemented it. I also implemented gardens near me feature and garden events. I also  implemented RTL UI support.
+
+- **Code-related significant issues**:
+ 
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+| Garden Events Feature | [#361](https://github.com/bounswe/bounswe2025group1/issues/361)|
+| Gardens Near Me | [#360](https://github.com/bounswe/bounswe2025group1/issues/360)|
+| Garden Badges | [#359](https://github.com/bounswe/bounswe2025group1/issues/359)|
+| RTL UI Support| [#348](https://github.com/bounswe/bounswe2025group1/issues/348)|
+
+- **Pull requests that you have created, merged, and reviewed**:
+  - **Created**:
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Gardens Near Me | [#389](https://github.com/bounswe/bounswe2025group1/pull/389)|
+      | RTL UI Support | [#349](https://github.com/bounswe/bounswe2025group1/pull/349)|
+
+  - **Contributed**: 
+         | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Gardens Events | [#410](https://github.com/bounswe/bounswe2025group1/pull/410)|
+      | Garden Badges | [#416](https://github.com/bounswe/bounswe2025group1/pull/416)|
+
+
+  - **Conflicts**: We had a problem where git was creating two instances of the same branch when we were working on the same feature/badges branch with Bora. To resolve the conflict we had to delete one of the branches, get dev on top of the another, and completely clone the project from scratch.
+
+- **Additional information**:
+    - Participated in all lectures and lab sessions, actively contributing to project discussions and sprint planning.
+    - I always filled my issues with information, even when I was not the one to create it. Because most of the time, we had boilerplate/placeholder issues that needed detailed instructions. I also made sure my issues were assigned to the project and had clear start-end dates [#361](https://github.com/bounswe/bounswe2025group1/issues/361)
+    - Collaborated closely with team members to go over frontend implementation and ensure quality standards.
+    - Coordinated with backend developers through joint development efforts.
+
 
 ### Ceylanberk Tola
