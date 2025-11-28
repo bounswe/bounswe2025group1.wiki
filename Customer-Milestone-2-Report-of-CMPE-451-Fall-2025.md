@@ -569,6 +569,7 @@ I took the initiative to set up complete Firebase infrastructure for both develo
 | Issue Name | Issue Link  |
 |---------------------------------|-------------------|
 | Mobile Team Demo Plan | [#288](https://github.com/bounswe/bounswe2025group1/issues/288)|
+| MVP Milestone Report - Parts 1 and 4 |[#435](https://github.com/bounswe/bounswe2025group1/issues/435)|
 
 - **Pull requests that you have created, merged, and reviewed**:
   - **Created**:
