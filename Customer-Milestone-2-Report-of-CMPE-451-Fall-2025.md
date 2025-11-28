@@ -47,6 +47,8 @@ requests, and tracking issues.
 
 **Firebase Cloud Messaging:** Used for reliable and scalable push notifications for both mobile and web. FCM was important for delivering real time updates such as feed notifications to users.
 
+**Selenium:** Used for end-to-end (E2E) testing of our application. It allowed us to simulate real user interactions across different browsers, validate full user workflows, and ensure that critical features functioned correctly from frontend to backend.
+
 ## 5. Requirements Addressed in this Milestone
 
 | Requirement Number | Description | Status |
