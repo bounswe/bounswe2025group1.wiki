@@ -498,6 +498,48 @@ I took the initiative to set up complete Firebase infrastructure for both develo
 
 ### Bora Depecik
 
+- **Responsibilities**: My main responsibility on the team was working as a backend developer. I was an active participant in labs and I implemented new features in the backend. I used unit tests to cover the reliability of these new features. I also collaborated with my teammates on fronted to complete these features.
+
+- **Main Contributions**: I implemented the full badge system, all kinds of badges and a system to get them. I also reviewed my teammates' code to ensure that we had a stable codebase. I also made sure that our code was covered by unit tests.
+
+
+- **Code-related significant issues**:
+ 
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+|Implement Badges | [#359](https://github.com/bounswe/bounswe2025group1/issues/359)|
+|Event Badges |[#422](https://github.com/bounswe/bounswe2025group1/issues/422)|
+
+
+
+- **Non-code-related significant issues**:
+
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+
+
+
+- **Pull requests that you have created, merged, and reviewed**:
+  - **Created**:
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Badge System |[#416](https://github.com/bounswe/bounswe2025group1/pull/416)|
+      | Event Badges |[#424](https://github.com/bounswe/bounswe2025group1/pull/424)|
+
+  
+  - **Reviewed and merged**: 
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Migration Chain Fix |[#428](https://github.com/bounswe/bounswe2025group1/pull/428)|
+
+      
+  - **Conflicts**: I tried to resolve conflicts with communicating with my teammates and choosing the optimal solution to avoid any issues that might come up in the dev branch.
+
+- **Additional information**:
+    - Participated in lab sessions, contributing to our project plan and weekly efforts.
+    - Active in team discussions.
+    - Always covered my code with unit tests to ensure a stable codebase.
+
 ### Ahmet Ayberk Durak
 
 ### Dağhan Erdönmez
