@@ -542,7 +542,56 @@ I took the initiative to set up complete Firebase infrastructure for both develo
 - **Additional Information**: 
   - I contributed to the preparation stage to the milestone demo. Scenario creation, deciding what and how to present, etc.
 
+
 ### Şimal Güven
+
+- **Responsibilities**: My main responsibilities focused on mobile development and mobile scenario presentation in MVP milestone. I also contributed to labs and worked closely with team members to maintain development standards across the mobile platform.
+
+- **Main Contributions**: I implemented and reviewed mobile application, making it fully ready for the MVP milestone. I coordinated with team members to review and refine the mobile implementation. 
+
+- **Code-related significant issues**:
+ 
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+| Garden Recommendation | [#246](https://github.com/bounswe/bounswe2025group1/issues/246)|
+| Unit tests for forum | [#382](https://github.com/bounswe/bounswe2025group1/issues/382)|
+| Unit test for garden | [#384](https://github.com/bounswe/bounswe2025group1/issues/384)|
+
+- **Non-code-related significant issues**:
+
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+| Mobile Team Demo Plan | [#288](https://github.com/bounswe/bounswe2025group1/issues/288)|
+
+- **Pull requests that you have created, merged, and reviewed**:
+  - **Created**:
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Forum Tests for mobile | [#383](https://github.com/bounswe/bounswe2025group1/pull/383)|
+      | Garden Tests for mobile | [#384](https://github.com/bounswe/bounswe2025group1/pull/384)|
+      | Nearby Gardens for mobile | [#418](https://github.com/bounswe/bounswe2025group1/pull/418)|
+      | Bug/Mobile Scenario Fixes | [#423](https://github.com/bounswe/bounswe2025group1/pull/423)|
+
+
+  - **Reviewed and merged**: 
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Task related tests | [#381](https://github.com/bounswe/bounswe2025group1/pull/381)|
+      | geolocation mobile | [#392](https://github.com/bounswe/bounswe2025group1/pull/392)|
+      | garden events mobile | [#394](https://github.com/bounswe/bounswe2025group1/pull/394)|
+      | notifications mobile | [#396](https://github.com/bounswe/bounswe2025group1/pull/396)|
+      | badge mobile | [#411](https://github.com/bounswe/bounswe2025group1/pull/411)|
+      | moderation system mobile | [#415](https://github.com/bounswe/bounswe2025group1/pull/415)|
+      | Bug/mobile scenario fixes | [#423](https://github.com/bounswe/bounswe2025group1/pull/423)|
+
+  - **Conflicts**: When conflicts arose in pull requests, I worked with the PR authors to resolve them by merging the latest develop branch into their feature branches. I verified the resolution by testing the updated code in my local environment before approving.
+
+- **Additional information**:
+    - Participated in all lectures and lab sessions, actively contributing to project discussions and sprint planning.
+    - Led the mobile development effort, ensuring the application was fully functional and ready for the MVP milestone.
+    - Collaborated closely with team members to review the mobile implementation and ensure quality standards.
+    - Coordinated with backend developers through code reviews to maintain consistency across platforms.
+    - Contributed to documentation updates to reflect the current state of mobile development.
 
 ### Bahadır Kuşcan
 
