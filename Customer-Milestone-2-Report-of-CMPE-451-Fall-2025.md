@@ -245,13 +245,21 @@ We have written a comprehensive [report](https://github.com/bounswe/bounswe2025g
 
 ### 8.1 Key Use Case
 
+Metehan Sarkaç represents a Mediterranean farmer looking to connect with fellow farmers and gardeners. His journey through the Community Garden Planner platform highlights how discovery, communication (chat and forum), event participation, and badge-based recognition work together to support social and community-oriented gardening practices.
+
 ### 8.2 Analysis: Connecting Use Case to Principles
 
-*   **Accessibility:**
+*   **Accessibility:** 
 
-*   **Inclusivity:**
+The platform ensures users with diverse abilities can follow Metehan's journey through multi-modal notification systems (in-app, push, chat indicators) that provide redundant communication channels, benefiting users who miss transient alerts or use assistive technologies. Clear visual hierarchy with consistent navigation (side menu, tabbed interfaces) and actionable notifications that directly link to relevant content reduces cognitive load for all users and aids those using screen readers. Interactive elements like "Request to Join Garden" and "Going" buttons use action-oriented language with proper ARIA labels and keyboard accessibility. On the visual side, the application supports light/dark/high contrast themes, enabling participation across a wide range of visual needs.   
 
-*   **Ethical Considerations:**
+*   **Inclusivity:** 
+
+The scenario illustrates inclusive design through gradual participation pathways—users may browse before joining. The platform currently supports three languages, enabling cross-cultural engagement. Location-based garden recommendations assist users facing transportation challenges. The badge system (e.g., “Frost Guardian” for seasonal participation, “Festival Sprout” for social engagement) values not only physical labor but multiple forms of contribution, ensuring that users with mobility limitations can receive recognition through event attendance or forum activity.
+
+*   **Ethical Considerations:** 
+
+Ethical design decisions appear throughout the flow: users explicitly consent to membership via “Request to Join” instead of being auto-added, and event participation offers “Going,” “Not Going,” and “Maybe,” accommodating changes. Reporting tools mitigate content risks, while contextual privacy settings protect private events. The app limits data collection to essentials (membership status, RSVPs). Celebration-based badge design avoids competitive comparisons, prioritizing community well-being over engagement metrics and supporting informal, culturally authentic communication styles.
 
 ## 9. Testing
 
