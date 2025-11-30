@@ -1,0 +1,4 @@
+- Designed UI/UX tests for the frontend and wrote comprehensive documentation for them [issue #446](https://github.com/bounswe/bounswe2025group1/issues/446), [documentation](https://github.com/bounswe/bounswe2025group1/wiki/UI-UX-Tests)
+- Wrote the testing part of the Customer Milestone 2 Report [issue #441](https://github.com/bounswe/bounswe2025group1/issues/441), [report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#9-testing)
+- Analyzed the performance bottlenecks of the frontend app and reported the foundings [issue #443](https://github.com/bounswe/bounswe2025group1/issues/443)
+- Found and reported a bug where the user is not removed from the garden chat when the user leaves the garden [issue #445](https://github.com/bounswe/bounswe2025group1/issues/445)
