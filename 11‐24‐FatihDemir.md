@@ -1,0 +1,2 @@
+- Wrote "List and Status of Project Deliverables" and "Evaluation of the Status of Deliverables and Impact on Project Plan" parts of MVP Milestone report.[#436](https://github.com/bounswe/bounswe2025group1/issues/436)
+- Implemented weather alert notification system. [issue link](https://github.com/bounswe/bounswe2025group1/issues/449), [PR link](https://github.com/bounswe/bounswe2025group1/pull/463).
