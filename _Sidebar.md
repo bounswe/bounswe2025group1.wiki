@@ -154,7 +154,10 @@
 - [Week 6 (27 October - 2 November)](https://github.com/bounswe/bounswe2025group1/wiki/10%E2%80%9027%E2%80%90DaghanErdonmez)
 - [Week 7 (3-9 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9003%E2%80%90DaghanErdonmez)
 - [Week 8 (10-16 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9010%E2%80%90DaghanErdonmez)
-- [Week 9 (17-24 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9017%E2%80%90DaghanErdonmez)
+- [Week 9 (17-23 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9017%E2%80%90DaghanErdonmez)
+- [Week 10 (24-30 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9024%E2%80%90DaghanErdonmez)
+
+
 
 </details>
 
