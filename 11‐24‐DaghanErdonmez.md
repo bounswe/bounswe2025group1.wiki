@@ -6,5 +6,5 @@
 - [#410](https://github.com/bounswe/bounswe2025group1/pull/410)
 
 ### PRs Reviewed and Merged
-- [#420](https://github.com/bounswe/bounswe2025group1/pull/410)
-- [#444](https://github.com/bounswe/bounswe2025group1/pull/410)
+- [#420](https://github.com/bounswe/bounswe2025group1/pull/420)
+- [#444](https://github.com/bounswe/bounswe2025group1/pull/444)
