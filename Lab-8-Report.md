@@ -20,7 +20,7 @@
 - Explained and discussed the previously revised [project requirements](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements) and the previously created [project plan](https://github.com/orgs/bounswe/projects/119/views/2?filterQuery=-status%3ADone&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=225431258).
 
 ## Daghan Erdonmez
-* Wrote the ["User Experience Assessment" (part 4)](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#4-revisit-requirements).
+* Wrote the ["User Experience Assessment" (part 4) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#4-revisit-requirements).
 
 ## Basak Tepe
 * Contributed to the ["User Experience Assessment" (part 4), and "Acceptance Criteria" (part 2) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#4-revisit-requirements).
