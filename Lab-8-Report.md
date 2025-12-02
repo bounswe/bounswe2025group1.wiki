@@ -15,7 +15,8 @@
 
 ## Bahadır Kuşcan
 
-* Authored the ["Revisit Requirements" (part 1) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#1-revisit-requirements).
+- Authored the ["Revisit Requirements" (part 1) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#1-revisit-requirements).
+- Explained and discussed the previously revised [project requirements](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements) and the previously created [project plan](https://github.com/orgs/bounswe/projects/119/views/2?filterQuery=-status%3ADone&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=225431258).
 
 ## Daghan Erdonmez
 
