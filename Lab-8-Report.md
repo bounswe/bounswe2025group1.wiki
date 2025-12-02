@@ -30,6 +30,8 @@
 
 ## Ceylanberk Tola
 * Wrote the ["Acceptance Test Planning" (part 2) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
+* Reviewed the lab meeting notes [Meeting Notes 10](https://github.com/bounswe/bounswe2025group1/wiki/Meeting-Notes-10)
+
 
 
 ## Şimal Güven
