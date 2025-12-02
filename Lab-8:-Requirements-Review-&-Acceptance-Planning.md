@@ -45,11 +45,11 @@ As we plan to cover **all requirements** by the **Final Milestone**, the team ha
 
 ## 2. Acceptance Test Planning
 
-Our acceptance testing validates that we're building the right product from our users' perspective. We focused on verifying that core features—Authentication, Garden Management, Task Management, Forum, and Profile—work correctly in real user workflows.
+We will adopt the following acceptance testing method to validate that we're building the right product from our users' perspective. We decided to focus on verifying that core features—Authentication, Garden Management, Task Management, Forum, and Profile—work correctly in real user workflows.
 
 ### 2.1 Test Structure
 
-Our team members perform tests by acting as end-users. We use manual black-box testing, interacting with the application exactly as a regular user would.
+Our team members will perform tests by acting as end-users. We will use manual black-box testing, interacting with the application exactly as a regular user would.
 
 **Environment:**
 - Browsers: Chrome or Firefox
@@ -72,31 +72,23 @@ Our team members perform tests by acting as end-users. We use manual black-box t
 
 | Step | Action | Expected |Result |Note |
 |------|--------|----------|-------|-------|
-| 1 |Go to http.... | Modal opens |
-| 1 | Click "Create Garden" | Modal opens |
-| 2 | Fill: "Bebek Community Patch", description, select Bebek on map | Fields populated |
-| 3 | Toggle Public, upload garden_cover.jpg | Preview appears |
-| 4 | Click "Create Garden" | Modal closes, garden appears in list |
-
-*Edge Cases:* Missing name → red outline; Invalid file type → error message
-
+| 1 |Go to http.... |  |
+| 2 | | |
+| 3 | |  |
 
 ### 2.3 Stakeholder Validation
 
-We validate our product meets stakeholder expectations through:
+We will validate our product meets stakeholder expectations through:
 
-**Traceability:** Each test case maps directly to our SRS requirements, ensuring we cover what stakeholders asked for.
+**Traceability:** Each test case will map directly to our SRS requirements, ensuring we cover what stakeholders asked for. Example:
 
 | Test Case | Requirement | Feature |
 |-----------|-------------|---------|
-| TC_ACC_001 | REQ-1.1 | Registration |
-| TC_ACC_002 | REQ-1.2 | Login |
-| TC_ACC_003 | REQ-GARDEN-01 | Create Garden |
-| TC_ACC_004 | REQ-2.1, REQ-2.5 | Task Management |
-| TC_ACC_005 | REQ-5.1 | Forum Posting |
-| TC_ACC_006 | REQ-1.3 | Profile Management |
+| TC_ACC_001 | FR X.X | Registration |
+| TC_ACC_002 |FR X.X | Login |
+| TC_ACC_003 |FR X.X, X.Y | Create Garden |
 
-**User Perspective:** All tests are written from the end-user viewpoint—we describe what users click, see, and experience rather than technical backend operations.
+**User Perspective:** All tests wil be  written from the end-user viewpoint—we describe what users click, see, and experience rather than technical backend operations.
 
 **Real Workflow Coverage:** Our test cases follow actual user journeys: signing up → creating a garden → adding tasks → posting in forum → managing profile. This ensures the system works as a cohesive product, not just isolated features.
 
@@ -156,18 +148,7 @@ The following gaps represent requirements that are defined but not yet fully imp
 
 ### 3.3 Ensuring Full Compliance
 
-To ensure the system remains compliant as the gaps above are closed and new features are added, the following validation strategies will be employed:
-
-1.  **Automated Accessibility Testing:**
-    * Integrate tools like **Lighthouse** or **axe-core** into the CI/CD pipeline to catch contrast violations and missing labels automatically during pull requests.
-2.  **Manual Verification:**
-    * Perform manual testing for **Keyboard Navigation** (Tab index verification) to ensure all interactive elements in the new "Like" and "Best Answer" features are accessible without a mouse.
-    * Verify **RTL Layouts** by switching the application language to Arabic/Hebrew and visually inspecting the "Best Answer" and "Chat" components for correct mirroring.
-3.  **Code Reviews:**
-    * Enforce a strict code review policy that rejects PRs containing hardcoded strings (enforcing Requirement 16.1.2).
-4.  **User Testing:**
-    * Conduct usability testing with high-contrast mode enabled (Requirement 14.4) to ensure the new badge and reaction icons remain visible.
-
+To ensure the system remains compliant we have discussed the gaps above and reflected on completed requirements. 
 
 
 ## 4. User Experience Assessment
@@ -202,13 +183,4 @@ A calendar integration or ability to export tasks to one's calendar will be adde
 
 
 ### 4.3 Final UX Goals
-accessible
-inclusive
-community oriented
-
-We aim Community Garden Planner to be a community oriented app that is inviting and welcoming for all kinds of users
-
-
-## 5. Incorporation of Instructor Feedback
-
-## 6. Summary & Next Steps
+We aim Community Garden Planner to be a community-oriented app that is inviting and welcoming for everyone. Therefore, in the beginning of this semester, we adjusted our requirements to design a highly accessible and inclusive app. To accomplish that, we will improve our current accessibility and inclusivity requirement implementations and implement the unimplemented ones. We will also make the UX changes mentioned above to make the Community Garden Planner easy to use and accessible for all users.
