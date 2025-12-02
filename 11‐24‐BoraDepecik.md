@@ -1,2 +1,2 @@
-Contributed to Milestone Report.
-Created issues for new features.
+- Contributed to Milestone Report.
+- Created issues for new features.
