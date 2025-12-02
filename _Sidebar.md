@@ -208,7 +208,7 @@
 - [Lab 6 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-6)
 - [Lab 7 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7)
 - [Lab 7: Milestone 2 Demo Preparation Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation)
-- [Lab 8 Report]()
+- [Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8-Report)
 - [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
 
 ## 📁 Project
