@@ -23,6 +23,7 @@
 
 
 ## Basak Tepe
+* Contributed to the ["User Experience Assessment" (part 4), and "Acceptance Criteria" (part 2) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#4-revisit-requirements).
 
 ## Eymen Celikturk
 * Contributed the ["Acceptance Test Planning" (part 2) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
