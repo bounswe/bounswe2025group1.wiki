@@ -25,7 +25,7 @@
 ## Basak Tepe
 
 ## Eymen Celikturk
-
+* Contributed the ["Acceptance Test Planning" (part 2) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
 
 ## Ceylanberk Tola
 * Wrote the ["Acceptance Test Planning" (part 2) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
