@@ -1,0 +1,4 @@
+- Authored the ["Revisit Requirements" (part 1) of the Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#1-revisit-requirements)
+- Reviewed [PR #463](https://github.com/bounswe/bounswe2025group1/pull/463), reported back changes needed after manually testing the feature in detail
+- Implemented multiple task assignee support in both frontend and backend, fixed and updated the necessary backend unit tests, fixed several bugs, all in a heavy-work PR [Issue #447](https://github.com/bounswe/bounswe2025group1/issues/447), [PR #477](https://github.com/bounswe/bounswe2025group1/pull/477)
+- Manually tested the moderation system and opened [issue #479](https://github.com/bounswe/bounswe2025group1/issues/479) pointing out the lackings of the current implementation
