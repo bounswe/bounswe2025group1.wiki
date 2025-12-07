@@ -33,6 +33,5 @@ Spring Boot, React, Node.js, Material-UI, Pandas, NumPy, Matplotlib, Scikit-lear
 - [Week 8 (10 November - 16 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9010%E2%80%90SuleymanTolgaAcar)
 - [Week 9 (17 November - 23 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9017%E2%80%90SuleymanTolgaAcar)
 - [Week 10 (24 November - 30 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9024%E2%80%90SuleymanTolgaAcar)
-- [Week 11 (30 November - 6 December)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9030%E2%80%90SuleymanTolgaAcar)
-- [Week 12 (7 December - 13 December)](https://github.com/bounswe/bounswe2025group1/wiki/12%E2%80%9007%E2%80%90SuleymanTolgaAcar)
-- [Week 13 (14 December - 20 December)](https://github.com/bounswe/bounswe2025group1/wiki/12%E2%80%9014%E2%80%90SuleymanTolgaAcar)
+- [Week 11 (1 December - 7 December)](https://github.com/bounswe/bounswe2025group1/wiki/12-01%E2%80%90SuleymanTolgaAcar)
+- [Week 12 (8 December - 14 December)](https://github.com/bounswe/bounswe2025group1/wiki/12-08%E2%80%90SuleymanTolgaAcar)
