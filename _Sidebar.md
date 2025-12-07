@@ -118,6 +118,7 @@
 - [Week 8 (10 November - 16 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9010%E2%80%90SimalGuven)
 - [Week 9 (17 November - 23 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9017%E2%80%90SimalGuven)
 - [Week 10 (24 November - 30 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9024%E2%80%90SimalGuven)
+- [Week 11 (1 December - 7 December)](https://github.com/bounswe/bounswe2025group1/wiki/12%E2%80%9001%E2%80%90SimalGuven)
 </details>
 
 <details>
@@ -159,6 +160,7 @@
 - [Week 8 (10-16 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9010%E2%80%90DaghanErdonmez)
 - [Week 9 (17-23 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9017%E2%80%90DaghanErdonmez)
 - [Week 10 (24-30 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9024%E2%80%90DaghanErdonmez)
+- [Week 11 (1-7 December)](https://github.com/bounswe/bounswe2025group1/wiki/12%E2%80%9001%E2%80%90DaghanErdonmez)
 
 
 
