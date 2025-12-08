@@ -1,0 +1,1 @@
+- Implemented recursive task feature both on backend side, and front side [PR # #478](https://github.com/bounswe/bounswe2025group1/pull/478)
