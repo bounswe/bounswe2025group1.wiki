@@ -1,0 +1,2 @@
+- Implemented post/comment liking for backend and frontend side; also added notifications for them [PR 474](https://github.com/bounswe/bounswe2025group1/pull/474).
+- Contributed to [Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
