@@ -197,6 +197,7 @@
 - [Week 8 (10 November - 16 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9010%E2%80%90FatihDemir)
 - [Week 9 (17 November - 23 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9017%E2%80%90FatihDemir)
 - [Week 10 (24 November - 30 November)](https://github.com/bounswe/bounswe2025group1/wiki/11%E2%80%9024%E2%80%90FatihDemir)
+- [Week 11 (1 December - 7 December)](https://github.com/bounswe/bounswe2025group1/wiki/12%E2%80%9001%E2%80%90FatihDemir)
 
 
 
