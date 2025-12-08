@@ -1,0 +1,4 @@
+- Solved bugs about Garden badges on frontend PR [#433](https://github.com/bounswe/bounswe2025group1/pull/433)
+- Solved the forum related title issue on frontend PR [#432](https://github.com/bounswe/bounswe2025group1/pull/433)
+- Handled the issue [#368](https://github.com/bounswe/bounswe2025group1/issues/369) in PR [#426](https://github.com/bounswe/bounswe2025group1/pull/426)
+- Prepared the data for milestone demo.
