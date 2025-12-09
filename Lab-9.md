@@ -9,6 +9,8 @@
 
 ## Eymen Çeliktürk
 
+- Contributed and discussed [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation)
+
 ## Süleyman Tolga Acar
 
 * Contributed to sections 1 & 2 and organized the web scenario in [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation)
