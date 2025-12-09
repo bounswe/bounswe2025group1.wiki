@@ -1,6 +1,6 @@
 ## Basak Tepe
 
-Contributed to sections 1 & 2 in [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation)
+- Contributed to sections 1 & 2 in [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation)
 
 ## Bahadır Kuşcan
 
@@ -15,5 +15,7 @@ Contributed to sections 1 & 2 in [Lab 9: Milestone 3 Demo Preparation](https://g
 * Discussed the moderation system bugs and further functionality described in [issue #479](https://github.com/bounswe/bounswe2025group1/issues/479)
 
 ## Dağhan Erdönmez
+
+- Contributed to sections 1 & 2 in [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation)
 
 ## Ceylanberk Tola
