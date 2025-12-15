@@ -1,3 +1,6 @@
+- Implemented impact summary feature for both backend and frontend with comprhensive unit tests, [PR #494](https://github.com/bounswe/bounswe2025group1/pull/494)
 - Reviewed and updated frontend unit tests to represent the recent changes in [PR #477](https://github.com/bounswe/bounswe2025group1/pull/477)
 - Reviewed and implemented unit tests for the `FontSizeSelector.jsx` component in [PR #476](https://github.com/bounswe/bounswe2025group1/pull/476)
+- Reviewed and made Selenium tests more dynamic in [PR #481](https://github.com/bounswe/bounswe2025group1/pull/481)
+- Reviewed and fixed check-translation-keys.js file not to treat extra keys as errors in [PR #488](https://github.com/bounswe/bounswe2025group1/pull/488)
 - Solved merge conflicts for the PRs [#470](https://github.com/bounswe/bounswe2025group1/pull/470), [#471](https://github.com/bounswe/bounswe2025group1/pull/471), [#472](https://github.com/bounswe/bounswe2025group1/pull/472) and [#473](https://github.com/bounswe/bounswe2025group1/pull/473)
