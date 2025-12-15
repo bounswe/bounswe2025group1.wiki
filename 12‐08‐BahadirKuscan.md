@@ -1,0 +1,13 @@
+- Contributed to sections 1 & 2 and organized the web and mobile scenarios in [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation) in the lab
+- Explained the moderation system requirements and current status, then planned further functionality in the lab
+- Reviewed [PR #474](https://github.com/bounswe/bounswe2025group1/pull/474), applied a migration fix and manually tested the feature
+- Reviewed [PR #470](https://github.com/bounswe/bounswe2025group1/pull/470), applied a migration fix, solved merge conflicts and manually tested the feature
+- Reviewed [PR #471](https://github.com/bounswe/bounswe2025group1/pull/471), solved merge conflicts and manually tested the feature
+- Reviewed [PR #472](https://github.com/bounswe/bounswe2025group1/pull/472), manually tested the feature and reported back a bug where manually entered addressed were not masked. Contributed to the implementation by fixing this issue and confirming it afterwards [Issue #460](https://github.com/bounswe/bounswe2025group1/issues/460)
+- Reviewed [PR #473](https://github.com/bounswe/bounswe2025group1/pull/473), manually tested the feature
+- Reviewed [PR #463](https://github.com/bounswe/bounswe2025group1/pull/463), manually tested the feature and reported back a bug where users who provided their full geolocation via "Map Mode" did not receieve weather reminders. After that issue was fixed, applied a migration fix, solved merge conflicts, applied a unit test fix and manually tested the feature again for confirmation
+- Reviewed [PR #483](https://github.com/bounswe/bounswe2025group1/pull/483), manually tested the feature
+- Reconfigured reverse proxy settings to expose Swagger and Django Admin to web [Issue #482](https://github.com/bounswe/bounswe2025group1/issues/482), [PR #484](https://github.com/bounswe/bounswe2025group1/pull/484)
+- Reviewed [PR #478](https://github.com/bounswe/bounswe2025group1/pull/478), applied migration fix, solved merge conflicts and manually tested the feature. Contributed to the implementation by making the feature compatible with multiple task assignees [Issue #448](https://github.com/bounswe/bounswe2025group1/issues/448)
+- Implemented a heavy authentication hardening in frontend, backend and mobile. It included 2FA via OTP, trusted device system for OTP bypass, rate limiting, comprehensive test coverage, with full internationalization support [Issue #461](https://github.com/bounswe/bounswe2025group1/issues/461), [PR #490](https://github.com/bounswe/bounswe2025group1/pull/490)
+- Set up a subdomain for testing, which involved setting up a new VM, certificate, data backup and data transfer [Issue #489](https://github.com/bounswe/bounswe2025group1/issues/489)
