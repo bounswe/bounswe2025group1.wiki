@@ -1,0 +1,4 @@
+- Implemented [best answer selection](https://github.com/bounswe/bounswe2025group1/pull/483) for forum posts.
+- Solved problems about [weather alert notifications](https://github.com/bounswe/bounswe2025group1/pull/463)
+- Reviewed [Reverse Proxy Configurations for Swagger and Django Admin](https://github.com/bounswe/bounswe2025group1/pull/484).
+- Reviewed [Multiple Task Assignee Support and Fixes](https://github.com/bounswe/bounswe2025group1/pull/477).
