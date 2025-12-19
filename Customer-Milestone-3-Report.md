@@ -1,6 +1,185 @@
+## 1. Weekly Reports and Meeting Notes
+
+- Weekly Reports: [Link to weekly reports]  
+- Meeting Notes: [Link to meeting notes]
+
+---
+
+## 2. Project Documentation
+
+- Final SRS: [Link to updated SRS v1.0.0]  
+- Final Design: [Link to updated UML Diagrams]  
+- API Documentation: [Link to Swagger / OpenAPI]  
+- Deployed Web App: [Link]  
+- Mobile Release: [Link to GitHub Release with .apk]
+
+---
+
+## 3. Project Review
+
+### Executive Summary
+
+### Project Status Summary
+
+### Deliverable Status
+
+### Final Release Notes
+
+### Process Improvements
+
+### Final Milestone Demo Reflections
+
+### What Could Have Been Done Differently
+
+---
+
+## 4. Progress Based on Teamwork
+
+### 4.1 Team Contribution Summary
+
+| Team Member | Contributions (Summary) | Major PRs / Issues |
+|------------|-------------------------|--------------------|
+| [Name] | [Summary] | [Link #1], [Link #2] |
+| [Name] | [Summary] | [Link #1], [Link #2] |
+
+---
+
+### 4.2 Status of Requirements
+
+- Completed: [List Requirement IDs]  
+- In Progress: [List Requirement IDs]  
+- Not Started: [List Requirement IDs]
+
+---
+
+### 4.3 API Endpoints
+
+#### API Documentation
+- [Link to your live API documentation]
+
+#### Sample Usage Scenarios
+
+##### Scenario 1: [Name of Scenario]
+- Endpoint: [METHOD] /api/path  
+- Scenario Description: [Description]
+
+The Request:
+    curl -X POST "https://api.example.com/path" \
+      -H "Authorization: Bearer token" \
+      -H "Content-Type: application/json" \
+      -d '{
+        "field": "value"
+      }'
+
+The Response:
+    {
+      "field": "value"
+    }
+
+##### Scenario 2: [Name of Scenario]
+- Endpoint: [METHOD] /api/path  
+- Scenario Description: [Description]
+
+The Request:
+    curl -X POST "https://api.example.com/path" \
+      -H "Authorization: Bearer token" \
+      -H "Content-Type: application/json" \
+      -d '{
+        "field": "value"
+      }'
+
+The Response:
+    {
+      "field": "value"
+    }
+
+##### Scenario 3: [Name of Scenario]
+- Endpoint: [METHOD] /api/path  
+- Scenario Description: [Description]
+
+The Request:
+    curl -X POST "https://api.example.com/path" \
+      -H "Authorization: Bearer token" \
+      -H "Content-Type: application/json" \
+      -d '{
+        "field": "value"
+      }'
+
+The Response:
+    {
+      "field": "value"
+    }
+
+---
+
+### 4.4 User Interface / User Experience
+
+#### Artifacts
+- Link to Frontend Code: [Link]
+
+#### Screenshots
+- [Link] – [Description]  
+- [Link] – [Description]
+
+#### UX & Accessibility Analysis (New Work Only)
+
+- Accessibility & Inclusivity:  
+- Ethical Considerations:  
+
+---
+
+### 4.5 Utilized Standards
+
+#### Compliance Summary
+
+#### WCAG 2.1 AA [#233](https://github.com/bounswe/bounswe2025group1/issues/233)
+* We have implemented 3 different color themes for our app, namely: Light Mode, Dark Mode, High Contrast Mode. These color themes aim to help users with different visual needs use our app smoothly. Light and Dark color modes are generic options for users with different environments, and High Contrast Mode aims to help users with visual impairments. In our scenarios, dark color theme was used by a user with migraine and High Contrast Mode was used by a color blind user. All of the color themes also have unit tests that ensure the color contrast ratios are in accordance with the WCAG 2.1 AA guidelines [Source](https://webaim.org/resources/contrastchecker/).
+
+    - Related Issues: [#254](https://github.com/bounswe/bounswe2025group1/issues/254), [#255](https://github.com/bounswe/bounswe2025group1/issues/255), [#263](https://github.com/bounswe/bounswe2025group1/issues/263)
+    - Related PRs: [#307](https://github.com/bounswe/bounswe2025group1/pull/307), [#321](https://github.com/bounswe/bounswe2025group1/pull/321)
+
+* Our web app is fully keyboard navigable, ensuring that users who cannot or prefer not to use a mouse, such as users with motor impairments, temporary injuries, or power-users relying on keyboard efficiency, can access every interactive element through logical tab order.
+
+    - Related Issues: [#256](https://github.com/bounswe/bounswe2025group1/issues/256)
+    - Related PRs: [#302](https://github.com/bounswe/bounswe2025group1/pull/302)
+
+* We have implemented text alternatives across our application to ensure accessibility for users with visual impairments. All garden images, profile pictures, and user avatars include descriptive alt attributes that provide meaningful context. Interactive elements such as form fields, buttons, and navigation components are equipped with proper aria-label attributes for screen reader compatibility. Modal dialogs and complex UI components use ARIA attributes (aria-labelledby, aria-describedby) for clear relationships between content and labels. Our implementation supports text alternatives in multiple languages through our internationalization system, so accessibility across different languages in compliance with WCAG 2.1 AA guidelines.
+
+    - Related Issues: [#256](https://github.com/bounswe/bounswe2025group1/issues/256)
+    - Related PRs: [#302](https://github.com/bounswe/bounswe2025group1/pull/302)
+
+* We have implemented responsive design across our application to create optimal user experience on all device types and screen sizes. Our system utilizes Material-UI breakpoints (xs, sm, md, lg, xl) with CSS flexbox and Grid layouts to provide adaptive interfaces that easily adjust from mobile devices (0-599px) to large desktop screens (1200px+). Components like TaskBoard and Calendar automatically switch between vertical stacking on mobile and horizontal layouts on desktop. The application supports text and image resizing up to 200% without functionality loss or layout issues, and includes RTL (Right-to-Left) language support with proper UI mirroring for languages such as Arabic. All responsive features are tested across various screen orientations and device types.
+
+    - Related Issues: [#258](https://github.com/bounswe/bounswe2025group1/issues/258), [#348](https://github.com/bounswe/bounswe2025group1/issues/348)
+    - Related PRs: [#349](https://github.com/bounswe/bounswe2025group1/pull/349)
+
+* We have implemented font resizing options that affect the entire website, providing improved accessibility for all users. Users can select between small, medium, and large font sizes through a dedicated font size selector integrated into the navigation interface. The selected preference is applied globally using CSS custom properties and persists across sessions via local storage. This feature supports users with low vision, reading difficulties, or situational accessibility needs by allowing comfortable text scaling without loss of layout integrity or functionality. The implementation is fully compatible with all existing theme modes (light, dark, high-contrast), supports keyboard navigation, and includes proper ARIA labels and screen reader announcements, ensuring compliance with WCAG 2.1 AA text resizing and accessibility guidelines.
+
+  - Related Issues: [#454](https://github.com/bounswe/bounswe2025group1/issues/454)
+  - Related PRs: [#476](https://github.com/bounswe/bounswe2025group1/pull/476)
+
+#### Internationalization (i18n) Standards:
+ 
+* We have implemented comprehensive internationalization support using the react-i18next framework with standard BCP 47 language tags for both frontend and mobile applications. Our system supports English, Turkish and Arabic languages on web and English and Turkish on mobile, with complete UI text separation from code through translation resource files, eliminating all hardcoded strings in favor of translation keys. The implementation includes proper RTL (Right-to-Left) script support with UI mirroring for languages such as Arabic, and applies locally appropriate formatting for dates using Intl.DateTimeFormat. Language preferences are automatically detected and persistently stored, with dynamic updates to the HTML lang attribute for accessibility compliance. The system covers over 800+ translation keys across all major components including authentication, navigation, garden management, forum, tasks, and profile sections.
+
+    - Related Issues: [#236](https://github.com/bounswe/bounswe2025group1/issues/236), [#261](https://github.com/bounswe/bounswe2025group1/issues/261), [#262](https://github.com/bounswe/bounswe2025group1/issues/262), [#266](https://github.com/bounswe/bounswe2025group1/issues/266)
+    - Related PRs: [#326](https://github.com/bounswe/bounswe2025group1/pull/326), [#329](https://github.com/bounswe/bounswe2025group1/pull/329), [#349](https://github.com/bounswe/bounswe2025group1/pull/349)
+
+#### Activity Streams:
+
+* We have implemented a best answer selection feature in the forum to improve user interaction and content organization. Post authors can mark or unmark a comment as the best answer, and the selected answer is visually highlighted to make it easily distinguishable for other users. This action represents a clear user activity (selecting, updating, or revoking a best answer) that can be modeled as a standardized activity in the system. The feature supports social engagement by encouraging meaningful responses, clarifying discussion outcomes, and enabling future activity feed or reaction-based extensions in line with Activity Streams 2.0 principles.
+
+  - Related Issues: [#456](https://github.com/bounswe/bounswe2025group1/issues/456)
+  - Related PRs: [#483](https://github.com/bounswe/bounswe2025group1/pull/483)
+
+
+#### Web of Things:
+
+* We have written a comprehensive [report](https://github.com/bounswe/bounswe2025group1/wiki/Evaluation-of-Web-of-Things-(WoT)-Thing-Description-Relevance) about why WoT requirement is not suitable for our project and why we are not going to implement it. 
+
 #### Deep Dive (New Implementations)
 
-- **Standard:** WCAG 2.1 AA – Text Resizing and Accessibility  
+- **Standard:** WCAG 2.1 AA – Text Resizing and Accessibility
 - **Evidence:** Font resizing functionality implemented in PR [#476](https://github.com/bounswe/bounswe2025group1/pull/476), including a global font size selector, persistent user preferences, and ARIA-compliant controls. Manual accessibility testing and keyboard navigation verification were performed, and translations were added for all supported languages.  
 - **Reasoning:** WCAG 2.1 AA requires that text can be resized without loss of content or functionality. The implemented font resizing feature allows users to adjust text size across the entire application while preserving layout integrity and usability, directly addressing accessibility needs for users with low vision or reading difficulties.
 
@@ -9,3 +188,58 @@
 - **Standard:** Activity Streams 2.0  
 - **Evidence:** Best answer selection feature implemented in PR [#483](https://github.com/bounswe/bounswe2025group1/pull/483), including backend support, frontend visualization, permission checks, and unit tests validating the selection logic.  
 - **Reasoning:** Selecting or unselecting a best answer represents a clear and meaningful user activity related to content endorsement and discussion resolution. This interaction aligns with Activity Streams 2.0 principles by modeling user actions in a structured way and supporting social engagement and future activity feed extensions.
+
+---
+
+### 4.6 Testing & Quality Assurance
+
+#### Test Execution Reports
+- Backend API: [Link to HTML Report] | [Link to XML]  
+- Web App: [Link to HTML Report] | [Link to XML]  
+- Mobile App: [Link to HTML Report] | [Link to XML]
+
+#### New Test Evidence
+- Integration Tests: [Link to source code]  
+- End-to-End (E2E) Tests: [Link to source code]  
+- UI / UX Tests: [Link to source code]
+
+#### Impact Analysis
+- Coverage:  
+- Bug Detection:
+  1.  
+  2.  
+- Readiness:  
+
+---
+
+## 5. Individual Contributions
+
+### [Member Name] ([Subgroup])
+
+Responsibilities:
+
+Main Contributions:
+
+Significant Issues (Top 3 per category):
+
+- Code-Related:
+  - [Issue #ID]: [Brief explanation]
+  - [Issue #ID]: [Brief explanation]
+
+- Non-Code-Related:
+  - [Issue #ID]: [Brief explanation]
+
+Pull Requests:
+- [PR #ID]: [Description] – [Conflict Resolution if applicable]
+
+Additional Information:
+
+---
+
+## 6. Final Software Release & Setup
+
+- Release Tag: customer-milestone-3_cmpe451-fall2025  
+- Live Deployment: [URL]  
+- README Instructions: [Link to README.md]  
+- Docker Setup: [Link to docker-compose.yml]  
+- Mobile APK: [Link to release asset]
