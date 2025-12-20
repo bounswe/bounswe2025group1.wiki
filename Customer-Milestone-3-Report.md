@@ -236,26 +236,47 @@ During the final milestone, the UI/UX work focused on localization correctness, 
 
 ## 5. Individual Contributions
 
-### [Member Name] ([Subgroup])
+### Basak Tepe
 
 Responsibilities:
+My main responsibilities focused on frontend development and design, and keeping my teammates in sync with what we go over on Tuesday lessons. I led the implementation of information hub specifically in this milestone. 
 
-Main Contributions:
+#### Main Contributions:
+Throughout the semester, the main features that I implemented are:
+
+- Keyboard navigability
+- Location pickers (map components)
+- RTL UI support
+- Gardens near me 
+- Garden Events (with Dağhan)
+- Badges
+- Information Hub
+
 
 Significant Issues (Top 3 per category):
 
 - Code-Related:
-  - [Issue #ID]: [Brief explanation]
-  - [Issue #ID]: [Brief explanation]
+  - [Issue #464](https://github.com/bounswe/bounswe2025group1/issues/464): Information Hub Feature (Trefle API)
+  - [Issue #359](https://github.com/bounswe/bounswe2025group1/issues/359): Badge Feature
+  - [Issue #360](https://github.com/bounswe/bounswe2025group1/issues/360): Gardens Near Me
 
 - Non-Code-Related:
-  - [Issue #ID]: [Brief explanation]
+  - [Issue #292](https://github.com/bounswe/bounswe2025group1/issues/292): Updating old scenarios
+  - [Issue #295](https://github.com/bounswe/bounswe2025group1/issues/295): Need for maps in the system
+  - [Issue #466](https://github.com/bounswe/bounswe2025group1/issues/466): Task Details Bug Report
 
 Pull Requests:
-- [PR #ID]: [Description] – [Conflict Resolution if applicable]
+- [PR #496](https://github.com/bounswe/bounswe2025group1/pull/496): Information Hub
+- [PR #389](https://github.com/bounswe/bounswe2025group1/pull/389): Gardens Near Me
+- [PR #349](https://github.com/bounswe/bounswe2025group1/pull/349): RTL Support
 
 Additional Information:
+I attended all course and lab sessions and focused on consistently incorporating customer and instructor feedback into development decisions.
+I worked on both requirement-driven (e.g., keyboard navigability, RTL UI support) and customer feedback features. Customer feedback usually led us to addition of new features that were not in the present in the requirements, such as Information Hub, Garden Events, Gardens Near Me, or Map Support/Location Pickers. 
 
+On some features I collaborated with teammates on shared features: events were implemented with the help of Dağhan and Badges were implemented with Bora's support on backend side.
+
+I presented the website usage scenario during the MVP milestone presentation.
 ---
 
 ## 6. Final Software Release & Setup
