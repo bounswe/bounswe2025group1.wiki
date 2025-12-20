@@ -1,283 +1,257 @@
 ```mermaid 
 classDiagram
-    %% User Management Classes    
-     class User {
-        -int userId
-        -String email
-        -String username
-        -String name
-        -String surname
-        -String password
-        -String profilePicture
-        +register() : void
-        +login() : String
-        +logout() : void
-        +editProfile() : void
-        +uploadProfilePicture() : void
-        +followUser() : void
-        +unfollowUser() : void
-        +filterForumFeed() : ForumFeed
-        +forgotPassword() : link
-
+    %% --- ENUMS / CHOICES ---
+    class ProfileRole {
+        <<enumeration>>
+        ADMIN
+        MODERATOR
+        MEMBER
+        GUEST
     }
 
-        class Task {
-        <<abstract>>
-        -int taskId
-        -String title
-        -String description
-        -DateTime date or deadline
-        -TaskStatus status
-        -AssignmentStatus assignmentStatus
-        -Set<User> assignees
-        +create(): Task
-        +update(): Task
-        +delete(): void
-        +changeStatus(): void
-        +assignUser(): void
-        +acceptTask(): void
-        +declineTask(): void
+    class GardenRole {
+        <<enumeration>>
+        MANAGER
+        WORKER
     }
 
-    class HarvestTask {
-        -Map<Plant, double> harvestAmounts
-    }
-    
-    class MaintenanceTask {
-        -String maintenanceType
-    }
-
-    class CustomTask {
-        -String customType
+    class TaskType {
+        <<enumeration>>
+        HARVEST
+        MAINTENANCE
+        CUSTOM
     }
 
-    Task <|-- HarvestTask
-    Task <|-- MaintenanceTask
-    Task <|-- CustomTask
-
-     class WeatherService {
-        -String weatherData
-        +fetchWeatherData(): String
-        +sendWeatherAlerts(): void
+    class EventVisibility {
+        <<enumeration>>
+        PRIVATE
+        PUBLIC
     }
 
-    class ForumFeed {
-        +filterByFollowedUsers(): List<ForumPost>
+    class AttendanceStatus {
+        <<enumeration>>
+        GOING
+        NOT_GOING
+        MAYBE
     }
-    
 
-    %% Garden Management Classes
-    class Garden {
-        -int gardenId
-        -String type
-        -String name
-        -String description
+    %% --- CORE USER MANAGEMENT ---
+    class User {
+        %% Built-in Django User
+        +String username
+        +String email
+        +String password
+        +date_joined
+    }
+
+    class Profile {
+        -OneToOneField user
+        -ImageField profile_picture
+        -BinaryField profile_picture_data
         -String location
-        -double size
-        -boolean isPublic
-        +create(): Garden
-        +update(): Garden
-        +delete(): void
-        +acceptMember(): void
-        +removeMember(): void
-        +appointManager(): void
-    }
-    
-    class GardenMembership {
-        -int membershipId
-        -DateTime joinDate
-        -GardenRole role
-        +requestJoin(): void
-        +leave(): void
-        +changeRole(): void
-        +getRole(): GardenRole
-    }
-    
-    class Plant {
-        -int plantId
-        -String name
-        -String species
-        -String careInstructions
-        -String photoUrl
-        +add(): Plant
-        +update(): Plant
-        +getDetails(): String
-        +uploadPhoto(): void
+        -ProfileRole role
+        -ManyToManyField following
+        -ManyToManyField blocked_users
+        -boolean receives_notifications
+        -boolean is_private
+        +follow(profile)
+        +unfollow(profile)
+        +is_following(profile)
+        +is_blocked(profile)
     }
 
-    %% Forum and Communication Classes    
-     class ForumPost {
-        -int postId
+    class DeviceFingerprint {
+        -ForeignKey user
+        -String device_name
+        -String device_identifier
+        -String ip_address
+        -boolean is_trusted
+    }
+
+    class LoginOTP {
+        -ForeignKey user
+        -String otp_code
+        -String device_identifier
+        -datetime expires_at
+        -boolean is_used
+        +is_valid()
+    }
+
+    class Badge {
+        -String key
+        -String name
+        -String description
+        -JSON requirement
+    }
+
+    class UserBadge {
+        -ForeignKey user
+        -ForeignKey badge
+        -datetime earned_at
+    }
+
+    %% --- GARDEN MANAGEMENT ---
+    class Garden {
+        -String name
+        -String description
+        -float latitude
+        -float longitude
+        -boolean is_public
+    }
+
+    class GardenImage {
+        -ForeignKey garden
+        -BinaryField data
+        -boolean is_cover
+    }
+
+    class GardenMembership {
+        -ForeignKey user
+        -ForeignKey garden
+        -GardenRole role
+        -String status
+        -datetime joined_at
+    }
+
+    class CustomTaskType {
+        -ForeignKey garden
+        -String name
+        -String description
+    }
+
+    class Task {
+        -ForeignKey garden
+        -String title
+        -TaskType task_type
+        -ForeignKey custom_type
+        -ForeignKey assigned_by
+        -ManyToManyField assigned_to
+        -String status
+        -datetime due_date
+        -boolean is_recurring
+        -String recurrence_period
+        -ForeignKey parent_task
+        +is_parent_task()
+        +get_next_due_date()
+    }
+
+    %% --- EVENTS ---
+    class GardenEvent {
+        -ForeignKey garden
+        -String title
+        -datetime start_at
+        -EventVisibility visibility
+        -String event_category
+        -ForeignKey created_by
+    }
+
+    class EventAttendance {
+        -ForeignKey event
+        -ForeignKey user
+        -AttendanceStatus status
+    }
+
+    %% --- FORUM & SOCIAL ---
+    class ForumPost {
         -String title
         -String content
-        -DateTime postedDate
-        -DateTime lastEditedDate
-        +create(): ForumPost
-        +edit(): void
-        +delete(): void
-        +report(): void
+        -ForeignKey author
+        -ForeignKey best_answer
+        -boolean is_deleted
+        +delete()
     }
-
 
     class Comment {
-        -int commentId
+        -ForeignKey forum_post
         -String content
-        -DateTime postedDate
-        +create(): Comment
-        +edit(): Comment
-        +delete(): void
-        +report(): void
+        -ForeignKey author
+        -boolean is_deleted
+        +delete()
+    }
+
+    class ForumPostImage {
+        -ForeignKey post
+        -BinaryField data
+    }
+
+    class CommentImage {
+        -ForeignKey comment
+        -BinaryField data
+    }
+
+    class ForumPostLike {
+        -ForeignKey user
+        -ForeignKey post
+    }
+
+    class CommentLike {
+        -ForeignKey user
+        -ForeignKey comment
+    }
+
+    class Report {
+        -ForeignKey reporter
+        -GenericForeignKey content_object
+        -String reason
+        -String description
+        -boolean reviewed
+        -boolean is_valid
     }
 
     class Notification {
-        -int notificationId
-        -String content
-        -String channel
-        -NotificationType type
-        -DateTime sentDate
-        -boolean isRead
-        +send(): void
-        +enable(): void
-        +setReminder(): void
-        +disable(): void
-        +markAsRead(): void
-        +delete(): void
+        -ForeignKey recipient
+        -String message
+        -String category
+        -boolean read
     }
 
-    %% Enum Classes
-    class TaskStatus {
-        <<enumeration>>
-        PENDING
-        IN_PROGRESS
-        COMPLETED
-    }
+    %% --- RELATIONSHIPS ---
 
-    class AssignmentStatus {
-        <<enumeration>>
-        ASSIGNED
-        ACCEPTED
-        DECLINED
-        COMPLETED
-    }
-
-     %% Garden Roles (Now Properly Defined)
-    class GardenRole {
-        <<abstract>>
-    }
-
-    class Manager {
-        + inviteMember(): void
-        + acceptJoinRequest(): void
-        + declineJoinRequest(): void
-        + manageGarden(): void
-        + assignManager(): void
-        + assignTasks(): void
-        + acceptOrRemoveMembers(): void
-        + createCustomTasks(): void
-        + editGardenDetails(): void
-    }
-
-    class Worker {
-        + acceptOrDeclineTask(): void
-        + leaveGarden(): void
-        + completeAssignedTask(): void
-        + selfAssignTask(): void
-        + logMaintenance(): void
-        + updateTaskStatus(): void
-        + logHarvest(): void
-        + commentOnGardenForum(): void
-    }
+    %% User & Profile
+    User "1" *-- "1" Profile : has
+    Profile "1" --> "*" Profile : follows/blocks
     
-    GardenRole <|-- Manager
-    GardenRole <|-- Worker
+    %% Security & Badges
+    User "1" *-- "*" DeviceFingerprint : has
+    User "1" *-- "*" LoginOTP : has
+    User "1" *-- "*" UserBadge : earns
+    Badge "1" -- "*" UserBadge : awarded as
 
-    class NotificationType {
-        <<enumeration>>
-        TASK_UPDATE
-        WEATHER_ALERT
-        FORUM_ACTIVITY
-        MAINTENANCE_REMINDER
-        DEADLINE_APPROACHING
-        NEW_MEMBER_REQUEST
-        HARVEST_READY
-    }
-
-      class SystemRole {
-        <<abstract>>
-    }
+    %% Garden Core
+    Garden "1" *-- "*" GardenImage : contains
+    Garden "1" *-- "*" GardenMembership : has members
+    User "1" *-- "*" GardenMembership : member of
     
+    %% Tasks
+    Garden "1" *-- "*" CustomTaskType : defines
+    Garden "1" *-- "*" Task : contains
+    CustomTaskType "1" -- "*" Task : types
+    User "1" -- "*" Task : assigns
+    User "*" -- "*" Task : assigned to
+    Task "1" -- "*" Task : recurs from (parent)
+
+    %% Events
+    Garden "1" *-- "*" GardenEvent : hosts
+    User "1" -- "*" GardenEvent : creates
+    GardenEvent "1" *-- "*" EventAttendance : tracks
+    User "1" -- "*" EventAttendance : votes
+
+    %% Forum
+    User "1" -- "*" ForumPost : authors
+    User "1" -- "*" Comment : authors
+    ForumPost "1" *-- "*" Comment : contains
+    ForumPost "1" -- "0..1" Comment : best answer
+    ForumPost "1" *-- "*" ForumPostImage : has
+    Comment "1" *-- "*" CommentImage : has
+
+    %% Likes & Reports
+    User "1" -- "*" ForumPostLike : likes
+    ForumPost "1" -- "*" ForumPostLike : has
+    User "1" -- "*" CommentLike : likes
+    Comment "1" -- "*" CommentLike : has
+    User "1" -- "*" Report : creates
     
-    class SystemAdministrator {
-        + giveLocationInformation(): void
-        + manageUsers(): void
-        + manageForums(): void
-        + closeGarden(): void
-        + appointModerators(): void
-    }
-
-    class Moderator {
-        + reviewReport(): void
-        + deleteInappropriateContent(): void
-        + banUser(): void
-    }
-
-    class Member {
-        + createGarden(): Notification
-        + recommendGarden(): void
-        + requestJoinGarden(): void
-        + leaveGarden(): void
-        + createTask(): void
-        + acceptTask(): void
-        + acceptInvitation(): void
-        + declineInvitation(): void
-        + commentOnForum(): void
-        + logHarvest(): void
-    }
-
-    class LocationService {
-      - String locationData
-      + fetchLocationData(): String
-      + sendLocationBasedRecommendations(): void
-
-    }
-
-    class Guest {
-        + viewPublicPosts(): List<ForumPost>
-        + viewPublicGardens(): List<Garden>
-        + register(): void
-    }
-    
-    SystemRole <|-- SystemAdministrator
-    SystemRole <|-- Moderator
-    SystemRole <|-- Member
-    SystemRole <|-- Guest
-    
- 
-    
-    %% Relationships
-    User "1" -- "*" User : follows
-    User "*" -- "1" SystemRole : has
-    User "1" -- "*" Notification : receives
-
-    User "1" -- "*" ForumPost : creates
-    User "1" -- "*" Comment : creates
-    ForumPost "1" -- "*" Comment : has
-    Garden "1" -- "*" ForumPost : contains
-
-    Garden "1" -- "*" Task : contains
-    Task "1" -- "1" User : createdBy
-    User "1" -- "*" Task : assigned
-
-    Garden "1" -- "*" GardenMembership : has
-    User "1" -- "*" GardenMembership : memberOf
-    GardenMembership "*" -- "1" GardenRole : has
-
-    Garden "1" -- "*" Plant : has
-    
-    WeatherService "*" -- "1" Notification : sends alerts
-    LocationService "*" -- "1" Member : sends garden recommendations
-    Notification "*" -- "1" User : received by
-    ForumFeed "1" -- "*" ForumPost : contains
-
+    %% Notifications
+    User "1" *-- "*" Notification : receives
 
 ```
