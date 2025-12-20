@@ -36,7 +36,25 @@
 
 ### Final Milestone Demo Reflections
 
+During the Final Milestone Demo, we identified several areas where our preparation and execution could have been improved. First, the structure of the demo scenario could have been communicated more clearly, particularly regarding the role of the mobile user and their membership in a non-legitimate garden. Since this context was not explicitly explained during the demo, it led to questions from the teaching assistants about the consistency of the scenario. Providing clearer narrative context at the beginning would have helped avoid this confusion.
+
+Additionally, our coordination and communication during the final stage of demo preparation could have been better. Although all components were functionally ready the day before, a lack of final synchronization resulted in a one-hour delay in publishing the final GitHub release. This highlighted the importance of clearer ownership and earlier final checks before the demo.
+
+Finally, we recognized that our demo time management needs improvement. While the content was comprehensive, we spent more time than planned on earlier parts of the demo, which caused us to feel rushed toward the end. Feedback from the customers emphasized the need for stricter time allocation and rehearsal to ensure that all planned features can be presented comfortably within the given time frame.
+
 ### What Could Have Been Done Differently
+
+Looking back at the project from its initial stages, there are several aspects that could have been handled differently to improve the overall development and finalization process. First, we could have used GitHub Projects more effectively from the beginning to better track tasks, dependencies, and progress. While we relied on issues and milestones, a more consistent use of project boards could have improved visibility and coordination across the team.
+
+Second, our deployment strategy in the second milestone could have been planned more carefully. The server infrastructure at that stage was not sufficiently prepared to handle concurrent users, which caused instability during demo preparation. Choosing a more robust deployment setup earlier, or performing load-related testing in advance, could have prevented these issues.
+
+Additionally, we could have held meetings more frequently, especially during periods of intensive development. Although we communicated often through messaging platforms, having regular meetings with written notes would have helped formalize decisions, align priorities, and reduce ambiguity.
+
+We also could have established a more structured pull request review routine. At times, insufficiently reviewed merges led to avoidable issues in shared branches. A clearer review checklist or stricter approval rules could have improved code quality and branch stability.
+
+Furthermore, keeping the README consistently up to date from the start would have been beneficial. We received feedback indicating that the documentation did not always reflect the current state of the project, which could have been avoided with more frequent updates tied to major changes.
+
+Finally, environment configuration management could have been handled in a more systematic way. Since sensitive .env files could not be shared publicly, we occasionally resorted to sharing updates manually. Using a standardized environment template or a centralized secret management approach earlier in the project would have reduced friction and improved consistency across development environments.
 
 ---
 
@@ -308,6 +326,44 @@ During the final milestone, the UI/UX work focused on localization correctness, 
 ### Ahmet Ayberk Durak
 
 ### Dağhan Erdönmez
+
+- Responsibilities: I am a frontend developer. I am responsible for implementing / testing / documenting new features on the web application. I am also responsible of taking part in the organizing / planning phase for the project, keeping track of what needs to be done and how much progress we've done so far.
+
+- Main Contributions to the Final Milestone: I have implemented the font resizing feature. Fixed / implemented E2E tests for frontend using Selenium, fixed some unit tests. Completed the Arabic translation of the web app. Contributed to the workflow by fixing many bugs and doing some quick fixes along the way from the 2nd milestone to the 3rd.
+
+- **Code-related significant issues**:
+ 
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+|Updating E2E tests | [#480](https://github.com/bounswe/bounswe2025group1/issues/480)|
+|Frontend Font Resize|[#454](https://github.com/bounswe/bounswe2025group1/issues/454)|
+|Translation Bugfix |[#486](https://github.com/bounswe/bounswe2025group1/issues/486)|
+
+
+- **Non-code-related significant issues**:
+
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+|Testing Screen Reader Compatibility |[#453](https://github.com/bounswe/bounswe2025group1/issues/453)|
+|Final Milestone Report - Part 4.5|[#501](https://github.com/bounswe/bounswe2025group1/issues/501)|
+|Final Milestone Report - Parts 3.5, 3.6|[#505](https://github.com/bounswe/bounswe2025group1/issues/505)|
+
+- **Pull requests that you have created, merged, and reviewed**:
+  - **Created**:
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Bugfix/translation |[#488](https://github.com/bounswe/bounswe2025group1/pull/488)|
+      | E2E Tests with Selenium Updated |[#481](https://github.com/bounswe/bounswe2025group1/pull/481)|
+      | Feature/frontend font resize |[#476](https://github.com/bounswe/bounswe2025group1/pull/476)|
+
+  
+  - **Reviewed and merged**: 
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Recursive Tasks feature for both backend side and frontend  |[#478](https://github.com/bounswe/bounswe2025group1/pull/478)|
+
+- **Additional Information**: 
+  - I contributed to the preparation stage to the milestone demo. Scenario creation, deciding what and how to present, etc.
 
 ### Simal Guven
 
