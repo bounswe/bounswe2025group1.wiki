@@ -1,137 +1,92 @@
 ```mermaid 
 classDiagram
-    %% --- ENUMS / CHOICES ---
-    class ProfileRole {
-        <<enumeration>>
-        ADMIN
-        MODERATOR
-        MEMBER
-        GUEST
-    }
-
-    class GardenRole {
-        <<enumeration>>
-        MANAGER
-        WORKER
-    }
-
-    class TaskType {
-        <<enumeration>>
-        HARVEST
-        MAINTENANCE
-        CUSTOM
-    }
-
-    class EventVisibility {
-        <<enumeration>>
-        PRIVATE
-        PUBLIC
-    }
-
-    class AttendanceStatus {
-        <<enumeration>>
-        GOING
-        NOT_GOING
-        MAYBE
-    }
-
-    %% --- CORE USER MANAGEMENT ---
+    %% --- DJANGO CORE & GENERIC ---
     class User {
-        %% Built-in Django User
-        +String username
-        +String email
-        +String password
-        +date_joined
+        +username
+        +email
+        +password
     }
 
+    class ContentType {
+        +app_label
+        +model
+    }
+
+    %% --- PROFILES ---
     class Profile {
-        -OneToOneField user
+        -OneToOne user
         -ImageField profile_picture
         -BinaryField profile_picture_data
+        -String profile_picture_mime_type
         -String location
-        -ProfileRole role
-        -ManyToManyField following
-        -ManyToManyField blocked_users
-        -boolean receives_notifications
-        -boolean is_private
-        +follow(profile)
-        +unfollow(profile)
-        +is_following(profile)
-        +is_blocked(profile)
+        -String role
+        -ManyToMany following
+        -ManyToMany blocked_users
+        -Boolean receives_notifications
+        -Boolean is_private
+        -DateTime created_at
+        -DateTime updated_at
+        +follow()
+        +unfollow()
     }
 
-    class DeviceFingerprint {
-        -ForeignKey user
-        -String device_name
-        -String device_identifier
-        -String ip_address
-        -boolean is_trusted
-    }
-
-    class LoginOTP {
-        -ForeignKey user
-        -String otp_code
-        -String device_identifier
-        -datetime expires_at
-        -boolean is_used
-        +is_valid()
-    }
-
-    class Badge {
-        -String key
-        -String name
-        -String description
-        -JSON requirement
-    }
-
-    class UserBadge {
-        -ForeignKey user
-        -ForeignKey badge
-        -datetime earned_at
-    }
-
-    %% --- GARDEN MANAGEMENT ---
+    %% --- GARDEN CORE ---
     class Garden {
         -String name
         -String description
-        -float latitude
-        -float longitude
-        -boolean is_public
+        -String location
+        -Float latitude
+        -Float longitude
+        -Boolean is_public
+        -DateTime created_at
+        -DateTime updated_at
     }
 
     class GardenImage {
         -ForeignKey garden
         -BinaryField data
-        -boolean is_cover
+        -String mime_type
+        -Boolean is_cover
+        -DateTime created_at
     }
 
     class GardenMembership {
         -ForeignKey user
         -ForeignKey garden
-        -GardenRole role
+        -String role
         -String status
-        -datetime joined_at
+        -DateTime joined_at
+        -DateTime updated_at
+        %% Unique(user, garden)
     }
 
+    %% --- TASKS ---
     class CustomTaskType {
         -ForeignKey garden
         -String name
         -String description
+        -DateTime created_at
+        %% Unique(garden, name)
     }
 
     class Task {
         -ForeignKey garden
         -String title
-        -TaskType task_type
+        -String description
+        -String task_type
         -ForeignKey custom_type
         -ForeignKey assigned_by
-        -ManyToManyField assigned_to
+        -ManyToMany assigned_to
         -String status
-        -datetime due_date
-        -boolean is_recurring
+        -DateTime due_date
+        -Boolean is_recurring
         -String recurrence_period
+        -DateTime recurrence_end_date
         -ForeignKey parent_task
-        +is_parent_task()
+        -DateTime accepted_at
+        -DateTime completed_at
+        -DateTime created_at
+        -DateTime updated_at
         +get_next_due_date()
     }
 
@@ -139,119 +94,159 @@ classDiagram
     class GardenEvent {
         -ForeignKey garden
         -String title
-        -datetime start_at
-        -EventVisibility visibility
+        -String description
+        -DateTime start_at
+        -String visibility
         -String event_category
         -ForeignKey created_by
+        -DateTime created_at
+        -DateTime updated_at
     }
 
     class EventAttendance {
         -ForeignKey event
         -ForeignKey user
-        -AttendanceStatus status
+        -String status
+        -DateTime responded_at
+        %% Unique(event, user)
     }
 
-    %% --- FORUM & SOCIAL ---
+    %% --- FORUM ---
     class ForumPost {
         -String title
-        -String content
+        -TextField content
         -ForeignKey author
         -ForeignKey best_answer
-        -boolean is_deleted
-        +delete()
+        -Boolean is_deleted
+        -DateTime created_at
+        -DateTime updated_at
+        +delete() (soft)
     }
 
     class Comment {
         -ForeignKey forum_post
-        -String content
+        -TextField content
         -ForeignKey author
-        -boolean is_deleted
-        +delete()
-    }
-
-    class ForumPostImage {
-        -ForeignKey post
-        -BinaryField data
-    }
-
-    class CommentImage {
-        -ForeignKey comment
-        -BinaryField data
+        -Boolean is_deleted
+        -DateTime created_at
+        +delete() (soft)
     }
 
     class ForumPostLike {
         -ForeignKey user
         -ForeignKey post
+        -DateTime created_at
+        %% Unique(user, post)
     }
 
     class CommentLike {
         -ForeignKey user
         -ForeignKey comment
+        -DateTime created_at
+        %% Unique(user, comment)
     }
 
     class Report {
         -ForeignKey reporter
-        -GenericForeignKey content_object
+        -ForeignKey content_type
+        -Int object_id
         -String reason
         -String description
-        -boolean reviewed
-        -boolean is_valid
+        -Boolean reviewed
+        -Boolean is_valid
+        -DateTime created_at
     }
-
+    
     class Notification {
         -ForeignKey recipient
-        -String message
+        -TextField message
         -String category
-        -boolean read
+        -String link
+        -Boolean read
+        -DateTime timestamp
+    }
+
+    %% --- SECURITY & GAMIFICATION ---
+    class Badge {
+        -String key
+        -String name
+        -String description
+        -String category
+        -JSON requirement
+    }
+
+    class UserBadge {
+        -ForeignKey user
+        -ForeignKey badge
+        -DateTime earned_at
+        %% Unique(user, badge)
+    }
+
+    class DeviceFingerprint {
+        -ForeignKey user
+        -String device_name
+        -String device_identifier
+        -String ip_address
+        -Boolean is_trusted
+        -DateTime created_at
+        -DateTime last_used
+        %% Unique(user, device_identifier)
+    }
+
+    class LoginOTP {
+        -ForeignKey user
+        -String otp_code
+        -String device_identifier
+        -String ip_address
+        -DateTime created_at
+        -DateTime expires_at
+        -Boolean is_used
     }
 
     %% --- RELATIONSHIPS ---
 
-    %% User & Profile
+    %% Profile Relations
     User "1" *-- "1" Profile : has
-    Profile "1" --> "*" Profile : follows/blocks
-    
-    %% Security & Badges
-    User "1" *-- "*" DeviceFingerprint : has
-    User "1" *-- "*" LoginOTP : has
-    User "1" *-- "*" UserBadge : earns
-    Badge "1" -- "*" UserBadge : awarded as
+    Profile "*" -- "*" Profile : following (M2M)
+    Profile "*" -- "*" Profile : blocked_users (M2M)
 
-    %% Garden Core
-    Garden "1" *-- "*" GardenImage : contains
-    Garden "1" *-- "*" GardenMembership : has members
+    %% Garden Relations
+    Garden "1" *-- "*" GardenMembership : has
     User "1" *-- "*" GardenMembership : member of
+    Garden "1" *-- "*" GardenImage : contains
     
-    %% Tasks
-    Garden "1" *-- "*" CustomTaskType : defines
+    %% Task Relations
     Garden "1" *-- "*" Task : contains
+    Garden "1" *-- "*" CustomTaskType : defines
     CustomTaskType "1" -- "*" Task : types
-    User "1" -- "*" Task : assigns
-    User "*" -- "*" Task : assigned to
-    Task "1" -- "*" Task : recurs from (parent)
+    User "1" -- "*" Task : assigned_by (Creator)
+    User "*" -- "*" Task : assigned_to (Assignees M2M)
+    Task "1" -- "*" Task : parent_of (Recurring)
 
-    %% Events
+    %% Event Relations
     Garden "1" *-- "*" GardenEvent : hosts
-    User "1" -- "*" GardenEvent : creates
+    User "1" -- "*" GardenEvent : created_by
     GardenEvent "1" *-- "*" EventAttendance : tracks
-    User "1" -- "*" EventAttendance : votes
+    User "1" -- "*" EventAttendance : attends
 
-    %% Forum
-    User "1" -- "*" ForumPost : authors
-    User "1" -- "*" Comment : authors
+    %% Forum Relations
+    User "1" -- "*" ForumPost : author
+    User "1" -- "*" Comment : author
     ForumPost "1" *-- "*" Comment : contains
-    ForumPost "1" -- "0..1" Comment : best answer
-    ForumPost "1" *-- "*" ForumPostImage : has
-    Comment "1" *-- "*" CommentImage : has
+    ForumPost "1" -- "0..1" Comment : best_answer
+    User "1" -- "*" ForumPostLike : likes post
+    User "1" -- "*" CommentLike : likes comment
 
-    %% Likes & Reports
-    User "1" -- "*" ForumPostLike : likes
-    ForumPost "1" -- "*" ForumPostLike : has
-    User "1" -- "*" CommentLike : likes
-    Comment "1" -- "*" CommentLike : has
+    %% Generic Relations
     User "1" -- "*" Report : creates
+    ContentType "1" -- "*" Report : defines type
     
     %% Notifications
     User "1" *-- "*" Notification : receives
 
+    %% Security Relations
+    User "1" *-- "*" DeviceFingerprint : has
+    User "1" *-- "*" LoginOTP : requests
+    User "1" *-- "*" UserBadge : earns
+    Badge "1" -- "*" UserBadge : awarded
 ```
