@@ -291,7 +291,7 @@ I presented the website usage scenario during the MVP milestone presentation.
 ## 6. Final Software Release & Setup
 
 - Release Tag: customer-milestone-3_cmpe451-fall2025  
-- Live Deployment: [URL]  
-- README Instructions: [Link to README.md]  
-- Docker Setup: [Link to docker-compose.yml]  
-- Mobile APK: [Link to release asset]
+- Live Deployment: [https://communitygarden.app/](https://communitygarden.app/)
+- README Instructions: [README.md](https://github.com/bounswe/bounswe2025group1/blob/main/README.md) 
+- Docker Setup: [docker-compose.yml](https://github.com/bounswe/bounswe2025group1/blob/main/docker-compose.yml) 
+- Mobile APK: In Assets of [Final Release](https://github.com/bounswe/bounswe2025group1/releases/tag/customer-milestone-3_cmpe451-fall2025)
