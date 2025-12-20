@@ -249,6 +249,50 @@ During the final milestone, the UI/UX work focused on localization correctness, 
 
 ### Fatih Demir
 
+- **Responsibilities**: I was responsible for designing and implementing user-facing community and notification features, primarily on the backend with supporting frontend integrations, focusing on forum interactions and event-driven notifications.
+
+- **Main Contributions**: 
+   - Implemented forum post comment likes to improve user engagement.
+   - Added best answer selection functionality for forum discussions.
+   - Developed and integrated weather-based notifications, enabling timely alerts for users.
+
+
+- **Code-related significant issues**:
+ 
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+|Weather Based Gardening Reminders|[#449](https://github.com/bounswe/bounswe2025group1/issues/449)|
+|Forum Post and Comment Liking|[#455](https://github.com/bounswe/bounswe2025group1/issues/455)|
+|Best Answer Selection|[#456](https://github.com/bounswe/bounswe2025group1/issues/456)|
+
+
+
+- **Non-code-related significant issues**:
+
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+
+
+- **Pull requests that you have created, merged, and reviewed**:
+  - **Created**:
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+
+  
+  - **Reviewed and merged**: 
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+
+      
+  - **Conflicts**: Whenever I encountered a conflict in a PR, I requested changes from the assignee, asking them to merge the develop branch into their branch to resolve the conflicts. After that, I tested the new version in my local development setup before giving the final approve.
+
+- **Additional information**:
+    - Participated in lectures and lab sessions, contributing to project planning and task management through the GitHub Projects board.
+    - Actively engaged in team discussions to maintain consistent project planning.
+    - Updated and refined some necessary wiki documents in order to ensure documentation alignment with the current development status.
+    - I always added tests/unit tests to my PRs.
+
+
 ### Bora Depecik
 
 ### Ahmet Ayberk Durak
