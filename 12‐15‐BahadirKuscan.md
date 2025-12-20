@@ -2,3 +2,6 @@
 - Presented the [web application part of the demo](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation#web-demo-starts)
 - Authored the deliverable status, requirement status and API endpoints parts of the [final milestone report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-3-Report). [Issue #503](https://github.com/bounswe/bounswe2025group1/issues/503)
 - Contributed to final test fixes by fixing backend unit tests in [PR #506](https://github.com/bounswe/bounswe2025group1/pull/506)
+- Reviewed [PR #494](https://github.com/bounswe/bounswe2025group1/pull/494), applied a migration fix, solved merge conflicts and manually tested the feature
+- Reviewed [PR #496](https://github.com/bounswe/bounswe2025group1/pull/496), manually tested the feature
+- Reviewed [PR #495](https://github.com/bounswe/bounswe2025group1/pull/470), solved merge conflicts, manually tested the features and reported a bug where user suspension was non-functional, tested and confirmed the functionality post-fix
