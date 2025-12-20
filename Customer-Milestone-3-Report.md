@@ -118,7 +118,7 @@ The Response:
 - Link to Frontend Code: [Link](https://github.com/bounswe/bounswe2025group1/tree/main/frontend)
 
 #### Screenshots
-- [Link] – [Description]
+![Homepage](images/ui/home.png)
 - [Link] – [Description]
 
 #### UX & Accessibility Analysis (New Work Only)
