@@ -53,9 +53,9 @@
 
 ### 4.2 Status of Requirements
 
-- Completed: [List Requirement IDs]  
-- In Progress: [List Requirement IDs]  
-- Not Started: [List Requirement IDs]
+- Completed: All requirements except 8.1.2 
+- In Progress: None
+- Not Started: 8.1.2
 
 ---
 
