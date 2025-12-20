@@ -331,7 +331,59 @@ During the final milestone, the UI/UX work focused on localization correctness, 
 
 ## 5. Individual Contributions
 
-### Suleyman Tolga Acar
+### Süleyman Tolga Acar (Backend & Frontend)
+
+#### 1. Responsibilities
+I was responsible for **backend and frontend development** for features related to profile management, impact summary, and real-time communication. Additionally, I led **testing and quality assurance** efforts across all platforms (backend, frontend, mobile), including test infrastructure setup, coverage reporting, and test documentation.
+
+#### 2. Main Contributions
+- **Profile Features**: Implemented profile visibility (public/private profiles), user location masking (showing only neighborhood information), and improved distance calculation for nearby gardens.
+- **Impact Summary**: Implemented comprehensive impact summary feature showing user contributions across the platform with backend and frontend integration.
+- **Real-time Communication**: Fixed critical chat bugs including proper user removal from garden chats when users leave, get kicked out, or gardens are deleted.
+- **Testing Infrastructure**: Set up comprehensive testing infrastructure including Vitest for frontend unit tests, coverage report generation for all platforms (backend, frontend, mobile), UI/UX testing documentation, and Selenium E2E test improvements.
+- **Code Review**: Reviewed and approved multiple critical PRs including 2FA authentication, task management features, and frontend improvements.
+
+#### 3. Significant Issues (Top 3 per category)
+
+**1. Code-Related:**
+- [Issue #457](https://github.com/bounswe/bounswe2025group1/issues/457): Implemented impact summary feature showing user contributions with comprehensive backend and frontend integration.
+- [Issue #459](https://github.com/bounswe/bounswe2025group1/issues/459): Implemented profile visibility functionality allowing users to set public or private profiles.
+- [Issue #460](https://github.com/bounswe/bounswe2025group1/issues/460): Implemented user location masking for privacy, sending only neighborhood information to frontend.
+
+**2. Non-Code-Related:**
+- [Issue #443](https://github.com/bounswe/bounswe2025group1/issues/443): Analyzed performance bottlenecks in frontend app, particularly distance calculation issues.
+- [Issue #446](https://github.com/bounswe/bounswe2025group1/issues/446): Designed comprehensive UI/UX tests for frontend and wrote detailed documentation.
+- [Issue #445](https://github.com/bounswe/bounswe2025group1/issues/445): Found and reported critical bug where users were not removed from garden chat when leaving/kicked from garden.
+
+#### 4. Pull Requests
+
+**Created:**
+| PR Link | Description |
+|---------|-------------|
+| [#494](https://github.com/bounswe/bounswe2025group1/pull/494) | Implemented impact summary feature showing user's platform contributions with backend stats and frontend visualization |
+| [#473](https://github.com/bounswe/bounswe2025group1/pull/473) | Added profile visibility toggle allowing users to set profiles as public or private |
+| [#472](https://github.com/bounswe/bounswe2025group1/pull/472) | Implemented location privacy by masking user's full address and only showing neighborhood information |
+| [#471](https://github.com/bounswe/bounswe2025group1/pull/471) | Fixed critical chat bug ensuring users are properly removed from chats when leaving/kicked from gardens |
+| [#470](https://github.com/bounswe/bounswe2025group1/pull/470) | Enhanced nearby gardens feature by adding coordinate fields and improving distance calculation performance |
+| [#506](https://github.com/bounswe/bounswe2025group1/pull/506) | Configured and generated JUnit XML and HTML test coverage reports for backend, frontend, and mobile |
+
+**Reviewed and Merged:**
+| PR Link | Description |
+|---------|-------------|
+| [#496](https://github.com/bounswe/bounswe2025group1/pull/496) | Reviewed Information Hub feature, fixed failing unit tests, and improved UI components |
+| [#488](https://github.com/bounswe/bounswe2025group1/pull/488) | Fixed translation validation script to properly handle extra translation keys without errors |
+| [#481](https://github.com/bounswe/bounswe2025group1/pull/481) | Improved Selenium E2E tests by making them more dynamic and resilient to UI changes |
+| [#491](https://github.com/bounswe/bounswe2025group1/pull/491) | Reviewed and approved task detail modal implementation with improved UX |
+| [#490](https://github.com/bounswe/bounswe2025group1/pull/490) | Reviewed and merged two-factor authentication feature with device trust functionality |
+| [#477](https://github.com/bounswe/bounswe2025group1/pull/477) | Updated frontend unit tests to reflect multiple task assignee feature changes |
+
+**Conflict Resolution:**
+- Resolved merge conflicts for PRs [#470](https://github.com/bounswe/bounswe2025group1/pull/470), [#471](https://github.com/bounswe/bounswe2025group1/pull/471), [#472](https://github.com/bounswe/bounswe2025group1/pull/472), and [#473](https://github.com/bounswe/bounswe2025group1/pull/473) by carefully merging develop branch and testing locally.
+
+#### 5. Additional Information
+- Established testing standards and infrastructure that enabled consistent quality assurance across the project.
+- Authored the complete **Testing & Quality Assurance** section of the Customer Milestone 3 Report, documenting all testing efforts and coverage metrics.
+- Actively participated in code reviews, helping maintain code quality and catching issues before they reached production.
 
 ### Eymen Celikturk
 
