@@ -1,17 +1,17 @@
 ## 1. Weekly Reports and Meeting Notes
 
-- Weekly Reports: [Link to weekly reports]  
-- Meeting Notes: [Link to meeting notes]
+- [Weekly reports](https://github.com/bounswe/bounswe2025group1/wiki#-lab-reports)
+- [Meeting notes](https://github.com/bounswe/bounswe2025group1/wiki#-meeting-reports)
 
 ---
 
 ## 2. Project Documentation
 
-- Final SRS: [Link to updated SRS v1.0.0]  
-- Final Design: [Link to updated UML Diagrams]  
-- API Documentation: [Link to Swagger / OpenAPI]  
-- Deployed Web App: [Link]  
-- Mobile Release: [Link to GitHub Release with .apk]
+- [Final SRS](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements)  
+- [Final Design](https://github.com/bounswe/bounswe2025group1/wiki/Class-Diagram)
+- [API Documentation-Swagger](https://communitygarden.app/swagger/)
+- Deployed Web App: [communitygarden.app](https://communitygarden.app/)
+- Mobile Release: [GitHub Release with apk](https://github.com/bounswe/bounswe2025group1/releases/tag/customer-milestone-3_cmpe451-fall2025)
 
 ---
 
