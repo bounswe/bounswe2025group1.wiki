@@ -75,6 +75,7 @@ Finally, environment configuration management could have been handled in a more 
 | Süleyman Tolga Acar | Frontend unit tests for many components/pages | [PR #372](https://github.com/bounswe/bounswe2025group1/pull/372) |
 | Süleyman Tolga Acar | Real-time chat system implementation (backend, frontend, mobile) | [PR #356](https://github.com/bounswe/bounswe2025group1/pull/356), [issue #357](https://github.com/bounswe/bounswe2025group1/issues/357) |
 | Süleyman Tolga Acar | Task management features (drag-and-drop, accept/decline, backend endpoints) | [PR #351](https://github.com/bounswe/bounswe2025group1/pull/351), [issue #279](https://github.com/bounswe/bounswe2025group1/issues/279), [#280](https://github.com/bounswe/bounswe2025group1/issues/280), [#281](https://github.com/bounswe/bounswe2025group1/issues/281), [#282](https://github.com/bounswe/bounswe2025group1/issues/282), [#286](https://github.com/bounswe/bounswe2025group1/issues/286) |
+| ---------- | ---------- | ---------- |
 | Dağhan Erdönmez | E2E Testing with Selenium |  [PR #481](https://github.com/bounswe/bounswe2025group1/pull/481), [Issue #480](https://github.com/bounswe/bounswe2025group1/issues/480), [Issue #377](https://github.com/bounswe/bounswe2025group1/issues/377), [Issue #458](https://github.com/bounswe/bounswe2025group1/issues/458), [Documentation](https://github.com/bounswe/bounswe2025group1/wiki/E2E-tests-with-Selenium) |
 | Dağhan Erdönmez | Font Resizing on Web | [PR #476](https://github.com/bounswe/bounswe2025group1/pull/476), [Issue #454](https://github.com/bounswe/bounswe2025group1/issues/454)  |
 | Dağhan Erdönmez | Garden Events Feature | [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410), [Issue #361](https://github.com/bounswe/bounswe2025group1/issues/361) |
@@ -84,6 +85,27 @@ Finally, environment configuration management could have been handled in a more 
 | Dağhan Erdönmez | Fixing Bugs Spotted by the Team | Issues [#310](https://github.com/bounswe/bounswe2025group1/issues/310), [#313](https://github.com/bounswe/bounswe2025group1/issues/313), [#315](https://github.com/bounswe/bounswe2025group1/issues/315), [#318](https://github.com/bounswe/bounswe2025group1/issues/318), [#320](https://github.com/bounswe/bounswe2025group1/issues/320), [#339](https://github.com/bounswe/bounswe2025group1/issues/339), [#340](https://github.com/bounswe/bounswe2025group1/issues/340), [#369](https://github.com/bounswe/bounswe2025group1/issues/369), [#387](https://github.com/bounswe/bounswe2025group1/issues/387),  |
 | Dağhan Erdönmez | WoT Applicability Report | [Report](https://github.com/bounswe/bounswe2025group1/wiki/Evaluation-of-Web-of-Things-(WoT)-Thing-Description-Relevance) |
 | Dağhan Erdönmez | Report About the New Expectations of 451 | [Report](https://github.com/bounswe/bounswe2025group1/wiki/Report-for-New-Expectations) |
+| ---------- | ---------- | ---------- |
+| Bahadır Kuşcan | Deliverable status, requirement status and API endpoints sections of final milestone report | [Issue #503](https://github.com/bounswe/bounswe2025group1/issues/503) |
+| Bahadır Kuşcan | Web application final demo presentation | [Demo Documentation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation#web-demo-starts) |
+| Bahadır Kuşcan | Testing subdomain setup, data backup and transfer | [Issue #489](https://github.com/bounswe/bounswe2025group1/issues/489) |
+| Bahadır Kuşcan | Deployment update and demo data population | [Issue #485](https://github.com/bounswe/bounswe2025group1/issues/485) |
+| Bahadır Kuşcan | 2FA authentication with OTP, trusted device system, rate limiting (frontend, backend, mobile) | [PR #490](https://github.com/bounswe/bounswe2025group1/pull/490), [Issue #461](https://github.com/bounswe/bounswe2025group1/issues/461) |
+| Bahadır Kuşcan | Multiple task assignee support (frontend & backend) | [PR #477](https://github.com/bounswe/bounswe2025group1/pull/477), [Issue #447](https://github.com/bounswe/bounswe2025group1/issues/447) |
+| Bahadır Kuşcan | Project requirements revision | [Issue #442](https://github.com/bounswe/bounswe2025group1/issues/442) |
+| Bahadır Kuşcan | Project plan and roadmap creation (Issues #447 to #462) | [Issue #438](https://github.com/bounswe/bounswe2025group1/issues/438), [Roadmap](https://github.com/orgs/bounswe/projects/119/views/2) |
+| Bahadır Kuşcan | MVP Milestone Report coordination, "Requirements Addressed"  section | [Issue #437](https://github.com/bounswe/bounswe2025group1/issues/437) |
+| Bahadır Kuşcan | Garden events categories feature | [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410), [Issue #406](https://github.com/bounswe/bounswe2025group1/issues/406) |
+| Bahadır Kuşcan | Garden events feature implementation (backend) | [PR #373](https://github.com/bounswe/bounswe2025group1/pull/373), [Issue #361](https://github.com/bounswe/bounswe2025group1/issues/361) |
+| Bahadır Kuşcan | Backend unit tests coverage increase from 77% to 96% (53 to 188 tests) | [PR #370](https://github.com/bounswe/bounswe2025group1/pull/370), [Issue #363](https://github.com/bounswe/bounswe2025group1/issues/363) |
+| Bahadır Kuşcan | Bug fixes (duplicate email registration, password reset, zombie gardens, role promotion, migration chain, task permissions) | [PR #324](https://github.com/bounswe/bounswe2025group1/pull/324), [PR #366](https://github.com/bounswe/bounswe2025group1/pull/366), [PR #367](https://github.com/bounswe/bounswe2025group1/pull/367), [PR #368](https://github.com/bounswe/bounswe2025group1/pull/368), [PR #428](https://github.com/bounswe/bounswe2025group1/pull/428), [Issue #311](https://github.com/bounswe/bounswe2025group1/issues/311), [#314](https://github.com/bounswe/bounswe2025group1/issues/314), [#317](https://github.com/bounswe/bounswe2025group1/issues/317), [#319](https://github.com/bounswe/bounswe2025group1/issues/319), [#320](https://github.com/bounswe/bounswe2025group1/issues/320), [#427](https://github.com/bounswe/bounswe2025group1/issues/427) |
+| Bahadır Kuşcan | Infrastructure Milestone Report requirements section | [Issue #346](https://github.com/bounswe/bounswe2025group1/issues/346) |
+| Bahadır Kuşcan | Comprehensive manual testing - 12 bugs reported | [Issue #301](https://github.com/bounswe/bounswe2025group1/issues/301), Issues [#309-#320](https://github.com/bounswe/bounswe2025group1/issues?q=is%3Aissue+309+310+311+312+313+314+315+316+317+318+319+320) |
+| Bahadır Kuşcan | HTTPS configuration and SSL certificate setup | [PR #306](https://github.com/bounswe/bounswe2025group1/pull/306), [Issue #298](https://github.com/bounswe/bounswe2025group1/issues/298) |
+| Bahadır Kuşcan | Image upload/retrieval for gardens, posts, and comments (backend) | [PR #303](https://github.com/bounswe/bounswe2025group1/pull/303), [Issue #257](https://github.com/bounswe/bounswe2025group1/issues/257) |
+| Bahadır Kuşcan | GCP deployment with reverse proxy configuration | [Issue #264](https://github.com/bounswe/bounswe2025group1/issues/264) |
+| Bahadır Kuşcan | Captcha removal from frontend, backend, and mobile | [PR #277](https://github.com/bounswe/bounswe2025group1/pull/277), [Issue #276](https://github.com/bounswe/bounswe2025group1/issues/276) |
+
 | [Name] | [Summary] | [Link #1], [Link #2] |
 
 ---
@@ -683,7 +705,104 @@ I was responsible for **backend and frontend development** for features related 
 
 ### Simal Guven
 
-### Bahadır Kuşcan
+### Bahadır Kuşcan (Backend/Infrastructure)
+
+### 1. Responsibilities
+
+- **Team Lead**: Assigned to oversee cross-platform development, coordinate feature implementations, and ensure project-wide alignment on requirements and milestones
+- **Backend & Infrastructure Specialist**: Responsible for backend feature implementation, system security, infrastructure stability, and DevOps management
+- **Security & Authentication Lead**: Responsible for implementing and hardening authentication systems across all platforms
+- **Quality Assurance & Testing**: Expected to ensure code quality through comprehensive testing, migration validation, and thorough feature reviews
+- **Documentation & Requirements Lead**: Expected to document system requirements, API endpoints, facilitate requirements reviews, and author milestone reporting
+
+### 2. Main Contributions
+
+- **Authentication Hardening System**: Implemented comprehensive 2FA via OTP, trusted device system for OTP bypass, rate limiting, and full internationalization support across frontend, backend, and mobile applications with extensive test coverage
+- **Multiple Task Assignee Support**: Designed and implemented multi-assignee functionality in both frontend and backend, including all necessary database migrations, unit test updates, and bug fixes
+- **Reverse Proxy & API Exposure**: Reconfigured reverse proxy settings to expose Swagger documentation and Django Admin panel to the web for documentation availability and moderation system functionality
+- **Pull Request Reviews & Quality Control**: Conducted thorough reviews of 15+ pull requests with manual testing, migration fixes, merge conflict resolution, and bug reporting
+- **Infrastructure & DevOps**: Set up a new testing subdomain including VM provisioning, SSL certificate configuration, data backup, and migration
+- **Deployment & Data Population**: Updated deployed web application with latest features and populated test environment with data required for milestone demonstrations
+- **Documentation & Reporting**: Authored critical sections of the final milestone report including deliverable status, requirement status, and comprehensive API endpoints documentation
+- **Bug Fixes & Compatibility**: Fixed multiple issues including address masking bugs and ensured new features remained compatible with multiple task assignees
+
+### 3. Significant Issues (Top 3 per category)
+
+- Code-Related:
+    - **[Issue #461](https://github.com/bounswe/bounswe2025group1/issues/461)**: Heavy implementation of 2FA via OTP, trusted device system, rate limiting, and comprehensive test coverage across all platforms with full i18n support
+   
+   
+    - **[Issue #447](https://github.com/bounswe/bounswe2025group1/issues/447)**: Implemented multi-assignee functionality in frontend and backend with extensive bug fixes and backend unit test updates
+   
+    - **[Issue #482](https://github.com/bounswe/bounswe2025group1/issues/482)**: Reconfigured reverse proxy settings to expose Swagger and Django Admin to web environment, improving development and production access
+
+- Non-Code-Related:
+    - **[Issue #489](https://github.com/bounswe/bounswe2025group1/issues/489)**: Established new testing subdomain by provisioning VM, configuring SSL certificates, managing data backups, and executing data migration
+   
+    - **[Issue #485](https://github.com/bounswe/bounswe2025group1/issues/485)**: Updated deployed application with latest feature implementations and populated test environment with scenario-specific data for milestone demonstrations
+   
+    - **[Issue #503](https://github.com/bounswe/bounswe2025group1/issues/503)**: Authored deliverable status, requirement status sections, and comprehensive API endpoints documentation for the [Final Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-3-Report)
+
+### 4. Pull Requests
+
+- **[PR #506](https://github.com/bounswe/bounswe2025group1/pull/506)**: Testing Reports
+  - Fixed backend unit tests to ensure all components pass validation
+
+- **[PR #496](https://github.com/bounswe/bounswe2025group1/pull/496)**: InfoHub Improvement
+  - Conducted comprehensive manual testing
+
+- **[PR #495](https://github.com/bounswe/bounswe2025group1/pull/495)**: Moderation System
+  - Resolved merge conflicts, conducted manual testing, identified user suspension non-functionality bug, tested and confirmed successful post-fix implementation
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes
+
+- **[PR #494](https://github.com/bounswe/bounswe2025group1/pull/494)**: Impact Summary
+  - Applied migration fixes, resolved merge conflicts, and validated functionality
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes. Ensured correct migration chain.
+
+- **[PR #490](https://github.com/bounswe/bounswe2025group1/pull/490)**: Authentication Hardening Implementation
+  - Implemented comprehensive 2FA and trusted device system with full i18n support across all platforms
+
+- **[PR #484](https://github.com/bounswe/bounswe2025group1/pull/484)**: Reverse Proxy Configuration
+  - Reconfigured proxy settings to expose API documentation and admin interface
+
+- **[PR #483](https://github.com/bounswe/bounswe2025group1/pull/483)**: Best Answer Selection
+  - Performed manual feature validation
+
+- **[PR #478](https://github.com/bounswe/bounswe2025group1/pull/478)**: Recursive Tasks
+  - Applied migration fixes, resolved merge conflicts, and conducted manual testing. Contributed implementation to ensure compatibility with multiple task assignees
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes. Ensured correct migration chain.
+
+- **[PR #477](https://github.com/bounswe/bounswe2025group1/pull/477)**: Multiple Task Assignee Support
+  - Implemented multi-assignee functionality with extensive bug fixes and unit test updates
+
+- **[PR #474](https://github.com/bounswe/bounswe2025group1/pull/474)**: Forum Post/Comment Liking
+  - Applied database migration fixes and conducted comprehensive feature testing
+  - **Conflict Resolution**: Ensured correct migration chain
+
+- **[PR #473](https://github.com/bounswe/bounswe2025group1/pull/473)**: Profile Visibility
+  - Conducted comprehensive manual testing
+
+- **[PR #472](https://github.com/bounswe/bounswe2025group1/pull/472)**: Location Masking
+  - Manually tested feature and identified address masking bug. Contributed implementation by fixing address masking issue and confirmed post-fix functionality
+
+- **[PR #471](https://github.com/bounswe/bounswe2025group1/pull/471)**: Remove User From Garden Chat When Leaving
+  - Resolved merge conflicts and validated feature functionality through manual testing
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes.
+
+- **[PR #470](https://github.com/bounswe/bounswe2025group1/pull/470)**: Distance Calculation Optimization
+  - Applied migration fixes, resolved merge conflicts, and conducted manual testing
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes. Ensured correct migration chain.
+
+- **[PR #463](https://github.com/bounswe/bounswe2025group1/pull/463)**: Geolocation Weather Reminder Feature
+  - Reported critical bug where users with "Map Mode" geolocation did not receive weather reminders. Applied migration fixes, resolved merge conflicts, fixed unit tests, and confirmed post-fix functionality after bug resolution
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes. Ensured correct migration chain.
+
+### 5. Additional Information
+
+- **Moderation System Review**: Conducted detailed analysis of moderation system implementation, identified gaps, and documented requirements for further functionality improvements ([Issue #479](https://github.com/bounswe/bounswe2025group1/issues/479))
+- **Demo Scenarios**: Played a key role in determining demo scenarios and the flow
+- **Demo Presentation**: Presented the web application portion of the Final Milestone demonstration
+- **Requirements Documentation**: Explained moderation system requirements and current implementation status, contributing to future planning decisions
 
 ### Basak Tepe
 
