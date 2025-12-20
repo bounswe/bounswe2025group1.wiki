@@ -15,13 +15,20 @@
 
 ---
 
-## 3. Project Review
-
-### Executive Summary
+## 3. Executive Summary
 
 ### Project Status Summary
 
 ### Deliverable Status
+| Deliverable | Description / Link | Status |
+|--------------|--------------------|-------|
+| **Weekly Lab Reports** | [Lab Reports](https://github.com/bounswe/bounswe2025group1/wiki#-lab-reports) |Done |
+| **Meeting Notes** | [Meeting Notes](https://github.com/bounswe/bounswe2025group1/wiki#-meeting-reports) |Done | 
+| **Final Software Requirements Specification (SRS)** | [SRS](https://github.com/bounswe/bounswe2025group1/wiki/Project-Requirements) | Done | 
+| **Final Software Design** | [Software Design](https://github.com/bounswe/bounswe2025group1/wiki#-design) |Done |  
+| **Project Review** | [Final Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-3-Report) |Done | 
+| **Individual Contributions** | [Individual Contributions](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-3-Report#41-team-contribution-summary) |Done | 
+| **Final release of Software** | [Release Tag](https://github.com/bounswe/bounswe2025group1/releases/tag/customer-milestone-3_cmpe451-fall2025) |Done | 
 
 ### Final Release Notes
 
