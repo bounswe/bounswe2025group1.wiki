@@ -123,9 +123,19 @@ The Response:
 
 #### UX & Accessibility Analysis (New Work Only)
 
-- Accessibility & Inclusivity:  
-- Ethical Considerations:  
+During the final milestone, the UI/UX work focused on localization correctness, and user control, directly informed by customer feedback, testing and reported issues.
 
+##### Accessibility & Inclusivity: 
+- Font resizing support: Users can adjust text size across the interface, improving readability for users with visual impairments or different device sizes. [#476](https://github.com/bounswe/bounswe2025group1/issues/476)
+- Screen reader testing and fixes: Dedicated screen reader testing led to improvements in semantic structure, clearer labels, and better navigation flow for assistive technologies. [#453](https://github.com/bounswe/bounswe2025group1/issues/453)
+- Localization and language fixes: Incomplete Arabic translations and incorrect weather forecast translations were corrected, ensuring linguistic inclusivity and consistent UX for non-English users. [#487](https://github.com/bounswe/bounswe2025group1/issues/487)
+- Performance-related UX improvements: Fixes to frontend distance calculation reduced delays in location-based views, improving responsiveness and perceived usability.[#443](https://github.com/bounswe/bounswe2025group1/issues/443)
+- Information Hub: A guide on gardening, tools, soil & detailed plant care information has been added to the application to support experience and knowledge-level inclusivity.[#464](https://github.com/bounswe/bounswe2025group1/issues/464)
+
+##### Ethical Considerations:  
+- User privacy and control: Features such as profile visibility choices and user location masking give users explicit control over what personal information is visible, reducing unintended data exposure. [#459](https://github.com/bounswe/bounswe2025group1/issues/460), [#460](https://github.com/bounswe/bounswe2025group1/issues/460)
+- Fair participation, recognition, transparency and informed interaction:  Impact feedback and contribution summaries provide transparent acknowledgment of user contributions without incentivizing spam or manipulative behavior. UI feedback for actions such as liking posts, selecting best answers, joining chats, or earning contribution summaries ensures users clearly understand system responses [#455](https://github.com/bounswe/bounswe2025group1/issues/455), [#456](https://github.com/bounswe/bounswe2025group1/issues/456), [#457](https://github.com/bounswe/bounswe2025group1/issues/457)
+- Avoidance of coercive design patterns: Actions like garden reporting, leaving chats, or changing visibility settings are clearly presented and reversible, avoiding dark patterns or forced participation.
 ---
 
 ### 4.5 Utilized Standards
