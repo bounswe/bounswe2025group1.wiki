@@ -118,8 +118,20 @@ The Response:
 - Link to Frontend Code: [Link](https://github.com/bounswe/bounswe2025group1/tree/main/frontend)
 
 #### Screenshots
-![Homepage](images/ui/home.png)
-- [Link] – [Description]
+- [Homepage](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/home.png)
+- [Gardens](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/gardens.png)
+- [Gardens (continued)](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/gardens2.png)
+- [Garden Details](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/gardendetail.png)
+- [Garden Details (continued)](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/gardendetail2.png)
+- [Forum](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/forum.png)
+- [Forum (continued)](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/forum2.png)
+- [Infohub](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/infohub.png)
+- [Infohub (continued)](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/infohub2.png)
+- [Infohub (continued)](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/infohub3.png)
+- [Infohub (continued)](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/infohub4.png)
+- [Profile and Chat](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/profile_and_chat.png)
+- [Notifications](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/notifications.png)
+- [Badges](https://raw.githubusercontent.com/wiki/bounswe/bounswe2025group1/images/ui/badges.png)
 
 #### UX & Accessibility Analysis (New Work Only)
 
