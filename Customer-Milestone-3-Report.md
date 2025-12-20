@@ -271,26 +271,35 @@ During the final milestone, the UI/UX work focused on localization correctness, 
 
 | Issue Name | Issue Link  |
 |---------------------------------|-------------------|
+|Write Part 1, 2 ,6 in Milestone 3 Report|[#502](https://github.com/bounswe/bounswe2025group1/issues/502)|
 
 
 - **Pull requests that you have created, merged, and reviewed**:
   - **Created**:
       | PR Name | PR Link  |
       |---------------------------------|-------------------|
+      |Feature/best answer selection|[#483](https://github.com/bounswe/bounswe2025group1/pull/483)|
+      |Feature/forumpost comment like|[#474](https://github.com/bounswe/bounswe2025group1/pull/474)|
+      |Weather notifications added|[#463](https://github.com/bounswe/bounswe2025group1/pull/463)|
+
+
 
   
   - **Reviewed and merged**: 
       | PR Name | PR Link  |
       |---------------------------------|-------------------|
+      |Merge from Dev into Main|[#500](https://github.com/bounswe/bounswe2025group1/pull/500)|
+      |Badge Notifications|[#497](https://github.com/bounswe/bounswe2025group1/pull/497)|
+      |Reverse Proxy Configurations for Swagger and Django Admin|[#484](https://github.com/bounswe/bounswe2025group1/pull/484)|
+      |Multiple Task Assignee Support and Fixes|[#477](https://github.com/bounswe/bounswe2025group1/pull/477)|
 
       
   - **Conflicts**: Whenever I encountered a conflict in a PR, I requested changes from the assignee, asking them to merge the develop branch into their branch to resolve the conflicts. After that, I tested the new version in my local development setup before giving the final approve.
 
 - **Additional information**:
-    - Participated in lectures and lab sessions, contributing to project planning and task management through the GitHub Projects board.
+    - Participated in lab sessions, contributing to project planning and task management through the GitHub Projects board.
     - Actively engaged in team discussions to maintain consistent project planning.
     - Updated and refined some necessary wiki documents in order to ensure documentation alignment with the current development status.
-    - I always added tests/unit tests to my PRs.
 
 
 ### Bora Depecik
