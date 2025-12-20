@@ -329,7 +329,7 @@ During the final milestone, the UI/UX work focused on localization correctness, 
 
 - Responsibilities: I am a frontend developer. I am responsible for implementing / testing / documenting new features on the web application. I am also responsible of taking part in the organizing / planning phase for the project, keeping track of what needs to be done and how much progress we've done so far.
 
-- Main Contributions: I have implemented the font resizing feature. Fixed / implemented E2E tests for frontend using Selenium, fixed some unit tests. Completed the Arabic translation of the web app. Contributed to the workflow by fixing many bugs and doing some quick fixes along the way from the 2nd milestone to the 3rd.
+- Main Contributions to the Final Milestone: I have implemented the font resizing feature. Fixed / implemented E2E tests for frontend using Selenium, fixed some unit tests. Completed the Arabic translation of the web app. Contributed to the workflow by fixing many bugs and doing some quick fixes along the way from the 2nd milestone to the 3rd.
 
 - **Code-related significant issues**:
  
