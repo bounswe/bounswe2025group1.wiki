@@ -277,6 +277,8 @@ I worked on both requirement-driven (e.g., keyboard navigability, RTL UI support
 On some features I collaborated with teammates on shared features: events were implemented with the help of Dağhan and Badges were implemented with Bora's support on backend side.
 
 I presented the website usage scenario during the MVP milestone presentation.
+
+
 ---
 
 ## 6. Final Software Release & Setup
