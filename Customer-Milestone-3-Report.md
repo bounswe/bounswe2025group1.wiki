@@ -272,6 +272,7 @@ During the final milestone, the UI/UX work focused on localization correctness, 
 | Issue Name | Issue Link  |
 |---------------------------------|-------------------|
 |Write Part 1, 2 ,6 in Milestone 3 Report|[#502](https://github.com/bounswe/bounswe2025group1/issues/502)|
+|Update UML Diagram|[#504](https://github.com/bounswe/bounswe2025group1/issues/504)|
 
 
 - **Pull requests that you have created, merged, and reviewed**:
