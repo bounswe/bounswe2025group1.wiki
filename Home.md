@@ -33,8 +33,20 @@ Meet our team members and explore their contributions:
 - [Bora Depecik](https://github.com/bounswe/bounswe2025group1/wiki/Bora-Depecik)
 - [Fatih Demir](https://github.com/bounswe/bounswe2025group1/wiki/Fatih-Demir)
 
-## 📅🌳🌱 Reports
-[Lab-5: MVP Implementation and Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5-MVP-Implementation-and-Planning)
+## 📅🌳🌱 Lab Reports
+- [Lab 1 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab1)
+- [Lab 2 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab2)
+- [Lab 3 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab3)
+- [Lab 4 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-4)
+- [Lab 5 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5-report)
+- [Lab 5 MVP Implementation and Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-5-MVP-Implementation-and-Planning)
+- [Lab 6 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-6)
+- [Lab 7 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7)
+- [Lab 7: Milestone 2 Demo Preparation Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- [Lab 8 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8-Report)
+- [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group1/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+- [Lab 9: Milestone 3 Demo Preparation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation)
+- [Lab 9 Report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9)
 
 ## 📅🌳🌱 Milestone Reports
 - [Infrastructure Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report)
