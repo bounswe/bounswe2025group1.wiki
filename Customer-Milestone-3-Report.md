@@ -80,60 +80,130 @@ Finally, environment configuration management could have been handled in a more 
 ### 4.3 API Endpoints
 
 #### API Documentation
-- [Link to your live API documentation]
+- https://communitygarden.app/swagger/
 
 #### Sample Usage Scenarios
 
-##### Scenario 1: [Name of Scenario]
-- Endpoint: [METHOD] /api/path  
-- Scenario Description: [Description]
+## Scenario 1: Create a recurring task with multiple assignees (NEW)
+- Endpoint: POST https://communitygarden.app/api/tasks/
+- Scenario Description: Manager of the garden "Yasemin Apartmanı Bahçesi" creates a daily recurring watering task for basils in the garden and assigns it to multiple members (bahadirkuscan and elif).
 
 The Request:
-    curl -X POST "https://api.example.com/path" \
-      -H "Authorization: Bearer token" \
-      -H "Content-Type: application/json" \
-      -d '{
-        "field": "value"
-      }'
+
+```powershell
+curl -X POST 'https://communitygarden.app/api/tasks/' \
+  -H 'Authorization: Token <GARDEN_MANAGER_TOKEN>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "garden": 4,
+    "title": "Daily Basil Watering",
+    "description": "Water the basils with 0.5 liters of fresh water",
+    "status": "PENDING",
+    "assigned_to": [3, 9],
+    "due_date": "2025-12-20T18:02:40.668Z",
+    "custom_type": 2,
+    "is_recurring": true,
+    "recurrence_period": "DAILY",
+    "recurrence_end_date": "2026-02-17T18:00:00.000Z"
+  }'
+```
 
 The Response:
-    {
-      "field": "value"
-    }
 
-##### Scenario 2: [Name of Scenario]
-- Endpoint: [METHOD] /api/path  
-- Scenario Description: [Description]
+```json
+{
+  "id": 1337,
+  "garden": 4,
+  "garden_name": "Yasemin Apartmanı Bahçesi",
+  "title": "Daily Basil Watering",
+  "description": "Water the basils with 0.5 liters of fresh water",
+  "task_type": "CUSTOM",
+  "custom_type": 2,
+  "custom_type_name": "SULAMA",
+  "assigned_by_username": "bahadirkuscan",
+  "assigned_to": [3, 9],
+  "assigned_to_usernames": ["bahadirkuscan", "elif"],
+  "status": "PENDING",
+  "due_date": "2025-12-20T18:02:40.668Z",
+  "is_recurring": true,
+  "recurrence_period": "DAILY",
+  "recurrence_end_date": "2026-02-17T18:00:00.000Z",
+  "parent_task": null,
+  "created_at": "2025-12-20T10:12:31Z",
+  "updated_at": "2025-12-20T10:12:31Z"
+}
+```
+
+Notes:
+
+- Requires the caller to be an ACCEPTED member of the garden; managers can assign others.
+- Recurrences are not immediately shown, they are added as the scheduler runs every day.
+
+---
+
+## Scenario 2: Complete 2FA login by verifying OTP (NEW)
+- Endpoint: POST https://communitygarden.app/api/verify-otp/
+- Scenario Description: After sending valid credentials and receiving an OTP, user verifies the OTP code for a new device and obtain an auth token and trusts the device for bypassing OTP in the next logins.
 
 The Request:
-    curl -X POST "https://api.example.com/path" \
-      -H "Authorization: Bearer token" \
-      -H "Content-Type: application/json" \
-      -d '{
-        "field": "value"
-      }'
+
+```powershell
+curl -X POST 'https://communitygarden.app/api/verify-otp/' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "username": "bahadir",
+    "otp_code": "607156",
+    "device_identifier":"62d18984722ed057781bce4342a00927",
+    "trust_device": "true"
+  }'
+```
 
 The Response:
-    {
-      "field": "value"
-    }
 
-##### Scenario 3: [Name of Scenario]
-- Endpoint: [METHOD] /api/path  
-- Scenario Description: [Description]
+```json
+{
+  "token": "8c00f6db0c7342a08d9b9f6a3b1d7f1b",
+  "user_id": 42,
+  "username": "bahadir",
+  "email": "bahadirkuscan@gmail.com",
+  "first_name": "Bahadır",
+  "last_name": "Kuşcan",
+  "message": "Login successful.",
+  "is_suspended": false
+}
+```
+
+Notes:
+- POST /api/login/ needs to be sent with user credentials first to receive OTP via email. If the device is already trusted, login via POST /api/login/ returns a token directly without OTP.
+
+---
+
+## Scenario 3: Moderator suspends a reported user (NEW)
+- Endpoint: POST https://communitygarden.app/api/admin/reports/{report_id}/suspend_user/
+- Scenario Description: A moderator reviews a user report (AdanaLi01 is reported) and applies a 7-day suspension to AdanaLi01 from the platform with reason "System abuse".
 
 The Request:
-    curl -X POST "https://api.example.com/path" \
-      -H "Authorization: Bearer token" \
-      -H "Content-Type: application/json" \
-      -d '{
-        "field": "value"
-      }'
+
+```powershell
+curl -X POST 'https://communitygarden.app/api/admin/reports/6/suspend_user/' \
+  -H 'Authorization: Token <MODERATOR_TOKEN>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "suspension_days": 7,
+    "reason": "System abuse"
+  }'
+```
 
 The Response:
-    {
-      "field": "value"
-    }
+
+```json
+{
+  "detail": "User AdanaLi01 has been suspended until 2025-12-27 19:48:10038254+00:00."
+}
+```
+
+Notes:
+- Only moderators may access these endpoints, make sure you have an access token with moderator role.
 
 ---
 
