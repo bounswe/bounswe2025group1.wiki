@@ -115,10 +115,10 @@ The Response:
 ### 4.4 User Interface / User Experience
 
 #### Artifacts
-- Link to Frontend Code: [Link]
+- Link to Frontend Code: [Link](https://github.com/bounswe/bounswe2025group1/tree/main/frontend)
 
 #### Screenshots
-- [Link] – [Description]  
+- [Link] – [Description]
 - [Link] – [Description]
 
 #### UX & Accessibility Analysis (New Work Only)
