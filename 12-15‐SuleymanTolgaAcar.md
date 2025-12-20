@@ -1,0 +1,5 @@
+- Reviewed, fixed unit tests (`InfohubHome`, `InfohubDetail`) and improved UI for PR [#496](https://github.com/bounswe/bounswe2025group1/pull/496)
+- Generated test coverage reports for backend, frontend and mobile projects in [PR #506](https://github.com/bounswe/bounswe2025group1/pull/506)
+- Wrote [Testing & Quality Assurance](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-3-Report#46-testing--quality-assurance) section of the Milestone 3 report.
+- Reviewed and merged 2FA PR [#490](https://github.com/bounswe/bounswe2025group1/pull/490), [issue #461](https://github.com/bounswe/bounswe2025group1/issues/461)
+- Reviewed and merged task detail modal PR [#491](https://github.com/bounswe/bounswe2025group1/pull/491), [issue #466](https://github.com/bounswe/bounswe2025group1/issues/466)
