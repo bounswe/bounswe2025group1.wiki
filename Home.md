@@ -39,6 +39,7 @@ Meet our team members and explore their contributions:
 ## 📅🌳🌱 Milestone Reports
 - [Infrastructure Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Infrastructure-Milestone-Report)
 - [MVP Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
+- [Final Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-3-Report)
 
 
 ## 📅🌲🪵 Meeting Reports  
