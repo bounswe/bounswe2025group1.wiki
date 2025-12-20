@@ -243,6 +243,22 @@ During the final milestone, the UI/UX work focused on localization correctness, 
 
 ## 5. Individual Contributions
 
+### Suleyman Tolga Acar
+
+### Eymen Celikturk
+
+### Fatih Demir
+
+### Bora Depecik
+
+### Ahmet Ayberk Durak
+
+### Dağhan Erdönmez
+
+### Simal Guven
+
+### Bahadır Kuşcan
+
 ### Basak Tepe
 
 Responsibilities:
@@ -285,6 +301,7 @@ On some features I collaborated with teammates on shared features: events were i
 
 I presented the website usage scenario during the MVP milestone presentation.
 
+### Ceylanberk Tola
 
 ---
 
