@@ -530,7 +530,104 @@ I was responsible for **backend and frontend development** for features related 
 
 ### Simal Guven
 
-### Bahadır Kuşcan
+### Bahadır Kuşcan (Backend/Infrastructure)
+
+### 1. Responsibilities
+
+- **Team Lead**: Assigned to oversee cross-platform development, coordinate feature implementations, and ensure project-wide alignment on requirements and milestones
+- **Backend & Infrastructure Specialist**: Responsible for backend feature implementation, system security, infrastructure stability, and DevOps management
+- **Security & Authentication Lead**: Responsible for implementing and hardening authentication systems across all platforms
+- **Quality Assurance & Testing**: Expected to ensure code quality through comprehensive testing, migration validation, and thorough feature reviews
+- **Documentation & Requirements Lead**: Expected to document system requirements, API endpoints, facilitate requirements reviews, and author milestone reporting
+
+### 2. Main Contributions
+
+- **Authentication Hardening System**: Implemented comprehensive 2FA via OTP, trusted device system for OTP bypass, rate limiting, and full internationalization support across frontend, backend, and mobile applications with extensive test coverage
+- **Multiple Task Assignee Support**: Designed and implemented multi-assignee functionality in both frontend and backend, including all necessary database migrations, unit test updates, and bug fixes
+- **Reverse Proxy & API Exposure**: Reconfigured reverse proxy settings to expose Swagger documentation and Django Admin panel to the web for documentation availability and moderation system functionality
+- **Pull Request Reviews & Quality Control**: Conducted thorough reviews of 15+ pull requests with manual testing, migration fixes, merge conflict resolution, and bug reporting
+- **Infrastructure & DevOps**: Set up a new testing subdomain including VM provisioning, SSL certificate configuration, data backup, and migration
+- **Deployment & Data Population**: Updated deployed web application with latest features and populated test environment with data required for milestone demonstrations
+- **Documentation & Reporting**: Authored critical sections of the final milestone report including deliverable status, requirement status, and comprehensive API endpoints documentation
+- **Bug Fixes & Compatibility**: Fixed multiple issues including address masking bugs and ensured new features remained compatible with multiple task assignees
+
+### 3. Significant Issues (Top 3 per category)
+
+- Code-Related:
+    - **[Issue #461](https://github.com/bounswe/bounswe2025group1/issues/461)**: Heavy implementation of 2FA via OTP, trusted device system, rate limiting, and comprehensive test coverage across all platforms with full i18n support
+   
+   
+    - **[Issue #447](https://github.com/bounswe/bounswe2025group1/issues/447)**: Implemented multi-assignee functionality in frontend and backend with extensive bug fixes and backend unit test updates
+   
+    - **[Issue #482](https://github.com/bounswe/bounswe2025group1/issues/482)**: Reconfigured reverse proxy settings to expose Swagger and Django Admin to web environment, improving development and production access
+
+- Non-Code-Related:
+    - **[Issue #489](https://github.com/bounswe/bounswe2025group1/issues/489)**: Established new testing subdomain by provisioning VM, configuring SSL certificates, managing data backups, and executing data migration
+   
+    - **[Issue #485](https://github.com/bounswe/bounswe2025group1/issues/485)**: Updated deployed application with latest feature implementations and populated test environment with scenario-specific data for milestone demonstrations
+   
+    - **[Issue #503](https://github.com/bounswe/bounswe2025group1/issues/503)**: Authored deliverable status, requirement status sections, and comprehensive API endpoints documentation for the [Final Milestone Report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-3-Report)
+
+### 4. Pull Requests
+
+- **[PR #506](https://github.com/bounswe/bounswe2025group1/pull/506)**: Testing Reports
+  - Fixed backend unit tests to ensure all components pass validation
+
+- **[PR #496](https://github.com/bounswe/bounswe2025group1/pull/496)**: InfoHub Improvement
+  - Conducted comprehensive manual testing
+
+- **[PR #495](https://github.com/bounswe/bounswe2025group1/pull/495)**: Moderation System
+  - Resolved merge conflicts, conducted manual testing, identified user suspension non-functionality bug, tested and confirmed successful post-fix implementation
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes
+
+- **[PR #494](https://github.com/bounswe/bounswe2025group1/pull/494)**: Impact Summary
+  - Applied migration fixes, resolved merge conflicts, and validated functionality
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes. Ensured correct migration chain.
+
+- **[PR #490](https://github.com/bounswe/bounswe2025group1/pull/490)**: Authentication Hardening Implementation
+  - Implemented comprehensive 2FA and trusted device system with full i18n support across all platforms
+
+- **[PR #484](https://github.com/bounswe/bounswe2025group1/pull/484)**: Reverse Proxy Configuration
+  - Reconfigured proxy settings to expose API documentation and admin interface
+
+- **[PR #483](https://github.com/bounswe/bounswe2025group1/pull/483)**: Best Answer Selection
+  - Performed manual feature validation
+
+- **[PR #478](https://github.com/bounswe/bounswe2025group1/pull/478)**: Recursive Tasks
+  - Applied migration fixes, resolved merge conflicts, and conducted manual testing. Contributed implementation to ensure compatibility with multiple task assignees
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes. Ensured correct migration chain.
+
+- **[PR #477](https://github.com/bounswe/bounswe2025group1/pull/477)**: Multiple Task Assignee Support
+  - Implemented multi-assignee functionality with extensive bug fixes and unit test updates
+
+- **[PR #474](https://github.com/bounswe/bounswe2025group1/pull/474)**: Forum Post/Comment Liking
+  - Applied database migration fixes and conducted comprehensive feature testing
+  - **Conflict Resolution**: Ensured correct migration chain
+
+- **[PR #473](https://github.com/bounswe/bounswe2025group1/pull/473)**: Profile Visibility
+  - Conducted comprehensive manual testing
+
+- **[PR #472](https://github.com/bounswe/bounswe2025group1/pull/472)**: Location Masking
+  - Manually tested feature and identified address masking bug. Contributed implementation by fixing address masking issue and confirmed post-fix functionality
+
+- **[PR #471](https://github.com/bounswe/bounswe2025group1/pull/471)**: Remove User From Garden Chat When Leaving
+  - Resolved merge conflicts and validated feature functionality through manual testing
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes.
+
+- **[PR #470](https://github.com/bounswe/bounswe2025group1/pull/470)**: Distance Calculation Optimization
+  - Applied migration fixes, resolved merge conflicts, and conducted manual testing
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes. Ensured correct migration chain.
+
+- **[PR #463](https://github.com/bounswe/bounswe2025group1/pull/463)**: Geolocation Weather Reminder Feature
+  - Reported critical bug where users with "Map Mode" geolocation did not receive weather reminders. Applied migration fixes, resolved merge conflicts, fixed unit tests, and confirmed post-fix functionality after bug resolution
+  - **Conflict Resolution**: Merged up-to-date dev branch into the PR branch and kept correct changes. Ensured correct migration chain.
+
+### 5. Additional Information
+
+- **Moderation System Review**: Conducted detailed analysis of moderation system implementation, identified gaps, and documented requirements for further functionality improvements ([Issue #479](https://github.com/bounswe/bounswe2025group1/issues/479))
+- **Demo Scenarios**: Played a key role in determining demo scenarios and the flow
+- **Demo Presentation**: Presented the web application portion of the Final Milestone demonstration
+- **Requirements Documentation**: Explained moderation system requirements and current implementation status, contributing to future planning decisions
 
 ### Basak Tepe
 
