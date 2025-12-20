@@ -1,0 +1,4 @@
+- Updated the deployed web application to include the changes, populated the app with data required for demo scenarios specified in [demo preparation report](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation). [Issue #485](https://github.com/bounswe/bounswe2025group1/issues/485)
+- Presented the [web application part of the demo](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation#web-demo-starts)
+- Authored the deliverable status, requirement status and API endpoints parts of the [final milestone report](https://github.com/bounswe/bounswe2025group1/wiki/Customer-Milestone-3-Report). [Issue #503](https://github.com/bounswe/bounswe2025group1/issues/503)
+- Contributed to final test fixes by fixing backend unit tests in [PR #506](https://github.com/bounswe/bounswe2025group1/pull/506)
