@@ -327,6 +327,44 @@ During the final milestone, the UI/UX work focused on localization correctness, 
 
 ### Dağhan Erdönmez
 
+- Responsibilities: I am a frontend developer. I am responsible for implementing / testing / documenting new features on the web application. I am also responsible of taking part in the organizing / planning phase for the project, keeping track of what needs to be done and how much progress we've done so far.
+
+- Main Contributions: I have implemented the font resizing feature. Fixed / implemented E2E tests for frontend using Selenium, fixed some unit tests. Completed the Arabic translation of the web app. Contributed to the workflow by fixing many bugs and doing some quick fixes along the way from the 2nd milestone to the 3rd.
+
+- **Code-related significant issues**:
+ 
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+|Updating E2E tests | [#480](https://github.com/bounswe/bounswe2025group1/issues/480)|
+|Frontend Font Resize|[#454](https://github.com/bounswe/bounswe2025group1/issues/454)|
+|Translation Bugfix |[#486](https://github.com/bounswe/bounswe2025group1/issues/486)|
+
+
+- **Non-code-related significant issues**:
+
+| Issue Name | Issue Link  |
+|---------------------------------|-------------------|
+|Testing Screen Reader Compatibility |[#453](https://github.com/bounswe/bounswe2025group1/issues/453)|
+|Final Milestone Report - Part 4.5|[#501](https://github.com/bounswe/bounswe2025group1/issues/501)|
+|Final Milestone Report - Parts 3.5, 3.6|[#505](https://github.com/bounswe/bounswe2025group1/issues/505)|
+
+- **Pull requests that you have created, merged, and reviewed**:
+  - **Created**:
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Bugfix/translation |[#488](https://github.com/bounswe/bounswe2025group1/pull/488)|
+      | E2E Tests with Selenium Updated |[#481](https://github.com/bounswe/bounswe2025group1/pull/481)|
+      | Feature/frontend font resize |[#476](https://github.com/bounswe/bounswe2025group1/pull/476)|
+
+  
+  - **Reviewed and merged**: 
+      | PR Name | PR Link  |
+      |---------------------------------|-------------------|
+      | Recursive Tasks feature for both backend side and frontend  |[#478](https://github.com/bounswe/bounswe2025group1/pull/478)|
+
+- **Additional Information**: 
+  - I contributed to the preparation stage to the milestone demo. Scenario creation, deciding what and how to present, etc.
+
 ### Simal Guven
 
 ### Bahadır Kuşcan
