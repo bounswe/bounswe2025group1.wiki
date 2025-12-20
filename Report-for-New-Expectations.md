@@ -1,4 +1,4 @@
-# Community Garden Planner – Frontend Team Report on New Expectations
+# Community Garden Planner – Team Report on New Expectations
 
 ## 1. Accessibility and WCAG 2.1 AA Compliance
 
