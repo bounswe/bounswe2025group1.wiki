@@ -141,6 +141,16 @@ Finally, environment configuration management could have been handled in a more 
 | Dağhan Erdönmez | WoT Applicability Report | [Report](https://github.com/bounswe/bounswe2025group1/wiki/Evaluation-of-Web-of-Things-(WoT)-Thing-Description-Relevance) |
 | Dağhan Erdönmez | Report About the New Expectations of 451 | [Report](https://github.com/bounswe/bounswe2025group1/wiki/Report-for-New-Expectations) |
 | ---------- | ---------- | ---------- |
+| Şimal Güven | High-contrast color mode (WCAG 2.1 AA) & Tests | [#263](https://github.com/bounswe/bounswe2025group1/issues/263), [PR #321](https://github.com/bounswe/bounswe2025group1/pull/321) |
+| Şimal Güven  | Language Selection Extension (TR/EN) | [#266](https://github.com/bounswe/bounswe2025group1/issues/266), [PR #329](https://github.com/bounswe/bounswe2025group1/pull/329) |
+| Şimal Güven  | Garden Utilities Unit Tests | [#384](https://github.com/bounswe/bounswe2025group1/issues/384), [PR #385](https://github.com/bounswe/bounswe2025group1/pull/385)  |
+| Şimal Güven  | Forum Utilities Unit Tests | [#383](https://github.com/bounswe/bounswe2025group1/issues/382), [PR #383](https://github.com/bounswe/bounswe2025group1/pull/383) |
+| Şimal Güven  | Nearby Garden Recommendation Toggle | [#246](https://github.com/bounswe/bounswe2025group1/issues/246), [PR #418](https://github.com/bounswe/bounswe2025group1/pull/418) |
+| Şimal Güven  | Mobile Scenario Bug Fixes | [PR #423](https://github.com/bounswe/bounswe2025group1/pull/423) |
+| Şimal Güven  | Google Maps API Integration | [#493](https://github.com/bounswe/bounswe2025group1/issues/493), [PR #492](https://github.com/bounswe/bounswe2025group1/pull/492) |
+| Şimal Güven  | Updated Sequence Diagrams | [#251](https://github.com/bounswe/bounswe2025group1/issues/251)|
+| Şimal Güven  | Updated Scenarios | [#292](https://github.com/bounswe/bounswe2025group1/issues/292), [Related Scenario](https://github.com/bounswe/bounswe2025group1/wiki/Scenario-11)|
+| ---------- | ---------- | ---------- |
 | Bahadır Kuşcan | Deliverable status, requirement status and API endpoints sections of final milestone report | [Issue #503](https://github.com/bounswe/bounswe2025group1/issues/503) |
 | Bahadır Kuşcan | Web application final demo presentation | [Demo Documentation](https://github.com/bounswe/bounswe2025group1/wiki/Lab-9:-Milestone-3-Demo-Preparation#web-demo-starts) |
 | Bahadır Kuşcan | Testing subdomain setup, data backup and transfer | [Issue #489](https://github.com/bounswe/bounswe2025group1/issues/489) |
