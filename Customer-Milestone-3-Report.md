@@ -86,6 +86,13 @@ Finally, environment configuration management could have been handled in a more 
 | Süleyman Tolga Acar | Real-time chat system implementation (backend, frontend, mobile) | [PR #356](https://github.com/bounswe/bounswe2025group1/pull/356), [issue #357](https://github.com/bounswe/bounswe2025group1/issues/357) |
 | Süleyman Tolga Acar | Task management features (drag-and-drop, accept/decline, backend endpoints) | [PR #351](https://github.com/bounswe/bounswe2025group1/pull/351), [issue #279](https://github.com/bounswe/bounswe2025group1/issues/279), [#280](https://github.com/bounswe/bounswe2025group1/issues/280), [#281](https://github.com/bounswe/bounswe2025group1/issues/281), [#282](https://github.com/bounswe/bounswe2025group1/issues/282), [#286](https://github.com/bounswe/bounswe2025group1/issues/286) |
 | ---------- | ---------- | ---------- |
+| Bora Depecik | Badge Notifications | [PR #497](https://github.com/bounswe/bounswe2025group1/pull/497) |
+| Bora Depecik | Event Badges | [PR #424](https://github.com/bounswe/bounswe2025group1/pull/424) |
+| Bora Depecik | Badge System | [PR #416](https://github.com/bounswe/bounswe2025group1/pull/416), [issue #359](https://github.com/bounswe/bounswe2025group1/issues/359) |
+| Bora Depecik | Moderation (Reporting) System | [PR #294](https://github.com/bounswe/bounswe2025group1/pull/294), [PR #495](https://github.com/bounswe/bounswe2025group1/pull/495), [issue #253](https://github.com/bounswe/bounswe2025group1/issues/253) |
+| Bora Depecik | Bug fixes | [PR #498](https://github.com/bounswe/bounswe2025group1/pull/498), [PR #333](https://github.com/bounswe/bounswe2025group1/pull/333) |
+| Bora Depecik | Revise requirements| [issue #243](https://github.com/bounswe/bounswe2025group1/issues/243) |
+| ---------- | ---------- | ---------- |
 | Dağhan Erdönmez | E2E Testing with Selenium |  [PR #481](https://github.com/bounswe/bounswe2025group1/pull/481), [Issue #480](https://github.com/bounswe/bounswe2025group1/issues/480), [Issue #377](https://github.com/bounswe/bounswe2025group1/issues/377), [Issue #458](https://github.com/bounswe/bounswe2025group1/issues/458), [Documentation](https://github.com/bounswe/bounswe2025group1/wiki/E2E-tests-with-Selenium) |
 | Dağhan Erdönmez | Font Resizing on Web | [PR #476](https://github.com/bounswe/bounswe2025group1/pull/476), [Issue #454](https://github.com/bounswe/bounswe2025group1/issues/454)  |
 | Dağhan Erdönmez | Garden Events Feature | [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410), [Issue #361](https://github.com/bounswe/bounswe2025group1/issues/361) |
