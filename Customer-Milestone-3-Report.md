@@ -998,6 +998,60 @@ On some features I collaborated with teammates on shared features: events were i
 I presented the website usage scenario during the MVP milestone presentation.
 
 ### Ceylanberk Tola
+#### Responsibilities
+
+Having worked as a developer in the industry for 2.5 years, I took responsibility in project management alongside my teammates regarding the direction the project would take. I took responsibility when we encountered issues related to GitHub. My main responsibility this semester was on frontend components.
+
+#### Main Contributions
+
+- **Moderation System**: Actively participated in the decision-making process regarding how the moderation system would be implemented and carried out the system's implementation (Backend & Frontend)
+- **Garden Gallery Tab**: Development and implementation of the Garden Gallery Tab feature
+- **Forum UI Updates**: Improvement and updating of the forum interface
+- **Recursive Task Implementation**: Implementation of recurring tasks feature
+- **Forum Post Edit & Delete with Image Management**: Editing, deletion, and image management of forum posts
+- **Profile Picture Uploading and Displaying**: Profile picture upload and display feature
+- **Garden Photo Upload**: Garden photo upload feature
+- **Bug Fixes**: Various bug fixes
+
+#### Significant Issues & PRs
+
+**Moderation System**
+- Issue: [#364](https://github.com/bounswe/bounswe2025group1/issues/364)
+- PR: [#495](https://github.com/bounswe/bounswe2025group1/pull/495)
+
+**Recursive Task Implementation**
+- Issue: [#448](https://github.com/bounswe/bounswe2025group1/issues/448)
+- PR: [#478](https://github.com/bounswe/bounswe2025group1/pull/478)
+
+**Forum Post Edit & Delete with Image Management**
+- Issue: [#259](https://github.com/bounswe/bounswe2025group1/issues/259)
+- PR: [#334](https://github.com/bounswe/bounswe2025group1/pull/334)
+
+**Profile Picture Uploading and Displaying**
+- Issue: [#309](https://github.com/bounswe/bounswe2025group1/issues/309)
+- PR: [#328](https://github.com/bounswe/bounswe2025group1/pull/328)
+
+**Garden Gallery Tab & Garden Photo Upload**
+- Issue: [#289](https://github.com/bounswe/bounswe2025group1/issues/289)
+- PR: [#322](https://github.com/bounswe/bounswe2025group1/pull/322)
+
+**Bug Fixes**
+- PR: [#433](https://github.com/bounswe/bounswe2025group1/pull/433)
+- PR: [#432](https://github.com/bounswe/bounswe2025group1/pull/432)
+- PR: [#426](https://github.com/bounswe/bounswe2025group1/pull/426)
+- PR: [#386](https://github.com/bounswe/bounswe2025group1/pull/386)
+- PR: [#335](https://github.com/bounswe/bounswe2025group1/pull/335)
+
+**No-Code Related Contributions**
+- Git branch tree fix: [PR #345](https://github.com/bounswe/bounswe2025group1/pull/345)
+- Issue Template Reviewing and Changing: [Issue #207](https://github.com/bounswe/bounswe2025group1/issues/207)
+- Delete the old branches used in CmpE352: [Issue #214](https://github.com/bounswe/bounswe2025group1/issues/214)
+
+#### Additional Info
+
+I actively participated in all lab sessions and demos. I made significant contributions to development decisions and played an important role in creating demo scenarios. Since I was in the backend team in CMPE352 course, and transitioned to frontend in this course, I helped new team members joining the backend team understand our backend structure.
+
+**Team Collaboration**: I worked together with Bora on the Moderation System. I provided valuable reviews on PRs that I actively reviewed. Throughout the semester, I maintained constant communication with all group members both during lab sessions and online.
 
 ---
 
