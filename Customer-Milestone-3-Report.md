@@ -34,6 +34,16 @@
 
 ### Process Improvements
 
+Before our first milestone, our workflow was inefficient, which caused us to spend a lot of time developing an application that still contained many bugs. After completing the first and second milestones, we decided to make several changes to address these issues.
+
+First, we started requiring screenshots from manual testing in pull request reviews. This ensured that reviewers did not merge pull requests without properly checking them, but instead reviewed the code and manually tested the changes to identify potential problems. As a result, we encountered fewer bugs and spent less time debugging.
+
+Second, we decided to cover every new feature with tests. This further reduced the number of bugs in our application and helped us catch issues earlier, again saving time on debugging.
+
+Finally, we changed our strict division of labor. Previously, back-end developers focused only on the back end and front-end developers focused only on the front end. This slowed down development, especially for smaller features. We switched to a more flexible approach where a single developer handles both the front-end and back-end parts of small changes, leading to a more efficient workflow.
+
+These changes were very helpful in reaching the final milestone while fulfilling all requirements and delivering a more stable, bug free application.
+
 ### Final Milestone Demo Reflections
 
 During the Final Milestone Demo, we identified several areas where our preparation and execution could have been improved. First, the structure of the demo scenario could have been communicated more clearly, particularly regarding the role of the mobile user and their membership in a non-legitimate garden. Since this context was not explicitly explained during the demo, it led to questions from the teaching assistants about the consistency of the scenario. Providing clearer narrative context at the beginning would have helped avoid this confusion.
