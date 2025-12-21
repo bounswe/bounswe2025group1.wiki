@@ -104,6 +104,17 @@ Finally, environment configuration management could have been handled in a more 
 | Süleyman Tolga Acar | Real-time chat system implementation (backend, frontend, mobile) | [PR #356](https://github.com/bounswe/bounswe2025group1/pull/356), [issue #357](https://github.com/bounswe/bounswe2025group1/issues/357) |
 | Süleyman Tolga Acar | Task management features (drag-and-drop, accept/decline, backend endpoints) | [PR #351](https://github.com/bounswe/bounswe2025group1/pull/351), [issue #279](https://github.com/bounswe/bounswe2025group1/issues/279), [#280](https://github.com/bounswe/bounswe2025group1/issues/280), [#281](https://github.com/bounswe/bounswe2025group1/issues/281), [#282](https://github.com/bounswe/bounswe2025group1/issues/282), [#286](https://github.com/bounswe/bounswe2025group1/issues/286) |
 | ---------- | ---------- | ---------- |
+| Eymen Çelikturk | Mobile cleanup and foundation from previous course | [PR #272](https://github.com/bounswe/bounswe2025group1/pull/272), [issue #271](https://github.com/bounswe/bounswe2025group1/issues/271) |
+| Eymen Çelikturk | Language and translation options for mobile | [PR #274](https://github.com/bounswe/bounswe2025group1/pull/274), [issue #266](https://github.com/bounswe/bounswe2025group1/issues/266) |
+| Eymen Çelikturk | Forum filtering functionality | [PR #273](https://github.com/bounswe/bounswe2025group1/pull/273), [issue #245](https://github.com/bounswe/bounswe2025group1/issues/245) |
+| Eymen Çelikturk | Mobile task utilities with comprehensive unit tests | [PR #381](https://github.com/bounswe/bounswe2025group1/pull/381) |
+| Eymen Çelikturk | Mobile geolocation feature with interactive maps | [PR #392](https://github.com/bounswe/bounswe2025group1/pull/392) |
+| Eymen Çelikturk | Mobile notifications with push notification support | [PR #396](https://github.com/bounswe/bounswe2025group1/pull/396), [issue #395](https://github.com/bounswe/bounswe2025group1/issues/395) |
+| Eymen Çelikturk | Mobile garden events with RSVP functionality | [PR #394](https://github.com/bounswe/bounswe2025group1/pull/394), [issue #361](https://github.com/bounswe/bounswe2025group1/issues/361) |
+| Eymen Çelikturk | Mobile badges system implementation | [PR #411](https://github.com/bounswe/bounswe2025group1/pull/411), [issue #362](https://github.com/bounswe/bounswe2025group1/issues/362) |
+| Eymen Çelikturk | APK configuration for production deployment | [PR #388](https://github.com/bounswe/bounswe2025group1/pull/388), [PR #425](https://github.com/bounswe/bounswe2025group1/pull/425) |
+| Eymen Çelikturk | Mobile scenario fixes and bug resolution | [PR #423](https://github.com/bounswe/bounswe2025group1/pull/423) |
+| ---------- | ---------- | ---------- |
 | Bora Depecik | Badge Notifications | [PR #497](https://github.com/bounswe/bounswe2025group1/pull/497) |
 | Bora Depecik | Event Badges | [PR #424](https://github.com/bounswe/bounswe2025group1/pull/424) |
 | Bora Depecik | Badge System | [PR #416](https://github.com/bounswe/bounswe2025group1/pull/416), [issue #359](https://github.com/bounswe/bounswe2025group1/issues/359) |
@@ -141,25 +152,15 @@ Finally, environment configuration management could have been handled in a more 
 | Bahadır Kuşcan | GCP deployment with reverse proxy configuration | [Issue #264](https://github.com/bounswe/bounswe2025group1/issues/264) |
 | Bahadır Kuşcan | Captcha removal from frontend, backend, and mobile | [PR #277](https://github.com/bounswe/bounswe2025group1/pull/277), [Issue #276](https://github.com/bounswe/bounswe2025group1/issues/276) |
 | ---------- | ---------- | ---------- |
-| Eymen Çelikturk | Mobile cleanup and foundation from previous course | [PR #272](https://github.com/bounswe/bounswe2025group1/pull/272), [issue #271](https://github.com/bounswe/bounswe2025group1/issues/271) |
-| Eymen Çelikturk | Language and translation options for mobile | [PR #274](https://github.com/bounswe/bounswe2025group1/pull/274), [issue #266](https://github.com/bounswe/bounswe2025group1/issues/266) |
-| Eymen Çelikturk | Forum filtering functionality | [PR #273](https://github.com/bounswe/bounswe2025group1/pull/273), [issue #245](https://github.com/bounswe/bounswe2025group1/issues/245) |
-| Eymen Çelikturk | Mobile task utilities with comprehensive unit tests | [PR #381](https://github.com/bounswe/bounswe2025group1/pull/381) |
-| Eymen Çelikturk | Mobile geolocation feature with interactive maps | [PR #392](https://github.com/bounswe/bounswe2025group1/pull/392) |
-| Eymen Çelikturk | Mobile notifications with push notification support | [PR #396](https://github.com/bounswe/bounswe2025group1/pull/396), [issue #395](https://github.com/bounswe/bounswe2025group1/issues/395) |
-| Eymen Çelikturk | Mobile garden events with RSVP functionality | [PR #394](https://github.com/bounswe/bounswe2025group1/pull/394), [issue #361](https://github.com/bounswe/bounswe2025group1/issues/361) |
-| Eymen Çelikturk | Mobile badges system implementation | [PR #411](https://github.com/bounswe/bounswe2025group1/pull/411), [issue #362](https://github.com/bounswe/bounswe2025group1/issues/362) |
-| Eymen Çelikturk | APK configuration for production deployment | [PR #388](https://github.com/bounswe/bounswe2025group1/pull/388), [PR #425](https://github.com/bounswe/bounswe2025group1/pull/425) |
-| Eymen Çelikturk | Mobile scenario fixes and bug resolution | [PR #423](https://github.com/bounswe/bounswe2025group1/pull/423) |
-| ---------- | ---------- | ---------- |
-| Basak Tepe | Implement Maps / Location Pickers (Geolocation & OpenStreetMap Nominatim API) | [#295](https://github.com/bounswe/bounswe2025group1/issues/295), [PR #302](https://github.com/bounswe/bounswe2025group1/pull/302) |
-| Basak Tepe | Implement Keyboard Navigation | [#256](https://github.com/bounswe/bounswe2025group1/issues/256),  [PR #304](https://github.com/bounswe/bounswe2025group1/pull/304)  |
-| Basak Tepe | Implement Gardens Near Me | [#260](https://github.com/bounswe/bounswe2025group1/issues/260),  [PR #389](https://github.com/bounswe/bounswe2025group1/pull/389)  |
-| Basak Tepe | Implement Garden Events  (with Dağhan's help on frontend)| [#361](https://github.com/bounswe/bounswe2025group1/issues/361),  [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410)  |
-| Basak Tepe | Implement Garden Badges  (with Bora's support on backend)| [#359](https://github.com/bounswe/bounswe2025group1/issues/359),  [PR #416](https://github.com/bounswe/bounswe2025group1/pull/416)  |
-| Basak Tepe | Implement RTL UI Support | [#348](https://github.com/bounswe/bounswe2025group1/issues/348),  [PR #349](https://github.com/bounswe/bounswe2025group1/pull/349)  |
-| Basak Tepe | Implement RTL UI Support | [#348](https://github.com/bounswe/bounswe2025group1/issues/348),  [PR #349](https://github.com/bounswe/bounswe2025group1/pull/349)  |
 | Basak Tepe | Implement Information Hub | [#464](https://github.com/bounswe/bounswe2025group1/issues/464),  [PR #496](https://github.com/bounswe/bounswe2025group1/pull/496)  |
+| Basak Tepe | Implement RTL UI Support | [#348](https://github.com/bounswe/bounswe2025group1/issues/348),  [PR #349](https://github.com/bounswe/bounswe2025group1/pull/349)  |
+| Basak Tepe | Implement Garden Badges  (with Bora's support on backend)| [#359](https://github.com/bounswe/bounswe2025group1/issues/359),  [PR #416](https://github.com/bounswe/bounswe2025group1/pull/416)  |
+| Basak Tepe | Implement Garden Events  (with Dağhan's help on frontend)| [#361](https://github.com/bounswe/bounswe2025group1/issues/361),  [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410)  |
+| Basak Tepe | Implement Gardens Near Me | [#260](https://github.com/bounswe/bounswe2025group1/issues/260),  [PR #389](https://github.com/bounswe/bounswe2025group1/pull/389)  |
+| Basak Tepe | Implement Keyboard Navigation | [#256](https://github.com/bounswe/bounswe2025group1/issues/256),  [PR #304](https://github.com/bounswe/bounswe2025group1/pull/304)  |
+| Basak Tepe | Implement Maps / Location Pickers (Geolocation & OpenStreetMap Nominatim API) | [#295](https://github.com/bounswe/bounswe2025group1/issues/295), [PR #302](https://github.com/bounswe/bounswe2025group1/pull/302) |
+| ---------- | ---------- | ---------- |
+
 
 | [Name] | [Summary] | [Link #1], [Link #2] |
 
