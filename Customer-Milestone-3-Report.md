@@ -998,11 +998,12 @@ On some features I collaborated with teammates on shared features: events were i
 I presented the website usage scenario during the MVP milestone presentation.
 
 ### Ceylanberk Tola
-#### Responsibilities
+
+### 1. Responsibilities
 
 Having worked as a developer in the industry for 2.5 years, I took responsibility in project management alongside my teammates regarding the direction the project would take. I took responsibility when we encountered issues related to GitHub. My main responsibility this semester was on frontend components.
 
-#### Main Contributions
+### 2. Main Contributions
 
 - **Moderation System**: Actively participated in the decision-making process regarding how the moderation system would be implemented and carried out the system's implementation (Backend & Frontend)
 - **Garden Gallery Tab**: Development and implementation of the Garden Gallery Tab feature
@@ -1013,45 +1014,33 @@ Having worked as a developer in the industry for 2.5 years, I took responsibilit
 - **Garden Photo Upload**: Garden photo upload feature
 - **Bug Fixes**: Various bug fixes
 
-#### Significant Issues & PRs
+### 3. Significant Issues (Top 3 per category)
 
-**Moderation System**
-- Issue: [#364](https://github.com/bounswe/bounswe2025group1/issues/364)
-- PR: [#495](https://github.com/bounswe/bounswe2025group1/pull/495)
+**Code-Related:**
+- [Issue #364](https://github.com/bounswe/bounswe2025group1/issues/364): Moderation System Backend & Frontend implementation
+- [Issue #448](https://github.com/bounswe/bounswe2025group1/issues/448): Recursive Task Implementation
+- [Issue #259](https://github.com/bounswe/bounswe2025group1/issues/259): Forum Post Edit & Delete with Image Management
 
-**Recursive Task Implementation**
-- Issue: [#448](https://github.com/bounswe/bounswe2025group1/issues/448)
-- PR: [#478](https://github.com/bounswe/bounswe2025group1/pull/478)
+**Non-Code-Related:**
+- [Issue #207](https://github.com/bounswe/bounswe2025group1/issues/207): Issue Template Reviewing and Changing
+- [Issue #214](https://github.com/bounswe/bounswe2025group1/issues/214): Delete the old branches used in CmpE352
+- [Issue #242](https://github.com/bounswe/bounswe2025group1/issues/242): Reviewing and filtering the list of unfinished features from old requirements
 
-**Forum Post Edit & Delete with Image Management**
-- Issue: [#259](https://github.com/bounswe/bounswe2025group1/issues/259)
-- PR: [#334](https://github.com/bounswe/bounswe2025group1/pull/334)
+### 4. Pull Requests
 
-**Profile Picture Uploading and Displaying**
-- Issue: [#309](https://github.com/bounswe/bounswe2025group1/issues/309)
-- PR: [#328](https://github.com/bounswe/bounswe2025group1/pull/328)
+**Created PRs:**
+- [PR #495](https://github.com/bounswe/bounswe2025group1/pull/495): Moderation System Backend & Frontend
+- [PR #334](https://github.com/bounswe/bounswe2025group1/pull/334): Forum Post Edit & Delete with Image Management
+- [PR #322](https://github.com/bounswe/bounswe2025group1/pull/322): Garden Gallery Tab & Garden Photo Upload
 
-**Garden Gallery Tab & Garden Photo Upload**
-- Issue: [#289](https://github.com/bounswe/bounswe2025group1/issues/289)
-- PR: [#322](https://github.com/bounswe/bounswe2025group1/pull/322)
+**Review PRs:**
+- [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410): Feature/frontend garden events
 
-**Bug Fixes**
-- PR: [#433](https://github.com/bounswe/bounswe2025group1/pull/433)
-- PR: [#432](https://github.com/bounswe/bounswe2025group1/pull/432)
-- PR: [#426](https://github.com/bounswe/bounswe2025group1/pull/426)
-- PR: [#386](https://github.com/bounswe/bounswe2025group1/pull/386)
-- PR: [#335](https://github.com/bounswe/bounswe2025group1/pull/335)
+### 5. Additional Information
 
-**No-Code Related Contributions**
-- Git branch tree fix: [PR #345](https://github.com/bounswe/bounswe2025group1/pull/345)
-- Issue Template Reviewing and Changing: [Issue #207](https://github.com/bounswe/bounswe2025group1/issues/207)
-- Delete the old branches used in CmpE352: [Issue #214](https://github.com/bounswe/bounswe2025group1/issues/214)
+I have been an active participant in every lab session and demo throughout the semester. My industry background allowed me to contribute significantly to high-level development decisions and the creation of realistic demo scenarios. Having transitioned from the backend team in CmpE352 to the frontend team this semester, I acted as a bridge between the two; I mentored new members on our existing backend architecture to speed up their onboarding.
 
-#### Additional Info
-
-I actively participated in all lab sessions and demos. I made significant contributions to development decisions and played an important role in creating demo scenarios. Since I was in the backend team in CMPE352 course, and transitioned to frontend in this course, I helped new team members joining the backend team understand our backend structure.
-
-**Team Collaboration**: I worked together with Bora on the Moderation System. I provided valuable reviews on PRs that I actively reviewed. Throughout the semester, I maintained constant communication with all group members both during lab sessions and online.
+I collaborated closely with Bora on the Moderation System. I prioritized giving detailed, constructive feedback on Pull Requests to maintain code quality. I maintained constant communication with all team members, ensuring alignment both during physical lab hours and via online channels.
 
 ---
 
