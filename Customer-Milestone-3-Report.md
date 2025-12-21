@@ -876,6 +876,43 @@ I was responsible for back-end development of our final features. I was also res
 
 ### Simal Guven
 
+Responsibilities:
+My main responsibilities focused on mobile application development, accessibility, and ensuring the technical documentation remained consistent with our evolving system. I led the efforts for WCAG compliance and localization on the mobile side.
+
+#### Main Contributions:
+Throughout the semester, the main features that I implemented are:
+* High-contrast color mode (WCAG 2.1 AA)
+* Language selection extension (TR/EN)
+* Nearby Garden Recommendation toggle
+* Google Maps API integration
+* Unit testing for Garden and Forum utilities
+
+
+Significant Issues (Top 3 per category):
+
+- Code-Related:
+  - [Issue #263](https://github.com/bounswe/bounswe2025group1/issues/263): High-contrast color mode for mobile accessibility
+  - [Issue #246](https://github.com/bounswe/bounswe2025group1/issues/246): Nearby Garden Recommendation Toggle
+  - [Issue #493](https://github.com/bounswe/bounswe2025group1/issues/493): Google Maps API Integration
+
+- Non-Code-Related:
+  - [Issue #251](https://github.com/bounswe/bounswe2025group1/issues/251): Updated Sequence Diagrams
+  - [Issue #292](https://github.com/bounswe/bounswe2025group1/issues/292): Updating old scenarios
+  - [Issue #266](https://github.com/bounswe/bounswe2025group1/issues/266): Language Selection Extension (Localization)
+
+Pull Requests:
+- [PR #321](https://github.com/bounswe/bounswe2025group1/pull/321): High-contrast mode 
+- [PR #492](https://github.com/bounswe/bounswe2025group1/pull/492): Google Maps Integration
+- [PR #418](https://github.com/bounswe/bounswe2025group1/pull/418): Nearby Garden Toggle implementation
+
+Reviewed and Merged Pull Requests:
+- [PR #392](https://github.com/bounswe/bounswe2025group1/pull/392): Geolocation for Mobile
+- [PR #394](https://github.com/bounswe/bounswe2025group1/pull/394): Garden events Mobile
+- [PR #415](https://github.com/bounswe/bounswe2025group1/pull/415): Moderation system Mobile
+
+#### Additional Information:
+I attended all lab sessions except the last one do to a sickness,I have contributed to the mobile application's development and ensured that our documentation reflected the current state of the project.I have created mobile apk for both releases and presented mobile scenarios both in Infrastructure and MVP milestones. I helped aligning our project scenarios with the actual implementation during the milestone phases.
+
 ### Bahadır Kuşcan (Backend/Infrastructure)
 
 ### 1. Responsibilities
