@@ -678,6 +678,49 @@ I was responsible for **backend and frontend development** for features related 
 
 ### Bora Depecik
 
+#### 1. Responsibilities
+I was responsible for back-end development of our final features. I was also responsible for covering them with tests and fixing the bugs before the final demo.
+
+#### 2. Main Contributions
+- **Badge system and notifications**: Implemented notifications to badges and fixed some critical bugs in badges before the final version.
+- **Moderation Dashboard**: Fixed critical bugs in the moderation dashboard and helped finalise the feature.
+
+
+#### 3. Significant Issues (Top 3 per category)
+
+**1. Code-Related:**
+- [Issue #467](https://github.com/bounswe/bounswe2025group1/issues/467): Implemented badge notifications to let users know when they are awarded with a badge.
+- [Issue #479](https://github.com/bounswe/bounswe2025group1/issues/479): Fixed some critical issues and bugs in the Moderation Dashboard.
+- [Issue #451](https://github.com/bounswe/bounswe2025group1/issues/451): Added reported user field to report model.
+
+**2. Non-Code-Related:**
+- [Issue #507](https://github.com/bounswe/bounswe2025group1/issues/507): Wrote Part 3.4 of Milestone 3 Report.
+- [Issue #465](https://github.com/bounswe/bounswe2025group1/issues/465): Took notes for meeting 10.
+
+
+#### 4. Pull Requests
+
+**Created:**
+| PR Link | Description |
+|---------|-------------|
+| [#497](https://github.com/bounswe/bounswe2025group1/pull/497) | Implemented badge notifications.|
+| [#498](https://github.com/bounswe/bounswe2025group1/pull/498) | Fixed mismatch in badge requirements between the front-end and back-end |
+
+
+**Reviewed and Merged:**
+| PR Link | Description |
+|---------|-------------|
+| [#495](https://github.com/bounswe/bounswe2025group1/pull/495) | Fixed several bugs and added a new field. Also, reviewed my teammate's commits to ensure everything is working correctly. |
+
+
+**Conflict Resolution:**
+
+
+#### 5. Additional Information
+- Actively worked on implementing new features and fixing bugs to maintain a bug free code.
+- Participated in meetings and code reviews to communicate with my teammates and be on the same page.
+
+
 ### Ahmet Ayberk Durak
 
 ### Dağhan Erdönmez
