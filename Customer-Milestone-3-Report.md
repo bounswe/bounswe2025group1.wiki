@@ -628,7 +628,51 @@ I was responsible for **backend and frontend development** for features related 
 - Authored the complete **Testing & Quality Assurance** section of the Customer Milestone 3 Report, documenting all testing efforts and coverage metrics.
 - Actively participated in code reviews, helping maintain code quality and catching issues before they reached production.
 
-### Eymen Celikturk
+### Eymen Çelikturk (Mobile Development)
+
+#### 1. Responsibilities
+
+I was responsible for **mobile development**, focusing on code quality maintenance through comprehensive code review and ensuring critical features were properly integrated. My role included reviewing key backend and mobile implementations, maintaining code quality standards across platforms, and actively participating in project planning and milestone activities.
+
+#### 2. Main Contributions
+
+- **Code Review Leadership**: Reviewed and approved critical PRs including 2FA authentication system and Google Maps integration for mobile, ensuring quality and consistency across the platform. My limited number of PR reviews reflects the fact that I developed most of the mobile features in previous milestones, while frontend development lagged behind, resulting in fewer features requiring review during this final phase.
+- **Quality Assurance**: Ensured proper integration of authentication hardening features and location-based services through thorough code review and testing.
+
+#### 3. Significant Issues (Top 3 per category)
+
+**1. Code-Related:**
+
+Since I had already developed most mobile features in previous milestones, my code-related work in the Final milestone was minimal, focusing primarily on code review rather than new feature development.
+
+**2. Non-Code-Related:**
+
+My non-code contributions in this milestone were focused on quality assurance through code review rather than specific issue creation.
+
+#### 4. Pull Requests
+
+**Created:**
+
+I did not create any new PRs during the Final milestone as I had already implemented the majority of mobile features in previous milestones (MVP milestone). The mobile platform was feature-complete from my earlier work.
+
+**Reviewed and Merged:**
+
+| PR Link | Description |
+|---------|-------------|
+| [#490](https://github.com/bounswe/bounswe2025group1/pull/490) | Reviewed and approved comprehensive two-factor authentication implementation with device trust functionality, OTP verification, and rate limiting across backend, frontend, and mobile |
+| [#492](https://github.com/bounswe/bounswe2025group1/pull/492) | Reviewed and approved Google Maps API integration for showing directions to gardens with platform-specific navigation |
+
+**Note on Limited PR Reviews:**
+
+My review count for this milestone is intentionally limited to 2 PRs because I had already developed most of the mobile features during the MVP milestone. This included comprehensive implementations of task management, geolocation, notifications, garden events, badges system, and APK configuration. During the Final milestone, frontend development lagged behind mobile, resulting in fewer new features requiring review. My focus shifted to ensuring quality integration of the remaining critical features (2FA authentication and Maps integration) rather than developing new features.
+
+#### 5. Additional Information
+
+- **Previous Milestone Context**: During the MVP milestone, I developed the majority of mobile features including task management, geolocation, notifications, garden events, badges system, and APK configuration. This extensive development work in the previous milestone meant that the mobile platform was largely feature-complete entering the Final milestone.
+- **Code Review Focus**: With mobile development complete from previous work, my Final milestone contributions focused on ensuring quality integration of remaining critical features through thorough code review.
+- **Cross-Platform Quality**: Maintained code quality standards across platforms by reviewing critical backend and mobile implementations.
+- **Final Presentation**: Delivered the mobile application demonstration during the final milestone presentation, showcasing the completed mobile platform and its features.
+- **Meeting Participation**: Actively participated in all lectures and lab sessions, contributing to project discussions and final milestone preparations.### Eymen Celikturk
 
 ### Fatih Demir
 
