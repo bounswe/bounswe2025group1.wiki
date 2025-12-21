@@ -151,6 +151,20 @@ Finally, environment configuration management could have been handled in a more 
 | Eymen Çelikturk | Mobile badges system implementation | [PR #411](https://github.com/bounswe/bounswe2025group1/pull/411), [issue #362](https://github.com/bounswe/bounswe2025group1/issues/362) |
 | Eymen Çelikturk | APK configuration for production deployment | [PR #388](https://github.com/bounswe/bounswe2025group1/pull/388), [PR #425](https://github.com/bounswe/bounswe2025group1/pull/425) |
 | Eymen Çelikturk | Mobile scenario fixes and bug resolution | [PR #423](https://github.com/bounswe/bounswe2025group1/pull/423) |
+
+| ---------- | ---------- | ---------- |
+
+| Basak Tepe | Implement Maps / Location Pickers (Geolocation & OpenStreetMap Nominatim API) | [#295](https://github.com/bounswe/bounswe2025group1/issues/295), [PR #302](https://github.com/bounswe/bounswe2025group1/pull/302) |
+| Basak Tepe | Implement Keyboard Navigation | [#256](https://github.com/bounswe/bounswe2025group1/issues/256),  [PR #304](https://github.com/bounswe/bounswe2025group1/pull/304)  |
+| Basak Tepe | Implement Gardens Near Me | [#260](https://github.com/bounswe/bounswe2025group1/issues/260),  [PR #389](https://github.com/bounswe/bounswe2025group1/pull/389)  |
+| Basak Tepe | Implement Garden Events  (with Dağhan's help on frontend)| [#361](https://github.com/bounswe/bounswe2025group1/issues/361),  [PR #410](https://github.com/bounswe/bounswe2025group1/pull/410)  |
+| Basak Tepe | Implement Garden Badges  (with Bora's support on backend)| [#359](https://github.com/bounswe/bounswe2025group1/issues/359),  [PR #416](https://github.com/bounswe/bounswe2025group1/pull/416)  |
+| Basak Tepe | Implement RTL UI Support | [#348](https://github.com/bounswe/bounswe2025group1/issues/348),  [PR #349](https://github.com/bounswe/bounswe2025group1/pull/349)  |
+| Basak Tepe | Implement RTL UI Support | [#348](https://github.com/bounswe/bounswe2025group1/issues/348),  [PR #349](https://github.com/bounswe/bounswe2025group1/pull/349)  |
+| Basak Tepe | Implement Information Hub | [#464](https://github.com/bounswe/bounswe2025group1/issues/464),  [PR #496](https://github.com/bounswe/bounswe2025group1/pull/496)  |
+
+| ---------- | ---------- | ---------- |
+
 | [Name] | [Summary] | [Link #1], [Link #2] |
 
 ---
