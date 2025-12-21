@@ -122,7 +122,17 @@ Finally, environment configuration management could have been handled in a more 
 | Bahadır Kuşcan | Image upload/retrieval for gardens, posts, and comments (backend) | [PR #303](https://github.com/bounswe/bounswe2025group1/pull/303), [Issue #257](https://github.com/bounswe/bounswe2025group1/issues/257) |
 | Bahadır Kuşcan | GCP deployment with reverse proxy configuration | [Issue #264](https://github.com/bounswe/bounswe2025group1/issues/264) |
 | Bahadır Kuşcan | Captcha removal from frontend, backend, and mobile | [PR #277](https://github.com/bounswe/bounswe2025group1/pull/277), [Issue #276](https://github.com/bounswe/bounswe2025group1/issues/276) |
-
+| ---------- | ---------- | ---------- |
+| Eymen Çelikturk | Mobile cleanup and foundation from previous course | [PR #272](https://github.com/bounswe/bounswe2025group1/pull/272), [issue #271](https://github.com/bounswe/bounswe2025group1/issues/271) |
+| Eymen Çelikturk | Language and translation options for mobile | [PR #274](https://github.com/bounswe/bounswe2025group1/pull/274), [issue #266](https://github.com/bounswe/bounswe2025group1/issues/266) |
+| Eymen Çelikturk | Forum filtering functionality | [PR #273](https://github.com/bounswe/bounswe2025group1/pull/273), [issue #245](https://github.com/bounswe/bounswe2025group1/issues/245) |
+| Eymen Çelikturk | Mobile task utilities with comprehensive unit tests | [PR #381](https://github.com/bounswe/bounswe2025group1/pull/381) |
+| Eymen Çelikturk | Mobile geolocation feature with interactive maps | [PR #392](https://github.com/bounswe/bounswe2025group1/pull/392) |
+| Eymen Çelikturk | Mobile notifications with push notification support | [PR #396](https://github.com/bounswe/bounswe2025group1/pull/396), [issue #395](https://github.com/bounswe/bounswe2025group1/issues/395) |
+| Eymen Çelikturk | Mobile garden events with RSVP functionality | [PR #394](https://github.com/bounswe/bounswe2025group1/pull/394), [issue #361](https://github.com/bounswe/bounswe2025group1/issues/361) |
+| Eymen Çelikturk | Mobile badges system implementation | [PR #411](https://github.com/bounswe/bounswe2025group1/pull/411), [issue #362](https://github.com/bounswe/bounswe2025group1/issues/362) |
+| Eymen Çelikturk | APK configuration for production deployment | [PR #388](https://github.com/bounswe/bounswe2025group1/pull/388), [PR #425](https://github.com/bounswe/bounswe2025group1/pull/425) |
+| Eymen Çelikturk | Mobile scenario fixes and bug resolution | [PR #423](https://github.com/bounswe/bounswe2025group1/pull/423) |
 | [Name] | [Summary] | [Link #1], [Link #2] |
 
 ---
