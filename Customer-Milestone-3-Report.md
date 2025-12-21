@@ -564,7 +564,7 @@ With 1,412 automated tests passing across all three layers (273 backend + 990 fr
 
 ## 5. Individual Contributions
 
-### Süleyman Tolga Acar (Backend & Frontend)
+### Süleyman Tolga Acar (Frontend & Backend)
 
 #### 1. Responsibilities
 I was responsible for **backend and frontend development** for features related to profile management, impact summary, and real-time communication. Additionally, I led **testing and quality assurance** efforts across all platforms (backend, frontend, mobile), including test infrastructure setup, coverage reporting, and test documentation.
