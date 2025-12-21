@@ -160,6 +160,14 @@ Finally, environment configuration management could have been handled in a more 
 | Basak Tepe | Implement Keyboard Navigation | [#256](https://github.com/bounswe/bounswe2025group1/issues/256),  [PR #304](https://github.com/bounswe/bounswe2025group1/pull/304)  |
 | Basak Tepe | Implement Maps / Location Pickers (Geolocation & OpenStreetMap Nominatim API) | [#295](https://github.com/bounswe/bounswe2025group1/issues/295), [PR #302](https://github.com/bounswe/bounswe2025group1/pull/302) |
 | ---------- | ---------- | ---------- |
+| Ceylanberk Tola | Moderation System Backend & Frontend| [#364](https://github.com/bounswe/bounswe2025group1/issues/364), [PR #495](https://github.com/bounswe/bounswe2025group1/pull/495) |
+| Ceylanberk Tola | Recursive Task Implementation | [#448](https://github.com/bounswe/bounswe2025group1/issues/448), [PR #478](https://github.com/bounswe/bounswe2025group1/pull/478) |
+| Ceylanberk Tola | Bug Fixes | [PR #433](https://github.com/bounswe/bounswe2025group1/pull/433), [PR #432](https://github.com/bounswe/bounswe2025group1/pull/432), [PR #426](https://github.com/bounswe/bounswe2025group1/pull/426), [PR #386](https://github.com/bounswe/bounswe2025group1/pull/386), [PR #335](https://github.com/bounswe/bounswe2025group1/pull/335) |
+| Ceylanberk Tola | Git branch tree fix| [PR #345](https://github.com/bounswe/bounswe2025group1/pull/345) |
+| Ceylanberk Tola | Forum Post Edit & Delete with Image Management|[#259](https://github.com/bounswe/bounswe2025group1/issues/259), [PR #334](https://github.com/bounswe/bounswe2025group1/pull/334) |
+| Ceylanberk Tola | Profile Picture Uploading and Displaying|[#309](https://github.com/bounswe/bounswe2025group1/issues/309), [PR #328](https://github.com/bounswe/bounswe2025group1/pull/328) |
+| Ceylanberk Tola | Gardem Gallery Tab & Garden Photo Upload|[#289](https://github.com/bounswe/bounswe2025group1/issues/289), [PR #322](https://github.com/bounswe/bounswe2025group1/pull/322) |
+
 
 
 | [Name] | [Summary] | [Link #1], [Link #2] |
